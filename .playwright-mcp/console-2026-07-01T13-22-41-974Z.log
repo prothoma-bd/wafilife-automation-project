@@ -1,0 +1,2 @@
+[    1500ms] [ERROR] Failed to load resource: net::ERR_CERT_COMMON_NAME_INVALID @ https://chat-agent.wafisoftware.com/packs/js/sdk.js:0
+[ 2112764ms] [ERROR] Failed to load resource: the server responded with a status of 401 () @ https://www.wafilife.com/api/auth/callback/credentials:0

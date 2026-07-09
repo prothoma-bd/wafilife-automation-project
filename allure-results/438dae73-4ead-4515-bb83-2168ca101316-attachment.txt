@@ -1,0 +1,10 @@
+Step 1: Navigating to signin page …
+
+══════════════════════════════════════════════════════
+  ACTION: Open mailinator.com in your regular browser,
+  get the 4-digit OTP and type it into the 4 boxes
+  in the open Chrome window, then click সাবমিট.
+  Test will auto-continue once login completes.
+══════════════════════════════════════════════════════
+
+Waiting for login to complete …

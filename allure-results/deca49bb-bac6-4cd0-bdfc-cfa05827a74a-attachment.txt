@@ -1,0 +1,10 @@
+URL before click: https://www.wafilife.com/
+URL after click: https://www.wafilife.com/signin?redirect=%2Fmy-account
+Visible buttons: [
+  '',
+  'লগইন/রেজিস্টার',
+  'ইমেইল দিয়ে লগইন করুন',
+  'গুগল দিয়ে লগইন করুন',
+  ''
+]
+Screenshot saved → check debug-modal.png

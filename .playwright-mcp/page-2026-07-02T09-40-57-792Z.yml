@@ -1,0 +1,95 @@
+- generic [active] [ref=f1e1]:
+  - generic [ref=f1e2]:
+    - generic [ref=f1e3]:
+      - img "Wafilife App" [ref=f1e5]
+      - generic [ref=f1e6]: Wafilife অ্যাপ ডাউনলোড করুন
+      - link "Google Play" [ref=f1e7] [cursor=pointer]:
+        - /url: https://play.google.com/store/apps/details?id=com.wafilife.app&hl=bn
+        - img [ref=f1e8]
+        - text: Google Play
+    - banner [ref=f1e11]:
+      - generic [ref=f1e12]:
+        - generic [ref=f1e13]:
+          - link "Wafilife" [ref=f1e15] [cursor=pointer]:
+            - /url: /
+            - img "Wafilife" [ref=f1e16]
+          - search [ref=f1e20]:
+            - textbox "top-bar-search" [ref=f1e22]:
+              - /placeholder: বইয়ের নাম ও লেখক দিয়ে অনুসন্ধান করুন
+            - img [ref=f1e24] [cursor=pointer]
+          - generic [ref=f1e26]:
+            - link "উইশলিস্ট" [ref=f1e27] [cursor=pointer]:
+              - /url: /my-account/wishlist
+              - img [ref=f1e28]
+              - generic [ref=f1e30]: উইশলিস্ট
+            - link "cart-button" [ref=f1e31] [cursor=pointer]:
+              - /url: /cart
+              - img [ref=f1e33]
+              - generic [ref=f1e36]: শপিং ব্যাগ
+            - link "Authentication" [ref=f1e38] [cursor=pointer]:
+              - /url: /my-account
+              - img [ref=f1e39]
+              - generic "Authentication" [ref=f1e42]: Account
+        - generic [ref=f1e44]:
+          - link "Wafilife" [ref=f1e45] [cursor=pointer]:
+            - /url: /
+            - img "Wafilife" [ref=f1e46]
+          - navigation [ref=f1e47]:
+            - link "হোম" [ref=f1e49] [cursor=pointer]:
+              - /url: /
+              - generic [ref=f1e50]: হোম
+            - generic [ref=f1e52] [cursor=pointer]:
+              - generic [ref=f1e53]: বই
+              - img [ref=f1e55]
+            - link "বিষয়" [ref=f1e58] [cursor=pointer]:
+              - /url: /cat/books/subject
+              - generic [ref=f1e59]: বিষয়
+            - link "লেখক" [ref=f1e61] [cursor=pointer]:
+              - /url: /cat/books/author
+              - generic [ref=f1e62]: লেখক
+            - link "প্রকাশক" [ref=f1e64] [cursor=pointer]:
+              - /url: /cat/books/publisher
+              - generic [ref=f1e65]: প্রকাশক
+            - link "আজকের অফার" [ref=f1e67] [cursor=pointer]:
+              - /url: /online-book-fair
+              - generic [ref=f1e68]: আজকের অফার
+            - link "প্রি-অর্ডার" [ref=f1e70] [cursor=pointer]:
+              - /url: /preorder
+              - generic [ref=f1e71]: প্রি-অর্ডার
+            - link "ফুড" [ref=f1e73] [cursor=pointer]:
+              - /url: /food-products
+              - generic [ref=f1e74]: ফুড
+            - link "লাইফস্টাইল" [ref=f1e76] [cursor=pointer]:
+              - /url: /lifestyle-products
+              - generic [ref=f1e77]: লাইফস্টাইল
+            - link "গ্যাজেট" [ref=f1e79] [cursor=pointer]:
+              - /url: /gadgets
+              - generic [ref=f1e80]: গ্যাজেট
+            - link "স্টেশনারী" [ref=f1e82] [cursor=pointer]:
+              - /url: /cat/products/stationary-item
+              - generic [ref=f1e83]: স্টেশনারী
+            - link "কর্পোরেট" [ref=f1e85] [cursor=pointer]:
+              - /url: /corporate
+              - generic [ref=f1e86]: কর্পোরেট
+          - generic [ref=f1e87]:
+            - button "Search Toggle" [ref=f1e88] [cursor=pointer]:
+              - img [ref=f1e89]
+            - link [ref=f1e91] [cursor=pointer]:
+              - /url: /my-account/wishlist
+              - img [ref=f1e92]
+            - link "cart-button" [ref=f1e94] [cursor=pointer]:
+              - /url: /cart
+              - img [ref=f1e96]
+            - link [ref=f1e100] [cursor=pointer]:
+              - /url: /my-account
+              - img [ref=f1e101]
+    - main [ref=f1e104]:
+      - generic [ref=f1e106]:
+        - img [ref=f1e107]
+        - paragraph [ref=f1e144]: We're sorry! This page is currently unavailable. We request you to please try again later.
+        - link "Back to Home" [ref=f1e145] [cursor=pointer]:
+          - /url: /
+          - img [ref=f1e146]
+          - generic [ref=f1e148]: Back to Home
+    - contentinfo
+  - region "Notifications Alt+T"

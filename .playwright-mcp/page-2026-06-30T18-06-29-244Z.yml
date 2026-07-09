@@ -1,0 +1,109 @@
+- generic [ref=f19e3]:
+  - banner [ref=f19e4]:
+    - generic [ref=f19e5]:
+      - link [ref=f19e7] [cursor=pointer]:
+        - /url: .
+      - navigation [ref=f19e8]:
+        - generic [ref=f19e10]:
+          - link " Home" [ref=f19e11] [cursor=pointer]:
+            - /url: .
+            - generic [ref=f19e12]: 
+            - text: Home
+          - link " Donate" [ref=f19e13] [cursor=pointer]:
+            - /url: donate
+            - generic [ref=f19e14]: 
+            - text: Donate
+          - link " Domains" [ref=f19e15] [cursor=pointer]:
+            - /url: add-domain
+            - generic [ref=f19e16]: 
+            - text: Domains
+          - link " Random" [ref=f19e17] [cursor=pointer]:
+            - /url: email-generator
+            - generic [ref=f19e18]: 
+            - text: Random
+        - generic [ref=f19e23]:
+          - generic [ref=f19e24]:
+            - img "Temporary Email" [ref=f19e25]
+            - text: English
+          - generic [ref=f19e27]: 
+  - main [ref=f19e31]:
+    - generic [ref=f19e33]:
+      - generic [ref=f19e34]: wafilife.autoqa@yopmail.com
+      - generic [ref=f19e35]:
+        - generic [ref=f19e36]:
+          - text: Alias
+          - button "" [ref=f19e37] [cursor=pointer]:
+            - generic [ref=f19e38]: 
+          - text: ":"
+        - generic [ref=f19e39]:
+          - emphasis [ref=f19e40]: alt.nl-3ncmjhj
+          - text: "@yopmail.com"
+        - button "" [ref=f19e42] [cursor=pointer]:
+          - generic [ref=f19e43]: 
+    - generic [ref=f19e44]:
+      - generic [ref=f19e46]:
+        - generic [ref=f19e47]:
+          - button "" [ref=f19e49] [cursor=pointer]:
+            - generic [ref=f19e50]: 
+          - button "" [disabled] [ref=f19e52]:
+            - generic [ref=f19e53]: 
+          - button "" [ref=f19e56] [cursor=pointer]:
+            - generic [ref=f19e57]: 
+          - generic [ref=f19e58]:
+            - button "" [disabled] [ref=f19e60]:
+              - generic [ref=f19e61]: 
+            - generic [ref=f19e62]: page 1
+            - button "" [disabled] [ref=f19e64]:
+              - generic [ref=f19e65]: 
+          - generic [ref=f19e67]: 0 mail
+          - button "" [ref=f19e69] [cursor=pointer]:
+            - generic [ref=f19e70]: 
+        - generic [ref=f19e72]: This inbox is empty
+        - iframe [ref=f19e74]:
+          - generic [ref=f21e2]:
+            - heading "The messages you receive will be displayed here" [level=4] [ref=f21e3]
+            - paragraph [ref=f21e4]: YOPmail wish you to take advantage of its service
+            - paragraph
+            - paragraph [ref=f21e5]: The message you are expecting may not have arrived yet. Click on the "refresh" button to see new messages. If you want to test this inbox, just send an email to this address.
+            - insertion [ref=f21e7]
+            - paragraph
+            - paragraph [ref=f21e9]:
+              - text: If a message doesn't arrive, it's probably in transit. Some web sites block disposable email addresses. If this is the case regarding the message you are expecting, you can use the "
+              - link "Alternate domain" [ref=f21e10] [cursor=pointer]:
+                - /url: alternate-domains
+              - text: "\". You can also add your own alternate domain and thus benefit from your own disposable email service."
+            - paragraph
+            - paragraph [ref=f21e11]: Remember, only the domain name differs. To check all your messages, visit YOPmail.com. All the emails sent to any alternate domain are received at "your"@YOPmail.com inbox only.
+            - 'heading "Important!: YOPmail disposable emails are public and password free. To ensure confidentiality, choose unique email names." [level=5] [ref=f21e12]'
+      - iframe [ref=f19e80]:
+        - generic [ref=f24e2]:
+          - generic [ref=f24e3]:
+            - generic [ref=f24e4]:
+              - heading "How to use your disposable email ?" [level=2] [ref=f24e5]
+              - generic [ref=f24e6]: 1. Choose a disposable email address randomly (with @YOPmail.com)
+              - list [ref=f24e7]:
+                - listitem [ref=f24e8]: "No need to create an address : all disposable email accounts already exist on YOPmail."
+                - listitem [ref=f24e9]: "No inspiration : use the email address generator."
+                - listitem [ref=f24e10]: You can also choose an alternative domain name as they are usually not blacklisted (A new domain name is added every day).
+                - listitem [ref=f24e11]: And for more confidentiality, we'll give you an alias that hides your temporary email. Aliases and alternate domains can be combined.
+              - generic [ref=f24e12]: 2. Use this temporary email address on Internet
+              - list [ref=f24e13]:
+                - listitem [ref=f24e14]: Protect your personal email address and prefer using this temporary address as spam dustbin. Preserve your privacy and remain anonymous.
+              - generic [ref=f24e15]: 3. Check mails on YOPmail
+              - list [ref=f24e16]:
+                - listitem [ref=f24e17]: Mails are visible in the webmail. Just click on the refresh button to check mails and click in the list to read them.
+            - generic [ref=f24e18]:
+              - heading "If you think that registering on the web may result in spam, preferably use a temporary email address. Your information could be abused. Use YOPmail’s free anonymous email addresses, to protect you against spam." [level=3] [ref=f24e19]:
+                - generic [ref=f24e20]: If you think that registering on the web may result in spam, preferably use a temporary email address. Your information could be abused. Use YOPmail’s free anonymous email addresses, to protect you against spam.
+              - list [ref=f24e21]:
+                - listitem [ref=f24e22]: Use ‘any-name-of-your-choice’@YOPmail.com to sign up on websites without disclosing your email address. Message sent to the ‘address’@YOPmail.com is instantaneously created at YOPmail server. No registration required for checking your temporary inbox at YOPmail
+                - listitem [ref=f24e23]: Easily check your disposable inbox at YOPmail.com or directly go to https://YOPmail.com?"name-of-your-inbox"
+                - listitem [ref=f24e24]: Temporary inboxes are not password protected. Hence, choose a unique inbox name or use YOPmail’s Disposable Email Address Generator. You can also use your inbox's email alias for extra security
+                - listitem [ref=f24e25]:
+                  - text: "Additional :"
+                  - text: · All inboxes already exists and are never deleted.
+                  - text: · Messages are kept 8 days. You can also manually remove them.
+                  - text: · To prevent abuse of service, sending anonymous emails from YOPmail is prohibited. You can however, send an email from a YOPmail email address to another YOPmail disposable email address.
+                - listitem [ref=f24e26]: "New on YOPmail : It is now possible to reply to messages !"
+          - insertion [ref=f24e28]
+  - contentinfo [ref=f19e83]

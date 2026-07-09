@@ -1,0 +1,144 @@
+- generic [ref=f28e3]:
+  - banner [ref=f28e4]:
+    - generic [ref=f28e5]:
+      - link [ref=f28e7] [cursor=pointer]:
+        - /url: .
+      - navigation [ref=f28e8]:
+        - generic [ref=f28e10]:
+          - link " Home" [ref=f28e11] [cursor=pointer]:
+            - /url: .
+            - generic [ref=f28e12]: 
+            - text: Home
+          - link " Donate" [ref=f28e13] [cursor=pointer]:
+            - /url: donate
+            - generic [ref=f28e14]: 
+            - text: Donate
+          - link " Domains" [ref=f28e15] [cursor=pointer]:
+            - /url: add-domain
+            - generic [ref=f28e16]: 
+            - text: Domains
+          - link " Random" [ref=f28e17] [cursor=pointer]:
+            - /url: email-generator
+            - generic [ref=f28e18]: 
+            - text: Random
+        - generic [ref=f28e23]:
+          - generic [ref=f28e24]:
+            - img "Temporary Email" [ref=f28e25]
+            - text: English
+          - generic [ref=f28e27]: 
+  - main [ref=f28e31]:
+    - generic [ref=f28e33]:
+      - generic [ref=f28e34]: wafilifeautoqa@yopmail.com
+      - generic [ref=f28e35]:
+        - generic [ref=f28e36]:
+          - text: Alias
+          - button "" [ref=f28e37] [cursor=pointer]:
+            - generic [ref=f28e38]: 
+          - text: ":"
+        - generic [ref=f28e39]:
+          - emphasis [ref=f28e40]: alt.xa-5oxhanit
+          - text: "@yopmail.com"
+        - button "" [ref=f28e42] [cursor=pointer]:
+          - generic [ref=f28e43]: 
+    - generic [ref=f28e44]:
+      - generic [ref=f28e46]:
+        - generic [ref=f28e47]:
+          - button "" [ref=f28e49] [cursor=pointer]:
+            - generic [ref=f28e50]: 
+          - button "" [disabled] [ref=f28e52]:
+            - generic [ref=f28e53]: 
+          - button "" [ref=f28e56] [cursor=pointer]:
+            - generic [ref=f28e57]: 
+          - generic [ref=f28e58]:
+            - button "" [disabled] [ref=f28e60]:
+              - generic [ref=f28e61]: 
+            - generic [ref=f28e62]: page 1
+            - button "" [disabled] [ref=f28e64]:
+              - generic [ref=f28e65]: 
+          - generic [ref=f28e67]: 3 mails
+          - button "" [ref=f28e69] [cursor=pointer]:
+            - generic [ref=f28e70]: 
+        - iframe [ref=f28e72]:
+          - generic [ref=f29e2]:
+            - generic [ref=f29e3]: today
+            - generic [ref=f29e4]:
+              - checkbox [ref=f29e6]
+              - button "22:23 care@wafilife.com Your wafilife verification code" [ref=f29e7] [cursor=pointer]:
+                - generic [ref=f29e8]:
+                  - generic [ref=f29e9]: 22:23
+                  - generic [ref=f29e10]: care@wafilife.com
+                - generic [ref=f29e11]: Your wafilife verification code
+            - generic [ref=f29e12]:
+              - checkbox [ref=f29e14]
+              - button "19:57 care@wafilife.com Your wafilife verification code" [ref=f29e15] [cursor=pointer]:
+                - generic [ref=f29e16]:
+                  - generic [ref=f29e17]: 19:57
+                  - generic [ref=f29e18]: care@wafilife.com
+                - generic [ref=f29e19]: Your wafilife verification code
+            - generic [ref=f29e20]:
+              - checkbox [ref=f29e22]
+              - button "18:57 care@wafilife.com Your wafilife verification code" [ref=f29e23] [cursor=pointer]:
+                - generic [ref=f29e24]:
+                  - generic [ref=f29e25]: 18:57
+                  - generic [ref=f29e26]: care@wafilife.com
+                - generic [ref=f29e27]: Your wafilife verification code
+      - iframe [ref=f28e78]:
+        - generic [active] [ref=f31e1]:
+          - banner [ref=f31e2]:
+            - generic [ref=f31e3]:
+              - generic [ref=f31e4]:
+                - button " Deliverability" [ref=f31e5] [cursor=pointer]:
+                  - generic [ref=f31e6]: 
+                  - generic [ref=f31e7]: Deliverability
+                - generic [ref=f31e8]:
+                  - button " Reply" [ref=f31e9] [cursor=pointer]:
+                    - generic [ref=f31e10]: 
+                    - generic [ref=f31e11]: Reply
+                  - button " Forward" [ref=f31e12] [cursor=pointer]:
+                    - generic [ref=f31e13]: 
+                    - generic [ref=f31e14]: Forward
+              - button " Print" [ref=f31e15] [cursor=pointer]:
+                - generic [ref=f31e16]: 
+                - generic [ref=f31e17]: Print
+              - button " Delete" [ref=f31e18] [cursor=pointer]:
+                - generic [ref=f31e19]: 
+                - generic [ref=f31e20]: Delete
+              - button "" [ref=f31e21] [cursor=pointer]:
+                - generic [ref=f31e22]: 
+            - generic [ref=f31e23]:
+              - generic [ref=f31e24]: Your wafilife verification code
+              - generic [ref=f31e25]:
+                - generic [ref=f31e26]: 
+                - generic [ref=f31e27]: <care@wafilife.com>
+              - generic [ref=f31e28]:
+                - generic [ref=f31e29]: 
+                - generic [ref=f31e30]: Wednesday, July 1, 2026 10:23:15 PM
+              - button " Show pictures" [ref=f31e32] [cursor=pointer]:
+                - generic [ref=f31e33]: 
+                - generic [ref=f31e34]: Show pictures
+          - main [ref=f31e35]:
+            - generic [ref=f31e39]:
+              - generic [ref=f31e40]:
+                - img "Wafilife" [ref=f31e42]
+                - heading "Verify your email" [level=2] [ref=f31e44]
+              - generic [ref=f31e46]:
+                - paragraph [ref=f31e47]: Dear User,
+                - paragraph [ref=f31e48]: Use the verification code below to complete your signup to Wafilife.
+                - generic [ref=f31e50]: "2537"
+                - paragraph [ref=f31e51]:
+                  - text: This code expires in
+                  - strong [ref=f31e52]: 5 minutes
+                  - text: .
+                - paragraph [ref=f31e53]: If you didn't request this, you can safely ignore this email.
+              - generic [ref=f31e54]:
+                - text: Call us at
+                - link "+88096-7877-1365" [ref=f31e55] [cursor=pointer]:
+                  - /url: tel:+8809678771365
+                - text: or reply to this email
+              - generic [ref=f31e56]:
+                - img "Wafilife" [ref=f31e58]
+                - paragraph [ref=f31e60]: Wafilife is a leading book shop in Bangladesh. We offer thousands of islamic, general and academic books at a discounted price. We provide good packaging with low shipping cost all over the Bangladesh.
+                - generic [ref=f31e61]:
+                  - paragraph [ref=f31e62]: © 2026 Wafilife. All rights reserved.
+                  - paragraph [ref=f31e63]: www.wafilife.com
+  - contentinfo [ref=f28e81]

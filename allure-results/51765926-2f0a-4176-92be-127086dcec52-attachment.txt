@@ -1,0 +1,16 @@
+
+[Step 1] Navigating to wafilife.com/signin…
+[Popup] Promo not visible — continuing
+[Login] Email login dialog opened
+[YOPmail] Pre-loading inbox for: wafilifeautoqa…
+[YOPmail] Baseline email count: 9
+[OTP] Waiting for OTP screen…
+[OTP] Dialog closed — auto-login
+[OTP] No OTP screen — auto-login detected
+[Login] Logged in successfully
+[Step 1] ✓ Logged in — URL: https://www.wafilife.com/my-account
+
+[Step 2] Clicking লেখক (Authors) from the menu…
+[Step 2] ✓ Authors page — URL: https://www.wafilife.com/cat/books/author
+
+[Step 3] Scrolling to bottom and navigating to next page…

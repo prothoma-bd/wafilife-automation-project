@@ -1,0 +1,590 @@
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - generic [ref=e3]:
+      - img "Wafilife App" [ref=e5]
+      - generic [ref=e6]: Wafilife অ্যাপ ডাউনলোড করুন
+      - link "Google Play" [ref=e7] [cursor=pointer]:
+        - /url: https://play.google.com/store/apps/details?id=com.wafilife.app&hl=bn
+        - img [ref=e8]
+        - text: Google Play
+    - banner [ref=e11]:
+      - generic [ref=e12]:
+        - generic [ref=e13]:
+          - link "Wafilife" [ref=e15] [cursor=pointer]:
+            - /url: /
+            - img "Wafilife" [ref=e16]
+          - search [ref=e20]:
+            - textbox "top-bar-search" [ref=e22]:
+              - /placeholder: বইয়ের নাম ও লেখক দিয়ে অনুসন্ধান করুন
+            - img [ref=e24] [cursor=pointer]
+          - generic [ref=e26]:
+            - link "উইশলিস্ট" [ref=e27] [cursor=pointer]:
+              - /url: /my-account/wishlist
+              - img [ref=e28]
+              - generic [ref=e30]: উইশলিস্ট
+            - link "cart-button" [ref=e31] [cursor=pointer]:
+              - /url: /cart
+              - img [ref=e33]
+              - generic [ref=e36]: শপিং ব্যাগ
+            - link "Authentication" [ref=e38] [cursor=pointer]:
+              - /url: /my-account
+              - img [ref=e39]
+              - generic "Authentication" [ref=e42]: Account
+        - generic [ref=e44]:
+          - link "Wafilife" [ref=e45] [cursor=pointer]:
+            - /url: /
+            - img "Wafilife" [ref=e46]
+          - navigation [ref=e47]:
+            - link "হোম" [ref=e49] [cursor=pointer]:
+              - /url: /
+              - generic [ref=e50]: হোম
+            - generic [ref=e52] [cursor=pointer]:
+              - generic [ref=e53]: বই
+              - img [ref=e55]
+            - link "বিষয়" [ref=e58] [cursor=pointer]:
+              - /url: /cat/books/subject
+              - generic [ref=e59]: বিষয়
+            - link "লেখক" [ref=e61] [cursor=pointer]:
+              - /url: /cat/books/author
+              - generic [ref=e62]: লেখক
+            - link "প্রকাশক" [ref=e64] [cursor=pointer]:
+              - /url: /cat/books/publisher
+              - generic [ref=e65]: প্রকাশক
+            - link "আজকের অফার" [ref=e67] [cursor=pointer]:
+              - /url: /online-book-fair
+              - generic [ref=e68]: আজকের অফার
+            - link "প্রি-অর্ডার" [ref=e70] [cursor=pointer]:
+              - /url: /preorder
+              - generic [ref=e71]: প্রি-অর্ডার
+            - link "ফুড" [ref=e73] [cursor=pointer]:
+              - /url: /food-products
+              - generic [ref=e74]: ফুড
+            - link "লাইফস্টাইল" [ref=e76] [cursor=pointer]:
+              - /url: /lifestyle-products
+              - generic [ref=e77]: লাইফস্টাইল
+            - link "গ্যাজেট" [ref=e79] [cursor=pointer]:
+              - /url: /gadgets
+              - generic [ref=e80]: গ্যাজেট
+            - link "স্টেশনারী" [ref=e82] [cursor=pointer]:
+              - /url: /cat/products/stationary-item
+              - generic [ref=e83]: স্টেশনারী
+            - link "কর্পোরেট" [ref=e85] [cursor=pointer]:
+              - /url: /corporate
+              - generic [ref=e86]: কর্পোরেট
+          - generic [ref=e87]:
+            - button "Search Toggle" [ref=e88] [cursor=pointer]:
+              - img [ref=e89]
+            - link [ref=e91] [cursor=pointer]:
+              - /url: /my-account/wishlist
+              - img [ref=e92]
+            - link "cart-button" [ref=e94] [cursor=pointer]:
+              - /url: /cart
+              - img [ref=e96]
+            - link [ref=e100] [cursor=pointer]:
+              - /url: /my-account
+              - img [ref=e101]
+    - main [ref=e104]:
+      - generic [ref=e106]:
+        - generic [ref=e107]:
+          - heading "লেখক" [level=3] [ref=e108]
+          - search [ref=e111]:
+            - textbox "_R_j5fiv5tijb_" [ref=e113]:
+              - /placeholder: বইয়ের নাম ও লেখক দিয়ে অনুসন্ধান করুন
+            - img [ref=e115] [cursor=pointer]
+        - generic [ref=e118]:
+          - generic [ref=e119]:
+            - link "Mahbub Hossain Mahbub Hossain" [ref=e120] [cursor=pointer]:
+              - /url: /cat/books/author/mahbub-hossain
+              - generic [ref=e121]:
+                - img "Mahbub Hossain" [ref=e123]
+                - heading "Mahbub Hossain" [level=3] [ref=e124]
+            - link "Mahbub ul Haq Mahbub ul Haq" [ref=e125] [cursor=pointer]:
+              - /url: /cat/books/author/mahbub-ul-haq
+              - generic [ref=e126]:
+                - img "Mahbub ul Haq" [ref=e128]
+                - heading "Mahbub ul Haq" [level=3] [ref=e129]
+            - link "Mahbubur Rahman Mahbubur Rahman" [ref=e130] [cursor=pointer]:
+              - /url: /cat/books/author/mahbubur-rahman
+              - generic [ref=e131]:
+                - img "Mahbubur Rahman" [ref=e133]
+                - heading "Mahbubur Rahman" [level=3] [ref=e134]
+            - link "Mahendra P Lama Mahendra P Lama" [ref=e135] [cursor=pointer]:
+              - /url: /cat/books/author/mahendra-p-lama
+              - generic [ref=e136]:
+                - img "Mahendra P Lama" [ref=e138]
+                - heading "Mahendra P Lama" [level=3] [ref=e139]
+            - link "Mahfuz Ullah Mahfuz Ullah" [ref=e140] [cursor=pointer]:
+              - /url: /cat/books/author/mahfuz-ullah
+              - generic [ref=e141]:
+                - img "Mahfuz Ullah" [ref=e143]
+                - heading "Mahfuz Ullah" [level=3] [ref=e144]
+            - link "Mahfuzur Rahman Mahfuzur Rahman" [ref=e145] [cursor=pointer]:
+              - /url: /cat/books/author/mahfuzur-rahman
+              - generic [ref=e146]:
+                - img "Mahfuzur Rahman" [ref=e148]
+                - heading "Mahfuzur Rahman" [level=3] [ref=e149]
+            - link "Mahmood Ahmad Ghadanfar Mahmood Ahmad Ghadanfar" [ref=e150] [cursor=pointer]:
+              - /url: /cat/books/author/mahmood-ahmad-ghadanfar
+              - generic [ref=e151]:
+                - img "Mahmood Ahmad Ghadanfar" [ref=e153]
+                - heading "Mahmood Ahmad Ghadanfar" [level=3] [ref=e154]
+            - link "Mahmuda Bari Mahmuda Bari" [ref=e155] [cursor=pointer]:
+              - /url: /cat/books/author/mahmuda-bari
+              - generic [ref=e156]:
+                - img "Mahmuda Bari" [ref=e158]
+                - heading "Mahmuda Bari" [level=3] [ref=e159]
+            - link "Mahmudul Alam Mahmudul Alam" [ref=e160] [cursor=pointer]:
+              - /url: /cat/books/author/mahmudul-alam
+              - generic [ref=e161]:
+                - img "Mahmudul Alam" [ref=e163]
+                - heading "Mahmudul Alam" [level=3] [ref=e164]
+            - link "Majdi Muhammad Ash Shahawi Majdi Muhammad Ash Shahawi" [ref=e165] [cursor=pointer]:
+              - /url: /cat/books/author/majdi-muhammad-ash-shahawi
+              - generic [ref=e166]:
+                - img "Majdi Muhammad Ash Shahawi" [ref=e168]
+                - heading "Majdi Muhammad Ash Shahawi" [level=3] [ref=e169]
+            - link "Majed S. Al-Rassi Majed S. Al-Rassi" [ref=e170] [cursor=pointer]:
+              - /url: /cat/books/author/majed-s-al-rassi
+              - generic [ref=e171]:
+                - img "Majed S. Al-Rassi" [ref=e173]
+                - heading "Majed S. Al-Rassi" [level=3] [ref=e174]
+            - link "Manjula Chaudhary Manjula Chaudhary" [ref=e175] [cursor=pointer]:
+              - /url: /cat/books/author/manjula-chaudhary
+              - generic [ref=e176]:
+                - img "Manjula Chaudhary" [ref=e178]
+                - heading "Manjula Chaudhary" [level=3] [ref=e179]
+            - link "Marianna Pascal Marianna Pascal" [ref=e180] [cursor=pointer]:
+              - /url: /cat/books/author/marianna-pascal
+              - generic [ref=e181]:
+                - img "Marianna Pascal" [ref=e183]
+                - heading "Marianna Pascal" [level=3] [ref=e184]
+            - link "Mark Twain Mark Twain" [ref=e185] [cursor=pointer]:
+              - /url: /cat/books/author/mark-twain-author
+              - generic [ref=e186]:
+                - img "Mark Twain" [ref=e188]
+                - heading "Mark Twain" [level=3] [ref=e189]
+            - link "Mashhur Hasan Salman Mashhur Hasan Salman" [ref=e190] [cursor=pointer]:
+              - /url: /cat/books/author/mashhur-hasan-salman
+              - generic [ref=e191]:
+                - img "Mashhur Hasan Salman" [ref=e193]
+                - heading "Mashhur Hasan Salman" [level=3] [ref=e194]
+            - link "Masudul Hasan Roni Masudul Hasan Roni" [ref=e195] [cursor=pointer]:
+              - /url: /cat/books/author/masudul-hasan-roni
+              - generic [ref=e196]:
+                - img "Masudul Hasan Roni" [ref=e198]
+                - heading "Masudul Hasan Roni" [level=3] [ref=e199]
+            - link "Matt Yarrington Matt Yarrington" [ref=e200] [cursor=pointer]:
+              - /url: /cat/books/author/matt-yarrington
+              - generic [ref=e201]:
+                - img "Matt Yarrington" [ref=e203]
+                - heading "Matt Yarrington" [level=3] [ref=e204]
+            - link "Maulana Wahiduddin Khan Maulana Wahiduddin Khan" [ref=e205] [cursor=pointer]:
+              - /url: /cat/books/author/maulana-wahiduddin-khan
+              - generic [ref=e206]:
+                - img "Maulana Wahiduddin Khan" [ref=e208]
+                - heading "Maulana Wahiduddin Khan" [level=3] [ref=e209]
+            - link "Maulivi Abdul Aziz Maulivi Abdul Aziz" [ref=e210] [cursor=pointer]:
+              - /url: /cat/books/author/maulivi-abdul-aziz
+              - generic [ref=e211]:
+                - img "Maulivi Abdul Aziz" [ref=e213]
+                - heading "Maulivi Abdul Aziz" [level=3] [ref=e214]
+            - link "Maulvi Abdul Aziz Maulvi Abdul Aziz" [ref=e215] [cursor=pointer]:
+              - /url: /cat/books/author/maulvi-abdul-aziz
+              - generic [ref=e216]:
+                - img "Maulvi Abdul Aziz" [ref=e218]
+                - heading "Maulvi Abdul Aziz" [level=3] [ref=e219]
+            - link "Md. Abdul Baten (Methun) Md. Abdul Baten (Methun)" [ref=e220] [cursor=pointer]:
+              - /url: /cat/books/author/md-abdul-baten-methun
+              - generic [ref=e221]:
+                - img "Md. Abdul Baten (Methun)" [ref=e223]
+                - heading "Md. Abdul Baten (Methun)" [level=3] [ref=e224]
+            - link "Md. Abdul Baten (Methun) Md. Abdul Baten (Methun)" [ref=e225] [cursor=pointer]:
+              - /url: /cat/books/author/md-abdul-baten-methun
+              - generic [ref=e226]:
+                - img "Md. Abdul Baten (Methun)" [ref=e228]
+                - heading "Md. Abdul Baten (Methun)" [level=3] [ref=e229]
+            - link "Md. Abdul Hye Md. Abdul Hye" [ref=e230] [cursor=pointer]:
+              - /url: /cat/books/author/md-abdul-hye
+              - generic [ref=e231]:
+                - img "Md. Abdul Hye" [ref=e233]
+                - heading "Md. Abdul Hye" [level=3] [ref=e234]
+            - link "Md. Abdur Razzak Md. Abdur Razzak" [ref=e235] [cursor=pointer]:
+              - /url: /cat/books/author/md-abdur-razzak
+              - generic [ref=e236]:
+                - img "Md. Abdur Razzak" [ref=e238]
+                - heading "Md. Abdur Razzak" [level=3] [ref=e239]
+            - link "Md. Abdur Razzak Mia Md. Abdur Razzak Mia" [ref=e240] [cursor=pointer]:
+              - /url: /cat/books/author/md-abdur-razzak-mia
+              - generic [ref=e241]:
+                - img "Md. Abdur Razzak Mia" [ref=e243]
+                - heading "Md. Abdur Razzak Mia" [level=3] [ref=e244]
+            - link "Md. Abdus Sattar Md. Abdus Sattar" [ref=e245] [cursor=pointer]:
+              - /url: /cat/books/author/md-abdus-sattar
+              - generic [ref=e246]:
+                - img "Md. Abdus Sattar" [ref=e248]
+                - heading "Md. Abdus Sattar" [level=3] [ref=e249]
+            - link "Md. Abu Bokar Siddik (Razu) Md. Abu Bokar Siddik (Razu)" [ref=e250] [cursor=pointer]:
+              - /url: /cat/books/author/md-abu-bokar-siddik-razu
+              - generic [ref=e251]:
+                - img "Md. Abu Bokar Siddik (Razu)" [ref=e253]
+                - heading "Md. Abu Bokar Siddik (Razu)" [level=3] [ref=e254]
+            - link "Md. Abu Zobaer Al - Mukul Md. Abu Zobaer Al - Mukul" [ref=e255] [cursor=pointer]:
+              - /url: /cat/books/author/md-abu-zobaer-al-mukul
+              - generic [ref=e256]:
+                - img "Md. Abu Zobaer Al - Mukul" [ref=e258]
+                - heading "Md. Abu Zobaer Al - Mukul" [level=3] [ref=e259]
+            - link "Md. Ahsan Ullah Md. Ahsan Ullah" [ref=e260] [cursor=pointer]:
+              - /url: /cat/books/author/md-ahsan-ullah
+              - generic [ref=e261]:
+                - img "Md. Ahsan Ullah" [ref=e263]
+                - heading "Md. Ahsan Ullah" [level=3] [ref=e264]
+            - link "Md. Aktar Hossain Md. Aktar Hossain" [ref=e265] [cursor=pointer]:
+              - /url: /cat/books/author/md-aktar-hossain
+              - generic [ref=e266]:
+                - img "Md. Aktar Hossain" [ref=e268]
+                - heading "Md. Aktar Hossain" [level=3] [ref=e269]
+            - link "Md. Al-Amin (Choton) Md. Al-Amin (Choton)" [ref=e270] [cursor=pointer]:
+              - /url: /cat/books/author/md-al-amin-choton
+              - generic [ref=e271]:
+                - img "Md. Al-Amin (Choton)" [ref=e273]
+                - heading "Md. Al-Amin (Choton)" [level=3] [ref=e274]
+            - link "Md. Amor Faruk Ripon Md. Amor Faruk Ripon" [ref=e275] [cursor=pointer]:
+              - /url: /cat/books/author/md-amor-faruk-ripon
+              - generic [ref=e276]:
+                - img "Md. Amor Faruk Ripon" [ref=e278]
+                - heading "Md. Amor Faruk Ripon" [level=3] [ref=e279]
+            - link "Md. Asaduzzaman Md. Asaduzzaman" [ref=e280] [cursor=pointer]:
+              - /url: /cat/books/author/md-asaduzzaman
+              - generic [ref=e281]:
+                - img "Md. Asaduzzaman" [ref=e283]
+                - heading "Md. Asaduzzaman" [level=3] [ref=e284]
+            - link "Md. Badiuzzaman Md. Badiuzzaman" [ref=e285] [cursor=pointer]:
+              - /url: /cat/books/author/md-badiuzzaman
+              - generic [ref=e286]:
+                - img "Md. Badiuzzaman" [ref=e288]
+                - heading "Md. Badiuzzaman" [level=3] [ref=e289]
+            - link "Md. Benzeer Rizvee Md. Benzeer Rizvee" [ref=e290] [cursor=pointer]:
+              - /url: /cat/books/author/md-benzeer-rizvee
+              - generic [ref=e291]:
+                - img "Md. Benzeer Rizvee" [ref=e293]
+                - heading "Md. Benzeer Rizvee" [level=3] [ref=e294]
+            - link "Md. Benzeer Rizvee Md. Benzeer Rizvee" [ref=e295] [cursor=pointer]:
+              - /url: /cat/books/author/md-benzeer-rizvee
+              - generic [ref=e296]:
+                - img "Md. Benzeer Rizvee" [ref=e298]
+                - heading "Md. Benzeer Rizvee" [level=3] [ref=e299]
+            - link "Md. Elias Hossain Md. Elias Hossain" [ref=e300] [cursor=pointer]:
+              - /url: /cat/books/author/md-elias-hossain
+              - generic [ref=e301]:
+                - img "Md. Elias Hossain" [ref=e303]
+                - heading "Md. Elias Hossain" [level=3] [ref=e304]
+            - link "Md. Faruk Hossain Md. Faruk Hossain" [ref=e305] [cursor=pointer]:
+              - /url: /cat/books/author/md-faruk-hossain
+              - generic [ref=e306]:
+                - img "Md. Faruk Hossain" [ref=e308]
+                - heading "Md. Faruk Hossain" [level=3] [ref=e309]
+            - link "Md. Fazlul Haque Md. Fazlul Haque" [ref=e310] [cursor=pointer]:
+              - /url: /cat/books/author/md-fazlul-haque
+              - generic [ref=e311]:
+                - img "Md. Fazlul Haque" [ref=e313]
+                - heading "Md. Fazlul Haque" [level=3] [ref=e314]
+            - link "Md. Ferdaus Rahman Md. Ferdaus Rahman" [ref=e315] [cursor=pointer]:
+              - /url: /cat/books/author/md-ferdaus-rahman
+              - generic [ref=e316]:
+                - img "Md. Ferdaus Rahman" [ref=e318]
+                - heading "Md. Ferdaus Rahman" [level=3] [ref=e319]
+            - link "Md. Golam Rabbani Md. Golam Rabbani" [ref=e320] [cursor=pointer]:
+              - /url: /cat/books/author/md-golam-rabbani
+              - generic [ref=e321]:
+                - img "Md. Golam Rabbani" [ref=e323]
+                - heading "Md. Golam Rabbani" [level=3] [ref=e324]
+            - link "Md. Habibur Rahman Md. Habibur Rahman" [ref=e325] [cursor=pointer]:
+              - /url: /cat/books/author/md-habibur-rahman
+              - generic [ref=e326]:
+                - img "Md. Habibur Rahman" [ref=e328]
+                - heading "Md. Habibur Rahman" [level=3] [ref=e329]
+            - link "Md. Hafizar Rahaman Md. Hafizar Rahaman" [ref=e330] [cursor=pointer]:
+              - /url: /cat/books/author/md-hafizar-rahaman
+              - generic [ref=e331]:
+                - img "Md. Hafizar Rahaman" [ref=e333]
+                - heading "Md. Hafizar Rahaman" [level=3] [ref=e334]
+            - link "Md. Haseeb Kabir Md. Haseeb Kabir" [ref=e335] [cursor=pointer]:
+              - /url: /cat/books/author/md-haseeb-kabir
+              - generic [ref=e336]:
+                - img "Md. Haseeb Kabir" [ref=e338]
+                - heading "Md. Haseeb Kabir" [level=3] [ref=e339]
+            - link "Md. Imran Hasan Md. Imran Hasan" [ref=e340] [cursor=pointer]:
+              - /url: /cat/books/author/md-imran-hasan
+              - generic [ref=e341]:
+                - img "Md. Imran Hasan" [ref=e343]
+                - heading "Md. Imran Hasan" [level=3] [ref=e344]
+            - link "Md. Injamamul Sarwar Shuvo Md. Injamamul Sarwar Shuvo" [ref=e345] [cursor=pointer]:
+              - /url: /cat/books/author/md-injamamul-sarwar-shuvo
+              - generic [ref=e346]:
+                - img "Md. Injamamul Sarwar Shuvo" [ref=e348]
+                - heading "Md. Injamamul Sarwar Shuvo" [level=3] [ref=e349]
+            - link "Md. Iqbal Faruk Md. Iqbal Faruk" [ref=e350] [cursor=pointer]:
+              - /url: /cat/books/author/md-iqbal-faruk
+              - generic [ref=e351]:
+                - img "Md. Iqbal Faruk" [ref=e353]
+                - heading "Md. Iqbal Faruk" [level=3] [ref=e354]
+            - link "Md. Iqbal Hossain Rony Md. Iqbal Hossain Rony" [ref=e355] [cursor=pointer]:
+              - /url: /cat/books/author/md-iqbal-hossain-rony
+              - generic [ref=e356]:
+                - img "Md. Iqbal Hossain Rony" [ref=e358]
+                - heading "Md. Iqbal Hossain Rony" [level=3] [ref=e359]
+            - link "Md. Jamal Hossain Md. Jamal Hossain" [ref=e360] [cursor=pointer]:
+              - /url: /cat/books/author/md-jamal-hossain
+              - generic [ref=e361]:
+                - img "Md. Jamal Hossain" [ref=e363]
+                - heading "Md. Jamal Hossain" [level=3] [ref=e364]
+            - link "Md. Jamal Uddin Jamy Md. Jamal Uddin Jamy" [ref=e365] [cursor=pointer]:
+              - /url: /cat/books/author/md-jamal-uddin-jamy
+              - generic [ref=e366]:
+                - img "Md. Jamal Uddin Jamy" [ref=e368]
+                - heading "Md. Jamal Uddin Jamy" [level=3] [ref=e369]
+            - link "Md. Kamruzzaman Md. Kamruzzaman" [ref=e370] [cursor=pointer]:
+              - /url: /cat/books/author/md-kamruzzaman
+              - generic [ref=e371]:
+                - img "Md. Kamruzzaman" [ref=e373]
+                - heading "Md. Kamruzzaman" [level=3] [ref=e374]
+            - link "Md. Khalilur Rahman Md. Khalilur Rahman" [ref=e375] [cursor=pointer]:
+              - /url: /cat/books/author/md-khalilur-rahman
+              - generic [ref=e376]:
+                - img "Md. Khalilur Rahman" [ref=e378]
+                - heading "Md. Khalilur Rahman" [level=3] [ref=e379]
+            - link "Md. Liton Ali Md. Liton Ali" [ref=e380] [cursor=pointer]:
+              - /url: /cat/books/author/md-liton-ali
+              - generic [ref=e381]:
+                - img "Md. Liton Ali" [ref=e383]
+                - heading "Md. Liton Ali" [level=3] [ref=e384]
+            - link "Md. Majharul Islam Md. Majharul Islam" [ref=e385] [cursor=pointer]:
+              - /url: /cat/books/author/md-majharul-islam
+              - generic [ref=e386]:
+                - img "Md. Majharul Islam" [ref=e388]
+                - heading "Md. Majharul Islam" [level=3] [ref=e389]
+            - link "Md. Maksudul Haque Khan Md. Maksudul Haque Khan" [ref=e390] [cursor=pointer]:
+              - /url: /cat/books/author/md-maksudul-haque-khan
+              - generic [ref=e391]:
+                - img "Md. Maksudul Haque Khan" [ref=e393]
+                - heading "Md. Maksudul Haque Khan" [level=3] [ref=e394]
+            - link "Md. Masud Rana Md. Masud Rana" [ref=e395] [cursor=pointer]:
+              - /url: /cat/books/author/md-masud-rana
+              - generic [ref=e396]:
+                - img "Md. Masud Rana" [ref=e398]
+                - heading "Md. Masud Rana" [level=3] [ref=e399]
+            - link "Md. Matiul Islam Md. Matiul Islam" [ref=e400] [cursor=pointer]:
+              - /url: /cat/books/author/md-matiul-islam
+              - generic [ref=e401]:
+                - img "Md. Matiul Islam" [ref=e403]
+                - heading "Md. Matiul Islam" [level=3] [ref=e404]
+            - link "Md. Mofijur Rahman Md. Mofijur Rahman" [ref=e405] [cursor=pointer]:
+              - /url: /cat/books/author/md-mofijur-rahman
+              - generic [ref=e406]:
+                - img "Md. Mofijur Rahman" [ref=e408]
+                - heading "Md. Mofijur Rahman" [level=3] [ref=e409]
+            - link "Md. Mofizur Rahman Mahfuz Md. Mofizur Rahman Mahfuz" [ref=e410] [cursor=pointer]:
+              - /url: /cat/books/author/md-mofizur-rahman-mahfuz
+              - generic [ref=e411]:
+                - img "Md. Mofizur Rahman Mahfuz" [ref=e413]
+                - heading "Md. Mofizur Rahman Mahfuz" [level=3] [ref=e414]
+            - link "Md. Mohidur Rahman (M.A) Md. Mohidur Rahman (M.A)" [ref=e415] [cursor=pointer]:
+              - /url: /cat/books/author/md-mohidur-rahman-m-a
+              - generic [ref=e416]:
+                - img "Md. Mohidur Rahman (M.A)" [ref=e418]
+                - heading "Md. Mohidur Rahman (M.A)" [level=3] [ref=e419]
+          - generic [ref=e420]:
+            - generic [ref=e421]: 61 - 120 of 18610 items
+            - list [ref=e423]:
+              - listitem "上一页" [ref=e424] [cursor=pointer]:
+                - link [ref=e425]:
+                  - /url: /cat/books/author?page=1
+                  - img [ref=e426]
+              - listitem "1" [ref=e428] [cursor=pointer]:
+                - link "1" [ref=e429]:
+                  - /url: /cat/books/author?page=1
+              - listitem "2" [ref=e430] [cursor=pointer]:
+                - link "2" [ref=e431]:
+                  - /url: /cat/books/author?page=2
+              - listitem "3" [ref=e432] [cursor=pointer]:
+                - link "3" [ref=e433]:
+                  - /url: /cat/books/author?page=3
+              - listitem "4" [ref=e434] [cursor=pointer]:
+                - link "4" [ref=e435]:
+                  - /url: /cat/books/author?page=4
+              - listitem "5" [ref=e436] [cursor=pointer]:
+                - link "5" [ref=e437]:
+                  - /url: /cat/books/author?page=5
+              - listitem "向后 5 页" [ref=e438] [cursor=pointer]:
+                - button "next page" [ref=e439]: •••
+              - listitem "311" [ref=e440] [cursor=pointer]:
+                - link "311" [ref=e441]:
+                  - /url: /cat/books/author?page=311
+              - listitem "下一页" [ref=e442] [cursor=pointer]:
+                - link [ref=e443]:
+                  - /url: /cat/books/author?page=3
+                  - img [ref=e444]
+              - listitem
+      - generic [ref=e447]:
+        - generic [ref=e449]:
+          - heading "Make your online shop easier with our mobile app" [level=2] [ref=e450]
+          - paragraph [ref=e451]: Wafilife makes Islamic shopping easy—order authentic books, gifts, and lifestyle products delivered straight to your doorstep.
+          - link "Play Store" [ref=e453] [cursor=pointer]:
+            - /url: https://play.google.com/store/apps/details?id=com.wafilife.app&hl=en
+            - img "Play Store" [ref=e454]
+        - img "App Thumbnail" [ref=e456]
+    - contentinfo [ref=e457]:
+      - generic [ref=e459]:
+        - generic [ref=e460]:
+          - generic [ref=e461]:
+            - link "Wafilife" [ref=e462] [cursor=pointer]:
+              - /url: /
+              - img "Wafilife" [ref=e463]
+            - paragraph [ref=e464]: Wafilife is a leading book shop in Bangladesh. We offer thousands of islamic, general and academic books at a discounted price. We provide good packaging with low shipping cost all over the Bangladesh.
+          - list [ref=e465]:
+            - listitem [ref=e466]:
+              - link "facebook" [ref=e467] [cursor=pointer]:
+                - /url: https://www.facebook.com/wafilife
+                - img "facebook" [ref=e468]
+            - listitem [ref=e469]:
+              - link "instagram" [ref=e470] [cursor=pointer]:
+                - /url: https://www.instagram.com/wafi.life
+                - img "instagram" [ref=e471]
+            - listitem [ref=e472]:
+              - link "youtube" [ref=e473] [cursor=pointer]:
+                - /url: https://www.youtube.com/c/wafilifebd
+                - img "youtube" [ref=e474]
+        - generic [ref=e475]:
+          - heading "প্রয়োজনীয় লিংক" [level=3] [ref=e476]
+          - list [ref=e477]:
+            - listitem [ref=e478]:
+              - link "যোগাযোগ করুন" [ref=e479] [cursor=pointer]:
+                - /url: /contact-us
+                - generic [ref=e480]: যোগাযোগ করুন
+            - listitem [ref=e481]:
+              - link "শপিং ব্যাগ" [ref=e482] [cursor=pointer]:
+                - /url: /cart
+                - generic [ref=e483]: শপিং ব্যাগ
+            - listitem [ref=e484]:
+              - link "প্রশ্নোত্তর" [ref=e485] [cursor=pointer]:
+                - /url: /questions-answers
+                - generic [ref=e486]: প্রশ্নোত্তর
+            - listitem [ref=e487]:
+              - link "কিভাবে কেনাকাটা করবেন ?" [ref=e488] [cursor=pointer]:
+                - /url: /shopping-guide
+                - generic [ref=e489]: কিভাবে কেনাকাটা করবেন ?
+            - listitem [ref=e490]:
+              - link "ক্যারিয়ার" [ref=e491] [cursor=pointer]:
+                - /url: /careers
+                - generic [ref=e492]: ক্যারিয়ার
+            - listitem [ref=e493]:
+              - link "শর্তাবলী" [ref=e494] [cursor=pointer]:
+                - /url: /terms
+                - generic [ref=e495]: শর্তাবলী
+            - listitem [ref=e496]:
+              - link "রিফান্ড নীতিমালা" [ref=e497] [cursor=pointer]:
+                - /url: /refund-policy
+                - generic [ref=e498]: রিফান্ড নীতিমালা
+            - listitem [ref=e499]:
+              - link "প্রাইভেসী পলিসি" [ref=e500] [cursor=pointer]:
+                - /url: /privacy-policy
+                - generic [ref=e501]: প্রাইভেসী পলিসি
+        - generic [ref=e502]:
+          - heading "জনপ্রিয়" [level=3] [ref=e503]
+          - list [ref=e504]:
+            - listitem [ref=e505]:
+              - link "আপনার পছন্দের তালিকা" [ref=e506] [cursor=pointer]:
+                - /url: /my-account/wishlist
+                - generic [ref=e507]: আপনার পছন্দের তালিকা
+            - listitem [ref=e508]:
+              - link "জেনারেল ও অ্যাকাডেমিক বই" [ref=e509] [cursor=pointer]:
+                - /url: /general-books
+                - generic [ref=e510]: জেনারেল ও অ্যাকাডেমিক বই
+            - listitem [ref=e511]:
+              - link "ড. খোন্দকার আব্দুল্লাহ জাহাঙ্গীর এর বই" [ref=e512] [cursor=pointer]:
+                - /url: /cat/books/author/dr-khandkar-abdullah-jahangir
+                - generic [ref=e513]: ড. খোন্দকার আব্দুল্লাহ জাহাঙ্গীর এর বই
+            - listitem [ref=e514]:
+              - link "আরিফ আজাদ এর বই" [ref=e515] [cursor=pointer]:
+                - /url: /cat/books/author/আরিফ-আজাদ
+                - generic [ref=e516]: আরিফ আজাদ এর বই
+            - listitem [ref=e517]:
+              - link "প্রি-অর্ডার" [ref=e518] [cursor=pointer]:
+                - /url: /preorder
+                - generic [ref=e519]: প্রি-অর্ডার
+            - listitem [ref=e520]:
+              - link "প্যাকেজ" [ref=e521] [cursor=pointer]:
+                - /url: /cat/books/subject/প্যাকেজ
+                - generic [ref=e522]: প্যাকেজ
+            - listitem [ref=e523]:
+              - link "ইলেকট্রনিক্স" [ref=e524] [cursor=pointer]:
+                - /url: /gadgets
+                - generic [ref=e525]: ইলেকট্রনিক্স
+        - generic [ref=e526]:
+          - heading "যোগাযোগ" [level=3] [ref=e527]
+          - list [ref=e528]:
+            - listitem [ref=e529]:
+              - img [ref=e531]
+              - 'link "Head Office: House 310, Road 21 Mohakhali DOHS, Dhaka-1206" [ref=e534] [cursor=pointer]':
+                - /url: /
+                - generic [ref=e535]: "Head Office:"
+                - generic [ref=e536]: House 310, Road 21 Mohakhali DOHS, Dhaka-1206
+            - listitem [ref=e537]:
+              - img [ref=e539]
+              - 'link "Phone: 096-7877-1365" [ref=e541] [cursor=pointer]':
+                - /url: /
+                - generic [ref=e542]: "Phone:"
+                - generic [ref=e543]: 096-7877-1365
+            - listitem [ref=e544]:
+              - img [ref=e546]
+              - link "sales@wafilife.com" [ref=e549] [cursor=pointer]:
+                - /url: /
+                - generic [ref=e550]: sales@wafilife.com
+        - generic [ref=e551]:
+          - heading "Subscribe Now" [level=3] [ref=e552]
+          - paragraph [ref=e553]: Subscribe your email for newsletter and featured news based on your interest
+          - generic [ref=e554]:
+            - img [ref=e556]
+            - textbox "Write your email here" [ref=e560]
+            - button "Subscribe Button" [ref=e561] [cursor=pointer]:
+              - img [ref=e562]
+      - generic [ref=e567]:
+        - paragraph [ref=e568]:
+          - text: © Copyright 2026
+          - link "Wafi Solutions" [ref=e569] [cursor=pointer]:
+            - /url: https://www.wafisolutions.com
+          - text: All rights reserved
+        - list [ref=e570]:
+          - listitem [ref=e571]:
+            - link "Master Card" [ref=e572] [cursor=pointer]:
+              - /url: /
+              - img "Master Card" [ref=e573]
+          - listitem [ref=e574]:
+            - link "Visa" [ref=e575] [cursor=pointer]:
+              - /url: /
+              - img "Visa" [ref=e576]
+          - listitem [ref=e577]:
+            - link "payment-bkash" [ref=e578] [cursor=pointer]:
+              - /url: /
+              - img "payment-bkash" [ref=e579]
+          - listitem [ref=e580]:
+            - link "payment-nagad" [ref=e581] [cursor=pointer]:
+              - /url: /
+              - img "payment-nagad" [ref=e582]
+          - listitem [ref=e583]:
+            - link "payment-rocket" [ref=e584] [cursor=pointer]:
+              - /url: /
+              - img "payment-rocket" [ref=e585]
+  - region "Notifications Alt+T"
+  - dialog / [ref=e586]:
+    - generic [ref=e588]:
+      - button "Close popup" [ref=e589] [cursor=pointer]:
+        - img [ref=e590]
+      - link / [ref=e592] [cursor=pointer]:
+        - /url: https://www.wafilife.com/online-book-fair
+        - img / [ref=e593]
+  - alert [ref=e594]
+```

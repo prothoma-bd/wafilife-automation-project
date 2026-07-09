@@ -1,0 +1,31 @@
+
+[Step 1] Navigating to wafilife.com/signin …
+[OTP] Fetching OTP …
+Mailinator API HTTP 403 — try 1/8
+Waiting for OTP email… attempt 2/8
+Mailinator API HTTP 403 — try 2/8
+Waiting for OTP email… attempt 3/8
+Mailinator API HTTP 403 — try 3/8
+Waiting for OTP email… attempt 4/8
+Mailinator API HTTP 403 — try 4/8
+Waiting for OTP email… attempt 5/8
+Mailinator API HTTP 403 — try 5/8
+Waiting for OTP email… attempt 6/8
+Mailinator API HTTP 403 — try 6/8
+Waiting for OTP email… attempt 7/8
+Mailinator API HTTP 403 — try 7/8
+Waiting for OTP email… attempt 8/8
+Mailinator API HTTP 403 — try 8/8
+Waiting for OTP email… attempt 9/8
+
+══════════════════════════════════════════════════════════════
+  MANUAL OTP REQUIRED
+  1. Open mailinator.com/v4/public/inboxes.jsp?to=wafilife.autoqa
+     in your regular Chrome browser
+  2. Solve Cloudflare challenge → find OTP email
+  3. Type the 4-digit OTP into the 4 boxes in the TEST browser
+  4. Click সাবমিট
+  5. Click the ▶ Resume button in the Playwright Inspector panel
+══════════════════════════════════════════════════════════════
+
+[Step 1] Waiting for login dialog to close …

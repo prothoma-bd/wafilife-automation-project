@@ -1,0 +1,2 @@
+[     473ms] [ERROR] Failed to load resource: net::ERR_CERT_COMMON_NAME_INVALID @ https://chat-agent.wafisoftware.com/packs/js/sdk.js:0
+[   46261ms] [ERROR] Failed to load resource: net::ERR_CERT_COMMON_NAME_INVALID @ https://chat-agent.wafisoftware.com/packs/js/sdk.js:0

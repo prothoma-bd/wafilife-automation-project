@@ -1,0 +1,329 @@
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - generic [ref=e3]:
+      - img "Wafilife App" [ref=e5]
+      - generic [ref=e6]: Wafilife অ্যাপ ডাউনলোড করুন
+      - link "Google Play" [ref=e7] [cursor=pointer]:
+        - /url: https://play.google.com/store/apps/details?id=com.wafilife.app&hl=bn
+        - img [ref=e8]
+        - text: Google Play
+    - banner [ref=e11]:
+      - generic [ref=e12]:
+        - generic [ref=e13]:
+          - link "Wafilife" [ref=e15] [cursor=pointer]:
+            - /url: /
+            - img "Wafilife" [ref=e16]
+          - search [ref=e20]:
+            - textbox "top-bar-search" [ref=e22]:
+              - /placeholder: বইয়ের নাম ও লেখক দিয়ে অনুসন্ধান করুন
+            - img [ref=e24] [cursor=pointer]
+          - generic [ref=e26]:
+            - link "উইশলিস্ট" [ref=e27] [cursor=pointer]:
+              - /url: /my-account/wishlist
+              - img [ref=e28]
+              - generic [ref=e30]: উইশলিস্ট
+            - link "cart-button" [ref=e31] [cursor=pointer]:
+              - /url: /cart
+              - img [ref=e33]
+              - generic [ref=e36]: শপিং ব্যাগ
+            - link "Authentication" [ref=e38] [cursor=pointer]:
+              - /url: /my-account
+              - img [ref=e39]
+              - generic "Authentication" [ref=e42]: Account
+        - generic [ref=e44]:
+          - link "Wafilife" [ref=e45] [cursor=pointer]:
+            - /url: /
+            - img "Wafilife" [ref=e46]
+          - navigation [ref=e47]:
+            - link "হোম" [ref=e49] [cursor=pointer]:
+              - /url: /
+              - generic [ref=e50]: হোম
+            - generic [ref=e52] [cursor=pointer]:
+              - generic [ref=e53]: বই
+              - img [ref=e55]
+            - link "বিষয়" [ref=e58] [cursor=pointer]:
+              - /url: /cat/books/subject
+              - generic [ref=e59]: বিষয়
+            - link "লেখক" [ref=e61] [cursor=pointer]:
+              - /url: /cat/books/author
+              - generic [ref=e62]: লেখক
+            - link "প্রকাশক" [ref=e64] [cursor=pointer]:
+              - /url: /cat/books/publisher
+              - generic [ref=e65]: প্রকাশক
+            - link "আজকের অফার" [ref=e67] [cursor=pointer]:
+              - /url: /online-book-fair
+              - generic [ref=e68]: আজকের অফার
+            - link "প্রি-অর্ডার" [ref=e70] [cursor=pointer]:
+              - /url: /preorder
+              - generic [ref=e71]: প্রি-অর্ডার
+            - link "ফুড" [ref=e73] [cursor=pointer]:
+              - /url: /food-products
+              - generic [ref=e74]: ফুড
+            - link "লাইফস্টাইল" [ref=e76] [cursor=pointer]:
+              - /url: /lifestyle-products
+              - generic [ref=e77]: লাইফস্টাইল
+            - link "গ্যাজেট" [ref=e79] [cursor=pointer]:
+              - /url: /gadgets
+              - generic [ref=e80]: গ্যাজেট
+            - link "স্টেশনারী" [ref=e82] [cursor=pointer]:
+              - /url: /cat/products/stationary-item
+              - generic [ref=e83]: স্টেশনারী
+            - link "কর্পোরেট" [ref=e85] [cursor=pointer]:
+              - /url: /corporate
+              - generic [ref=e86]: কর্পোরেট
+          - generic [ref=e87]:
+            - button "Search Toggle" [ref=e88] [cursor=pointer]:
+              - img [ref=e89]
+            - link [ref=e91] [cursor=pointer]:
+              - /url: /my-account/wishlist
+              - img [ref=e92]
+            - link "cart-button" [ref=e94] [cursor=pointer]:
+              - /url: /cart
+              - img [ref=e96]
+            - link [ref=e100] [cursor=pointer]:
+              - /url: /my-account
+              - img [ref=e101]
+    - main [ref=e104]:
+      - generic [ref=e107]:
+        - generic [ref=e109]:
+          - generic [ref=e111]:
+            - generic [ref=e112]: Price Range
+            - generic [ref=e113]:
+              - generic [ref=e114] [cursor=pointer]:
+                - button "Minimum price handle" [ref=e117]
+                - button "Maximum price handle" [ref=e118]
+              - generic [ref=e119]:
+                - textbox [ref=e121]: "0"
+                - textbox [ref=e123]: "30000"
+          - list [ref=e128]:
+            - listitem [ref=e129]:
+              - button "বিষয় সমূহ" [ref=e130] [cursor=pointer]:
+                - generic [ref=e131]: বিষয় সমূহ
+                - img [ref=e133]
+            - listitem [ref=e135]:
+              - list [ref=e136]:
+                - listitem [ref=e137]:
+                  - button "ইংরেজি ব্যাকরণ ও ভাষা শিক্ষা (3)" [ref=e138] [cursor=pointer]:
+                    - generic [ref=e139]:
+                      - text: ইংরেজি ব্যাকরণ ও ভাষা শিক্ষা
+                      - generic [ref=e140]: (3)
+                - listitem [ref=e142]:
+                  - button "অষ্টম শ্রেণি (1)" [ref=e143] [cursor=pointer]:
+                    - generic [ref=e144]:
+                      - text: অষ্টম শ্রেণি
+                      - generic [ref=e145]: (1)
+                - listitem [ref=e147]:
+                  - button "পঞ্চম শ্রেণি (পিইসি) (1)" [ref=e148] [cursor=pointer]:
+                    - generic [ref=e149]:
+                      - text: পঞ্চম শ্রেণি (পিইসি)
+                      - generic [ref=e150]: (1)
+                - listitem [ref=e152]:
+                  - button "সপ্তম শ্রেণি (1)" [ref=e153] [cursor=pointer]:
+                    - generic [ref=e154]:
+                      - text: সপ্তম শ্রেণি
+                      - generic [ref=e155]: (1)
+        - generic [ref=e157]:
+          - heading "Md. Abdur Razzak" [level=3] [ref=e158]
+          - generic [ref=e160]:
+            - generic [ref=e161]: 3 Items Found
+            - generic [ref=e163]:
+              - generic [ref=e164]: "Sort by:"
+              - button "New Released" [ref=e165] [cursor=pointer]:
+                - generic [ref=e166]: New Released
+                - generic:
+                  - img
+          - generic [ref=e169]:
+            - article "Young Learner's Communicative English Grammar (Class 7)" [ref=e171] [cursor=pointer]:
+              - link "Young Learner's Communicative English Grammar (Class 7)" [ref=e174]:
+                - /url: /ইয়ং-লারনার্স-কমিউনিকেটিভ-ইংলিশ-গ্রামার/pd/15969
+                - img "Young Learner's Communicative English Grammar (Class 7)" [ref=e175]
+              - generic [ref=e177]:
+                - heading "Young Learner's Communicative English Grammar (Class 7)" [level=2] [ref=e179]:
+                  - link "Young Learner's Communicative English Grammar (Class 7)" [ref=e180]:
+                    - /url: /ইয়ং-লারনার্স-কমিউনিকেটিভ-ইংলিশ-গ্রামার/pd/15969
+                - link "Md. Abdur Razzak" [ref=e181]:
+                  - /url: /ইয়ং-লারনার্স-কমিউনিকেটিভ-ইংলিশ-গ্রামার/pd/15969
+                  - generic [ref=e182]: Md. Abdur Razzak
+                - link "৬১০৳" [ref=e183]:
+                  - /url: /ইয়ং-লারনার্স-কমিউনিকেটিভ-ইংলিশ-গ্রামার/pd/15969
+                  - generic [ref=e185]: ৬১০৳
+            - article "Key to Young Learner's Communicative English Grammar (Class 8)" [ref=e187] [cursor=pointer]:
+              - link "Key to Young Learner's Communicative English Grammar (Class 8)" [ref=e190]:
+                - /url: /কী-টু-ইয়ং-লারনার্স-কমিউনিকেটিভ-ইংলিশ-গ্রামার/pd/15939
+                - img "Key to Young Learner's Communicative English Grammar (Class 8)" [ref=e191]
+              - generic [ref=e193]:
+                - heading "Key to Young Learner's Communicative English Grammar (Class 8)" [level=2] [ref=e195]:
+                  - link "Key to Young Learner's Communicative English Grammar (Class 8)" [ref=e196]:
+                    - /url: /কী-টু-ইয়ং-লারনার্স-কমিউনিকেটিভ-ইংলিশ-গ্রামার/pd/15939
+                - link "Md. Abdur Razzak" [ref=e197]:
+                  - /url: /কী-টু-ইয়ং-লারনার্স-কমিউনিকেটিভ-ইংলিশ-গ্রামার/pd/15939
+                  - generic [ref=e198]: Md. Abdur Razzak
+                - link "৯০৳" [ref=e199]:
+                  - /url: /কী-টু-ইয়ং-লারনার্স-কমিউনিকেটিভ-ইংলিশ-গ্রামার/pd/15939
+                  - generic [ref=e201]: ৯০৳
+            - article "Little Learners English Grammar (Class-5)" [ref=e203] [cursor=pointer]:
+              - link "Little Learners English Grammar (Class-5)" [ref=e206]:
+                - /url: /লিটল-লারনার্স-ইংলিশ-গ্রামার/pd/15947
+                - img "Little Learners English Grammar (Class-5)" [ref=e207]
+              - generic [ref=e209]:
+                - heading "Little Learners English Grammar (Class-5)" [level=2] [ref=e211]:
+                  - link "Little Learners English Grammar (Class-5)" [ref=e212]:
+                    - /url: /লিটল-লারনার্স-ইংলিশ-গ্রামার/pd/15947
+                - link "Md. Abdur Razzak" [ref=e213]:
+                  - /url: /লিটল-লারনার্স-ইংলিশ-গ্রামার/pd/15947
+                  - generic [ref=e214]: Md. Abdur Razzak
+                - link "৪০০৳" [ref=e215]:
+                  - /url: /লিটল-লারনার্স-ইংলিশ-গ্রামার/pd/15947
+                  - generic [ref=e217]: ৪০০৳
+      - generic [ref=e219]:
+        - generic [ref=e221]:
+          - heading "Make your online shop easier with our mobile app" [level=2] [ref=e222]
+          - paragraph [ref=e223]: Wafilife makes Islamic shopping easy—order authentic books, gifts, and lifestyle products delivered straight to your doorstep.
+          - link "Play Store" [ref=e225] [cursor=pointer]:
+            - /url: https://play.google.com/store/apps/details?id=com.wafilife.app&hl=en
+            - img "Play Store" [ref=e226]
+        - img "App Thumbnail" [ref=e228]
+    - contentinfo [ref=e229]:
+      - generic [ref=e231]:
+        - generic [ref=e232]:
+          - generic [ref=e233]:
+            - link "Wafilife" [ref=e234] [cursor=pointer]:
+              - /url: /
+              - img "Wafilife" [ref=e235]
+            - paragraph [ref=e236]: Wafilife is a leading book shop in Bangladesh. We offer thousands of islamic, general and academic books at a discounted price. We provide good packaging with low shipping cost all over the Bangladesh.
+          - list [ref=e237]:
+            - listitem [ref=e238]:
+              - link "facebook" [ref=e239] [cursor=pointer]:
+                - /url: https://www.facebook.com/wafilife
+                - img "facebook" [ref=e240]
+            - listitem [ref=e241]:
+              - link "instagram" [ref=e242] [cursor=pointer]:
+                - /url: https://www.instagram.com/wafi.life
+                - img "instagram" [ref=e243]
+            - listitem [ref=e244]:
+              - link "youtube" [ref=e245] [cursor=pointer]:
+                - /url: https://www.youtube.com/c/wafilifebd
+                - img "youtube" [ref=e246]
+        - generic [ref=e247]:
+          - heading "প্রয়োজনীয় লিংক" [level=3] [ref=e248]
+          - list [ref=e249]:
+            - listitem [ref=e250]:
+              - link "যোগাযোগ করুন" [ref=e251] [cursor=pointer]:
+                - /url: /contact-us
+                - generic [ref=e252]: যোগাযোগ করুন
+            - listitem [ref=e253]:
+              - link "শপিং ব্যাগ" [ref=e254] [cursor=pointer]:
+                - /url: /cart
+                - generic [ref=e255]: শপিং ব্যাগ
+            - listitem [ref=e256]:
+              - link "প্রশ্নোত্তর" [ref=e257] [cursor=pointer]:
+                - /url: /questions-answers
+                - generic [ref=e258]: প্রশ্নোত্তর
+            - listitem [ref=e259]:
+              - link "কিভাবে কেনাকাটা করবেন ?" [ref=e260] [cursor=pointer]:
+                - /url: /shopping-guide
+                - generic [ref=e261]: কিভাবে কেনাকাটা করবেন ?
+            - listitem [ref=e262]:
+              - link "শর্তাবলী" [ref=e263] [cursor=pointer]:
+                - /url: /terms
+                - generic [ref=e264]: শর্তাবলী
+            - listitem [ref=e265]:
+              - link "রিফান্ড নীতিমালা" [ref=e266] [cursor=pointer]:
+                - /url: /refund-policy
+                - generic [ref=e267]: রিফান্ড নীতিমালা
+            - listitem [ref=e268]:
+              - link "প্রাইভেসী পলিসি" [ref=e269] [cursor=pointer]:
+                - /url: /privacy-policy
+                - generic [ref=e270]: প্রাইভেসী পলিসি
+        - generic [ref=e271]:
+          - heading "জনপ্রিয়" [level=3] [ref=e272]
+          - list [ref=e273]:
+            - listitem [ref=e274]:
+              - link "আপনার পছন্দের তালিকা" [ref=e275] [cursor=pointer]:
+                - /url: /my-account/wishlist
+                - generic [ref=e276]: আপনার পছন্দের তালিকা
+            - listitem [ref=e277]:
+              - link "জেনারেল ও অ্যাকাডেমিক বই" [ref=e278] [cursor=pointer]:
+                - /url: /general-books
+                - generic [ref=e279]: জেনারেল ও অ্যাকাডেমিক বই
+            - listitem [ref=e280]:
+              - link "ড. খোন্দকার আব্দুল্লাহ জাহাঙ্গীর এর বই" [ref=e281] [cursor=pointer]:
+                - /url: /cat/books/author/dr-khandkar-abdullah-jahangir
+                - generic [ref=e282]: ড. খোন্দকার আব্দুল্লাহ জাহাঙ্গীর এর বই
+            - listitem [ref=e283]:
+              - link "আরিফ আজাদ এর বই" [ref=e284] [cursor=pointer]:
+                - /url: /cat/books/author/আরিফ-আজাদ
+                - generic [ref=e285]: আরিফ আজাদ এর বই
+            - listitem [ref=e286]:
+              - link "প্রি-অর্ডার" [ref=e287] [cursor=pointer]:
+                - /url: /preorder
+                - generic [ref=e288]: প্রি-অর্ডার
+            - listitem [ref=e289]:
+              - link "প্যাকেজ" [ref=e290] [cursor=pointer]:
+                - /url: /cat/books/subject/প্যাকেজ
+                - generic [ref=e291]: প্যাকেজ
+            - listitem [ref=e292]:
+              - link "ইলেকট্রনিক্স" [ref=e293] [cursor=pointer]:
+                - /url: /gadgets
+                - generic [ref=e294]: ইলেকট্রনিক্স
+        - generic [ref=e295]:
+          - heading "যোগাযোগ" [level=3] [ref=e296]
+          - list [ref=e297]:
+            - listitem [ref=e298]:
+              - img [ref=e300]
+              - 'link "Head Office: House 310, Road 21 Mohakhali DOHS, Dhaka-1206" [ref=e303] [cursor=pointer]':
+                - /url: /
+                - generic [ref=e304]: "Head Office:"
+                - generic [ref=e305]: House 310, Road 21 Mohakhali DOHS, Dhaka-1206
+            - listitem [ref=e306]:
+              - img [ref=e308]
+              - 'link "Phone: 096-7877-1365" [ref=e310] [cursor=pointer]':
+                - /url: /
+                - generic [ref=e311]: "Phone:"
+                - generic [ref=e312]: 096-7877-1365
+            - listitem [ref=e313]:
+              - img [ref=e315]
+              - link "sales@wafilife.com" [ref=e318] [cursor=pointer]:
+                - /url: /
+                - generic [ref=e319]: sales@wafilife.com
+        - generic [ref=e320]:
+          - heading "Subscribe Now" [level=3] [ref=e321]
+          - paragraph [ref=e322]: Subscribe your email for newsletter and featured news based on your interest
+          - generic [ref=e323]:
+            - img [ref=e325]
+            - textbox "Write your email here" [ref=e329]
+            - button "Subscribe Button" [ref=e330] [cursor=pointer]:
+              - img [ref=e331]
+      - generic [ref=e336]:
+        - paragraph [ref=e337]:
+          - text: © Copyright 2026
+          - link "Wafi Solutions" [ref=e338] [cursor=pointer]:
+            - /url: https://www.wafisolutions.com
+          - text: All rights reserved
+        - list [ref=e339]:
+          - listitem [ref=e340]:
+            - link "Master Card" [ref=e341] [cursor=pointer]:
+              - /url: /
+              - img "Master Card" [ref=e342]
+          - listitem [ref=e343]:
+            - link "Visa" [ref=e344] [cursor=pointer]:
+              - /url: /
+              - img "Visa" [ref=e345]
+          - listitem [ref=e346]:
+            - link "payment-bkash" [ref=e347] [cursor=pointer]:
+              - /url: /
+              - img "payment-bkash" [ref=e348]
+          - listitem [ref=e349]:
+            - link "payment-nagad" [ref=e350] [cursor=pointer]:
+              - /url: /
+              - img "payment-nagad" [ref=e351]
+          - listitem [ref=e352]:
+            - link "payment-rocket" [ref=e353] [cursor=pointer]:
+              - /url: /
+              - img "payment-rocket" [ref=e354]
+  - region "Notifications Alt+T"
+  - alert [ref=e355]
+```

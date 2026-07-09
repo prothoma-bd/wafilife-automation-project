@@ -1,0 +1,45 @@
+
+[Step 1] Navigating to wafilife.com/signin…
+[Popup] Promo not visible — continuing
+[Login] Email login dialog opened
+[YOPmail] Pre-loading inbox for: wafilifeautoqa…
+[YOPmail] Baseline email count: 9
+[OTP] Waiting for OTP screen…
+[OTP] Dialog closed — auto-login
+[OTP] No OTP screen — auto-login detected
+[Login] Logged in successfully
+[Step 1] ✓ Logged in — URL: https://www.wafilife.com/my-account
+
+[Step 2] Clicking লেখক (Authors) from the menu…
+[Step 2] ✓ Authors page — URL: https://www.wafilife.com/cat/books/author
+
+[Step 3] Scrolling to bottom and navigating to next page…
+[Step 3] ✓ Next page — URL: https://www.wafilife.com/cat/books/author?page=2
+
+[Step 4] Selecting first available author…
+[Step 4] ✓ Author page — URL: https://www.wafilife.com/cat/books/author/mahbub-hossain
+
+[Step 5] Opening first book on this author's page…
+[BookPage] Found book link via: main a:has(img)
+[Step 5] ✓ Book detail page — URL: https://www.wafilife.com/%E0%A6%B0%E0%A6%BF%E0%A6%A5%E0%A6%BF%E0%A6%82%E0%A6%95%E0%A6%BF%E0%A6%82-%E0%A6%B0%E0%A7%81%E0%A6%B0%E0%A6%BE%E0%A6%B2-%E0%A6%AA%E0%A6%AD%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%9F%E0%A6%BF-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6-%E0%A6%85%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%9C-%E0%A6%8F-%E0%A6%95%E0%A7%87%E0%A6%B8-%E0%A6%B8%E0%A7%8D%E0%A6%9F%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%A1%E0%A6%BF/pd/22309
+
+[Step 6] Clicking অর্ডার করুন…
+[BookPage] Popup not found — using header cart link
+[BookPage] Navigated to cart via header — URL: https://www.wafilife.com/cart
+[Step 6] ✓ Order button clicked
+
+[Step 7] Clicking অর্ডার সম্পন্ন করুন…
+[BookPage] Clicked largest button: "অর্ডার করতে এগিয়ে যান"
+[BookPage] URL after proceed: https://www.wafilife.com/checkout
+[Step 7] ✓ Billing form page — URL: https://www.wafilife.com/checkout
+
+[Step 8] Filling billing and shipping information…
+[Step 8] ✓ Order submitted
+
+[Step 9] Logging out…
+[Step 9] ✓ Logged out — URL: https://www.wafilife.com/
+
+══════════════════════════════════════════════════
+  ALL 9 STEPS COMPLETE! Sign-in visible: true
+══════════════════════════════════════════════════
+

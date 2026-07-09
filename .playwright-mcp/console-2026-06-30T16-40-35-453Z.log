@@ -1,0 +1,8 @@
+[     872ms] [WARNING] Mixed Content: The page at 'https://www.wafilife.com/' was loaded over HTTPS, but requested an insecure element 'http://wafilife-media-backend.wafilife.com/2026/02/best_seller_logo_2026-mln0q8uf-ak68.png'. This request was automatically upgraded to HTTPS, For more information see https://blog.chromium.org/2019/10/no-more-mixed-messages-about-https.html @ https://www.wafilife.com/:0
+[    1423ms] [LOG] Checking scroll position, trigger found: true hasLoadedSecond: false @ https://www.wafilife.com/_next/static/chunks/f383018f6e3b96de.js:0
+[    1423ms] [LOG] Trigger position: 3143.125 hasPassedTrigger: false isNearTrigger: false shouldLoad: false @ https://www.wafilife.com/_next/static/chunks/f383018f6e3b96de.js:0
+[    1592ms] [LOG] Checking scroll position, trigger found: true hasLoadedSecond: false @ https://www.wafilife.com/_next/static/chunks/f383018f6e3b96de.js:0
+[    1592ms] [LOG] Trigger position: 3143.125 hasPassedTrigger: false isNearTrigger: false shouldLoad: false @ https://www.wafilife.com/_next/static/chunks/f383018f6e3b96de.js:0
+[    1891ms] [ERROR] Failed to load resource: net::ERR_CERT_COMMON_NAME_INVALID @ https://chat-agent.wafisoftware.com/packs/js/sdk.js:0
+[  109968ms] [ERROR] Failed to load resource: net::ERR_CERT_COMMON_NAME_INVALID @ https://chat-agent.wafisoftware.com/packs/js/sdk.js:0
+[  328994ms] [ERROR] Failed to load resource: the server responded with a status of 401 () @ https://www.wafilife.com/api/auth/callback/credentials:0

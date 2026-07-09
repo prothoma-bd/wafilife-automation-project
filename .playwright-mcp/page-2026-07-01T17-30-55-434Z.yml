@@ -1,0 +1,299 @@
+- generic [active] [ref=f3e1]:
+  - generic [ref=f3e2]:
+    - generic [ref=f3e3]:
+      - img "Wafilife App" [ref=f3e5]
+      - generic [ref=f3e6]: Wafilife অ্যাপ ডাউনলোড করুন
+      - link "Google Play" [ref=f3e7] [cursor=pointer]:
+        - /url: https://play.google.com/store/apps/details?id=com.wafilife.app&hl=bn
+        - img [ref=f3e8]
+        - text: Google Play
+    - banner [ref=f3e11]:
+      - generic [ref=f3e12]:
+        - generic [ref=f3e13]:
+          - link "Wafilife" [ref=f3e15] [cursor=pointer]:
+            - /url: /
+            - img "Wafilife" [ref=f3e16]
+          - search [ref=f3e20]:
+            - textbox "top-bar-search" [ref=f3e22]:
+              - /placeholder: বইয়ের নাম ও লেখক দিয়ে অনুসন্ধান করুন
+            - img [ref=f3e24] [cursor=pointer]
+          - generic [ref=f3e26]:
+            - link "উইশলিস্ট" [ref=f3e27] [cursor=pointer]:
+              - /url: /my-account/wishlist
+              - img [ref=f3e28]
+              - generic [ref=f3e30]: উইশলিস্ট
+            - link "cart-button" [ref=f3e31] [cursor=pointer]:
+              - /url: /cart
+              - img [ref=f3e33]
+              - generic [ref=f3e36]: শপিং ব্যাগ
+            - link "Authentication" [ref=f3e38] [cursor=pointer]:
+              - /url: /my-account
+              - img [ref=f3e39]
+              - generic "Authentication" [ref=f3e42]: Account
+        - generic [ref=f3e44]:
+          - link "Wafilife" [ref=f3e45] [cursor=pointer]:
+            - /url: /
+            - img "Wafilife" [ref=f3e46]
+          - navigation [ref=f3e47]:
+            - link "হোম" [ref=f3e49] [cursor=pointer]:
+              - /url: /
+              - generic [ref=f3e50]: হোম
+            - generic [ref=f3e52] [cursor=pointer]:
+              - generic [ref=f3e53]: বই
+              - img [ref=f3e55]
+            - link "বিষয়" [ref=f3e58] [cursor=pointer]:
+              - /url: /cat/books/subject
+              - generic [ref=f3e59]: বিষয়
+            - link "লেখক" [ref=f3e61] [cursor=pointer]:
+              - /url: /cat/books/author
+              - generic [ref=f3e62]: লেখক
+            - link "প্রকাশক" [ref=f3e64] [cursor=pointer]:
+              - /url: /cat/books/publisher
+              - generic [ref=f3e65]: প্রকাশক
+            - link "আজকের অফার" [ref=f3e67] [cursor=pointer]:
+              - /url: /online-book-fair
+              - generic [ref=f3e68]: আজকের অফার
+            - link "প্রি-অর্ডার" [ref=f3e70] [cursor=pointer]:
+              - /url: /preorder
+              - generic [ref=f3e71]: প্রি-অর্ডার
+            - link "ফুড" [ref=f3e73] [cursor=pointer]:
+              - /url: /food-products
+              - generic [ref=f3e74]: ফুড
+            - link "লাইফস্টাইল" [ref=f3e76] [cursor=pointer]:
+              - /url: /lifestyle-products
+              - generic [ref=f3e77]: লাইফস্টাইল
+            - link "গ্যাজেট" [ref=f3e79] [cursor=pointer]:
+              - /url: /gadgets
+              - generic [ref=f3e80]: গ্যাজেট
+            - link "স্টেশনারী" [ref=f3e82] [cursor=pointer]:
+              - /url: /cat/products/stationary-item
+              - generic [ref=f3e83]: স্টেশনারী
+            - link "কর্পোরেট" [ref=f3e85] [cursor=pointer]:
+              - /url: /corporate
+              - generic [ref=f3e86]: কর্পোরেট
+          - generic [ref=f3e87]:
+            - button "Search Toggle" [ref=f3e88] [cursor=pointer]:
+              - img [ref=f3e89]
+            - link [ref=f3e91] [cursor=pointer]:
+              - /url: /my-account/wishlist
+              - img [ref=f3e92]
+            - link "cart-button" [ref=f3e94] [cursor=pointer]:
+              - /url: /cart
+              - img [ref=f3e96]
+            - link [ref=f3e100] [cursor=pointer]:
+              - /url: /my-account
+              - img [ref=f3e101]
+    - main [ref=f3e104]:
+      - generic [ref=f3e108]:
+        - navigation [ref=f3e110]:
+          - link "Account Settings" [ref=f3e111] [cursor=pointer]:
+            - /url: /my-account/account-settings
+            - img [ref=f3e113]
+            - generic [ref=f3e116]: Account Settings
+          - link "Orders" [ref=f3e117] [cursor=pointer]:
+            - /url: /my-account/orders
+            - img [ref=f3e119]
+            - generic [ref=f3e122]: Orders
+          - link "Wishlist" [ref=f3e123] [cursor=pointer]:
+            - /url: /my-account/wishlist
+            - img [ref=f3e125]
+            - generic [ref=f3e127]: Wishlist
+          - link "Review" [ref=f3e128] [cursor=pointer]:
+            - /url: /my-account/reviews
+            - img [ref=f3e130]
+            - generic [ref=f3e132]: Review
+          - link "Address" [ref=f3e133] [cursor=pointer]:
+            - /url: /my-account/address
+            - img [ref=f3e135]
+            - generic [ref=f3e138]: Address
+          - link "Change Password" [ref=f3e139] [cursor=pointer]:
+            - /url: /my-account/change-password
+            - img [ref=f3e141]
+            - generic [ref=f3e143]: Change Password
+          - button "Logout" [ref=f3e144] [cursor=pointer]:
+            - img [ref=f3e146]
+            - generic [ref=f3e152]: Logout
+        - generic [ref=f3e155]:
+          - generic [ref=f3e156]:
+            - generic [ref=f3e157]:
+              - heading "Personal Information" [level=3] [ref=f3e159]
+              - button "Change" [ref=f3e160] [cursor=pointer]
+            - generic [ref=f3e163]:
+              - generic [ref=f3e164]:
+                - generic [ref=f3e165]: Name
+                - textbox "Name" [disabled] [ref=f3e166]:
+                  - /placeholder: ""
+              - generic [ref=f3e167]:
+                - generic [ref=f3e168]:
+                  - generic [ref=f3e169]: Gender
+                  - button "Select Gender" [disabled] [ref=f3e171]:
+                    - generic [ref=f3e172]: Select Gender
+                    - generic:
+                      - img
+                - generic [ref=f3e173]:
+                  - generic [ref=f3e174]: Blood Group
+                  - button "Select Blood Group" [disabled] [ref=f3e176]:
+                    - generic [ref=f3e177]: Select Blood Group
+                    - generic:
+                      - img
+          - generic [ref=f3e178]:
+            - generic [ref=f3e179]:
+              - heading "Mobile Number" [level=3] [ref=f3e181]
+              - button "Change" [ref=f3e182] [cursor=pointer]
+            - generic [ref=f3e187]:
+              - generic [ref=f3e188]: Phone/Mobile *
+              - textbox "Phone/Mobile *" [disabled] [ref=f3e189]:
+                - /placeholder: ""
+          - generic [ref=f3e191]:
+            - generic [ref=f3e192]:
+              - heading "Email Address" [level=3] [ref=f3e194]
+              - button "Change" [ref=f3e195] [cursor=pointer]
+            - generic [ref=f3e200]:
+              - generic [ref=f3e201]: Email Address
+              - textbox "Email Address" [disabled] [ref=f3e202]:
+                - /placeholder: ""
+                - text: wafilifeautoqa@yopmail.com
+    - contentinfo [ref=f3e203]:
+      - generic [ref=f3e205]:
+        - generic [ref=f3e206]:
+          - generic [ref=f3e207]:
+            - link "Wafilife" [ref=f3e208] [cursor=pointer]:
+              - /url: /
+              - img "Wafilife" [ref=f3e209]
+            - paragraph [ref=f3e210]: Wafilife is a leading book shop in Bangladesh. We offer thousands of islamic, general and academic books at a discounted price. We provide good packaging with low shipping cost all over the Bangladesh.
+          - list [ref=f3e211]:
+            - listitem [ref=f3e212]:
+              - link "facebook" [ref=f3e213] [cursor=pointer]:
+                - /url: https://www.facebook.com/wafilife
+                - img "facebook" [ref=f3e214]
+            - listitem [ref=f3e215]:
+              - link "instagram" [ref=f3e216] [cursor=pointer]:
+                - /url: https://www.instagram.com/wafi.life
+                - img "instagram" [ref=f3e217]
+            - listitem [ref=f3e218]:
+              - link "youtube" [ref=f3e219] [cursor=pointer]:
+                - /url: https://www.youtube.com/c/wafilifebd
+                - img "youtube" [ref=f3e220]
+        - generic [ref=f3e221]:
+          - heading "প্রয়োজনীয় লিংক" [level=3] [ref=f3e222]
+          - list [ref=f3e223]:
+            - listitem [ref=f3e224]:
+              - link "যোগাযোগ করুন" [ref=f3e225] [cursor=pointer]:
+                - /url: /contact-us
+                - generic [ref=f3e226]: যোগাযোগ করুন
+            - listitem [ref=f3e227]:
+              - link "শপিং ব্যাগ" [ref=f3e228] [cursor=pointer]:
+                - /url: /cart
+                - generic [ref=f3e229]: শপিং ব্যাগ
+            - listitem [ref=f3e230]:
+              - link "প্রশ্নোত্তর" [ref=f3e231] [cursor=pointer]:
+                - /url: /questions-answers
+                - generic [ref=f3e232]: প্রশ্নোত্তর
+            - listitem [ref=f3e233]:
+              - link "কিভাবে কেনাকাটা করবেন ?" [ref=f3e234] [cursor=pointer]:
+                - /url: /shopping-guide
+                - generic [ref=f3e235]: কিভাবে কেনাকাটা করবেন ?
+            - listitem [ref=f3e236]:
+              - link "ক্যারিয়ার" [ref=f3e237] [cursor=pointer]:
+                - /url: /careers
+                - generic [ref=f3e238]: ক্যারিয়ার
+            - listitem [ref=f3e239]:
+              - link "শর্তাবলী" [ref=f3e240] [cursor=pointer]:
+                - /url: /terms
+                - generic [ref=f3e241]: শর্তাবলী
+            - listitem [ref=f3e242]:
+              - link "রিফান্ড নীতিমালা" [ref=f3e243] [cursor=pointer]:
+                - /url: /refund-policy
+                - generic [ref=f3e244]: রিফান্ড নীতিমালা
+            - listitem [ref=f3e245]:
+              - link "প্রাইভেসী পলিসি" [ref=f3e246] [cursor=pointer]:
+                - /url: /privacy-policy
+                - generic [ref=f3e247]: প্রাইভেসী পলিসি
+        - generic [ref=f3e248]:
+          - heading "জনপ্রিয়" [level=3] [ref=f3e249]
+          - list [ref=f3e250]:
+            - listitem [ref=f3e251]:
+              - link "আপনার পছন্দের তালিকা" [ref=f3e252] [cursor=pointer]:
+                - /url: /my-account/wishlist
+                - generic [ref=f3e253]: আপনার পছন্দের তালিকা
+            - listitem [ref=f3e254]:
+              - link "জেনারেল ও অ্যাকাডেমিক বই" [ref=f3e255] [cursor=pointer]:
+                - /url: /general-books
+                - generic [ref=f3e256]: জেনারেল ও অ্যাকাডেমিক বই
+            - listitem [ref=f3e257]:
+              - link "ড. খোন্দকার আব্দুল্লাহ জাহাঙ্গীর এর বই" [ref=f3e258] [cursor=pointer]:
+                - /url: /cat/books/author/dr-khandkar-abdullah-jahangir
+                - generic [ref=f3e259]: ড. খোন্দকার আব্দুল্লাহ জাহাঙ্গীর এর বই
+            - listitem [ref=f3e260]:
+              - link "আরিফ আজাদ এর বই" [ref=f3e261] [cursor=pointer]:
+                - /url: /cat/books/author/আরিফ-আজাদ
+                - generic [ref=f3e262]: আরিফ আজাদ এর বই
+            - listitem [ref=f3e263]:
+              - link "প্রি-অর্ডার" [ref=f3e264] [cursor=pointer]:
+                - /url: /preorder
+                - generic [ref=f3e265]: প্রি-অর্ডার
+            - listitem [ref=f3e266]:
+              - link "প্যাকেজ" [ref=f3e267] [cursor=pointer]:
+                - /url: /cat/books/subject/প্যাকেজ
+                - generic [ref=f3e268]: প্যাকেজ
+            - listitem [ref=f3e269]:
+              - link "ইলেকট্রনিক্স" [ref=f3e270] [cursor=pointer]:
+                - /url: /gadgets
+                - generic [ref=f3e271]: ইলেকট্রনিক্স
+        - generic [ref=f3e272]:
+          - heading "যোগাযোগ" [level=3] [ref=f3e273]
+          - list [ref=f3e274]:
+            - listitem [ref=f3e275]:
+              - img [ref=f3e277]
+              - 'link "Head Office: House 310, Road 21 Mohakhali DOHS, Dhaka-1206" [ref=f3e280] [cursor=pointer]':
+                - /url: /
+                - generic [ref=f3e281]: "Head Office:"
+                - generic [ref=f3e282]: House 310, Road 21 Mohakhali DOHS, Dhaka-1206
+            - listitem [ref=f3e283]:
+              - img [ref=f3e285]
+              - 'link "Phone: 096-7877-1365" [ref=f3e287] [cursor=pointer]':
+                - /url: /
+                - generic [ref=f3e288]: "Phone:"
+                - generic [ref=f3e289]: 096-7877-1365
+            - listitem [ref=f3e290]:
+              - img [ref=f3e292]
+              - link "sales@wafilife.com" [ref=f3e295] [cursor=pointer]:
+                - /url: /
+                - generic [ref=f3e296]: sales@wafilife.com
+        - generic [ref=f3e297]:
+          - heading "Subscribe Now" [level=3] [ref=f3e298]
+          - paragraph [ref=f3e299]: Subscribe your email for newsletter and featured news based on your interest
+          - generic [ref=f3e300]:
+            - img [ref=f3e302]
+            - textbox "Write your email here" [ref=f3e306]
+            - button "Subscribe Button" [ref=f3e307] [cursor=pointer]:
+              - img [ref=f3e308]
+      - generic [ref=f3e313]:
+        - paragraph [ref=f3e314]:
+          - text: © Copyright 2026
+          - link "Wafi Solutions" [ref=f3e315] [cursor=pointer]:
+            - /url: https://www.wafisolutions.com
+          - text: All rights reserved
+        - list [ref=f3e316]:
+          - listitem [ref=f3e317]:
+            - link "Master Card" [ref=f3e318] [cursor=pointer]:
+              - /url: /
+              - img "Master Card" [ref=f3e319]
+          - listitem [ref=f3e320]:
+            - link "Visa" [ref=f3e321] [cursor=pointer]:
+              - /url: /
+              - img "Visa" [ref=f3e322]
+          - listitem [ref=f3e323]:
+            - link "payment-bkash" [ref=f3e324] [cursor=pointer]:
+              - /url: /
+              - img "payment-bkash" [ref=f3e325]
+          - listitem [ref=f3e326]:
+            - link "payment-nagad" [ref=f3e327] [cursor=pointer]:
+              - /url: /
+              - img "payment-nagad" [ref=f3e328]
+          - listitem [ref=f3e329]:
+            - link "payment-rocket" [ref=f3e330] [cursor=pointer]:
+              - /url: /
+              - img "payment-rocket" [ref=f3e331]
+  - region "Notifications Alt+T"
+  - alert [ref=f3e332]

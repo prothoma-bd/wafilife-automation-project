@@ -1,0 +1,116 @@
+- generic [active] [ref=f3e1]:
+  - generic [ref=f3e2]:
+    - generic [ref=f3e3]:
+      - img "Wafilife App" [ref=f3e5]
+      - generic [ref=f3e6]: Wafilife অ্যাপ ডাউনলোড করুন
+      - link "Google Play" [ref=f3e7] [cursor=pointer]:
+        - /url: https://play.google.com/store/apps/details?id=com.wafilife.app&hl=bn
+        - img [ref=f3e8]
+        - text: Google Play
+    - banner [ref=f3e11]:
+      - generic [ref=f3e12]:
+        - generic [ref=f3e13]:
+          - link "Wafilife" [ref=f3e15] [cursor=pointer]:
+            - /url: /
+            - img "Wafilife" [ref=f3e16]
+          - search [ref=f3e20]:
+            - textbox "top-bar-search" [ref=f3e22]:
+              - /placeholder: বইয়ের নাম ও লেখক দিয়ে অনুসন্ধান করুন
+            - img [ref=f3e24] [cursor=pointer]
+          - generic [ref=f3e26]:
+            - link "উইশলিস্ট" [ref=f3e27] [cursor=pointer]:
+              - /url: /my-account/wishlist
+              - img [ref=f3e28]
+              - generic [ref=f3e30]: উইশলিস্ট
+            - link "cart-button" [ref=f3e31] [cursor=pointer]:
+              - /url: /cart
+              - img [ref=f3e33]
+              - generic [ref=f3e36]: শপিং ব্যাগ
+            - link "Authentication" [ref=f3e38] [cursor=pointer]:
+              - /url: /my-account
+              - img [ref=f3e39]
+              - generic "Authentication" [ref=f3e42]: Account
+        - generic [ref=f3e44]:
+          - link "Wafilife" [ref=f3e45] [cursor=pointer]:
+            - /url: /
+            - img "Wafilife" [ref=f3e46]
+          - navigation [ref=f3e47]:
+            - link "হোম" [ref=f3e49] [cursor=pointer]:
+              - /url: /
+              - generic [ref=f3e50]: হোম
+            - generic [ref=f3e52] [cursor=pointer]:
+              - generic [ref=f3e53]: বই
+              - img [ref=f3e55]
+            - link "বিষয়" [ref=f3e58] [cursor=pointer]:
+              - /url: /cat/books/subject
+              - generic [ref=f3e59]: বিষয়
+            - link "লেখক" [ref=f3e61] [cursor=pointer]:
+              - /url: /cat/books/author
+              - generic [ref=f3e62]: লেখক
+            - link "প্রকাশক" [ref=f3e64] [cursor=pointer]:
+              - /url: /cat/books/publisher
+              - generic [ref=f3e65]: প্রকাশক
+            - link "আজকের অফার" [ref=f3e67] [cursor=pointer]:
+              - /url: /online-book-fair
+              - generic [ref=f3e68]: আজকের অফার
+            - link "প্রি-অর্ডার" [ref=f3e70] [cursor=pointer]:
+              - /url: /preorder
+              - generic [ref=f3e71]: প্রি-অর্ডার
+            - link "ফুড" [ref=f3e73] [cursor=pointer]:
+              - /url: /food-products
+              - generic [ref=f3e74]: ফুড
+            - link "লাইফস্টাইল" [ref=f3e76] [cursor=pointer]:
+              - /url: /lifestyle-products
+              - generic [ref=f3e77]: লাইফস্টাইল
+            - link "গ্যাজেট" [ref=f3e79] [cursor=pointer]:
+              - /url: /gadgets
+              - generic [ref=f3e80]: গ্যাজেট
+            - link "স্টেশনারী" [ref=f3e82] [cursor=pointer]:
+              - /url: /cat/products/stationary-item
+              - generic [ref=f3e83]: স্টেশনারী
+            - link "কর্পোরেট" [ref=f3e85] [cursor=pointer]:
+              - /url: /corporate
+              - generic [ref=f3e86]: কর্পোরেট
+          - generic [ref=f3e87]:
+            - button "Search Toggle" [ref=f3e88] [cursor=pointer]:
+              - img [ref=f3e89]
+            - link [ref=f3e91] [cursor=pointer]:
+              - /url: /my-account/wishlist
+              - img [ref=f3e92]
+            - link "cart-button" [ref=f3e94] [cursor=pointer]:
+              - /url: /cart
+              - img [ref=f3e96]
+            - link [ref=f3e100] [cursor=pointer]:
+              - /url: /my-account
+              - img [ref=f3e101]
+    - main [ref=f3e104]:
+      - navigation [ref=f3e110]:
+        - link "Account Settings" [ref=f3e111] [cursor=pointer]:
+          - /url: /my-account/account-settings
+          - img [ref=f3e113]
+          - generic [ref=f3e116]: Account Settings
+        - link "Orders" [ref=f3e117] [cursor=pointer]:
+          - /url: /my-account/orders
+          - img [ref=f3e119]
+          - generic [ref=f3e122]: Orders
+        - link "Wishlist" [ref=f3e123] [cursor=pointer]:
+          - /url: /my-account/wishlist
+          - img [ref=f3e125]
+          - generic [ref=f3e127]: Wishlist
+        - link "Review" [ref=f3e128] [cursor=pointer]:
+          - /url: /my-account/reviews
+          - img [ref=f3e130]
+          - generic [ref=f3e132]: Review
+        - link "Address" [ref=f3e133] [cursor=pointer]:
+          - /url: /my-account/address
+          - img [ref=f3e135]
+          - generic [ref=f3e138]: Address
+        - link "Change Password" [ref=f3e139] [cursor=pointer]:
+          - /url: /my-account/change-password
+          - img [ref=f3e141]
+          - generic [ref=f3e143]: Change Password
+        - button "Logout" [ref=f3e144] [cursor=pointer]:
+          - img [ref=f3e146]
+          - generic [ref=f3e152]: Logout
+    - contentinfo
+  - region "Notifications Alt+T"

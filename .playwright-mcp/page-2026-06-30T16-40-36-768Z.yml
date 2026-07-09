@@ -1,0 +1,3176 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - generic [ref=e3]:
+      - img "Wafilife App" [ref=e5]
+      - generic [ref=e6]: Wafilife অ্যাপ ডাউনলোড করুন
+      - link "Google Play" [ref=e7] [cursor=pointer]:
+        - /url: https://play.google.com/store/apps/details?id=com.wafilife.app&hl=bn
+        - img [ref=e8]
+        - text: Google Play
+    - banner [ref=e11]:
+      - generic [ref=e12]:
+        - generic [ref=e13]:
+          - link "Wafilife" [ref=e15] [cursor=pointer]:
+            - /url: /
+            - img "Wafilife" [ref=e16]
+          - search [ref=e20]:
+            - textbox "top-bar-search" [ref=e22]:
+              - /placeholder: বইয়ের নাম ও লেখক দিয়ে অনুসন্ধান করুন
+            - img [ref=e24] [cursor=pointer]
+          - generic [ref=e26]:
+            - link "উইশলিস্ট" [ref=e27] [cursor=pointer]:
+              - /url: /my-account/wishlist
+              - img [ref=e28]
+              - generic [ref=e30]: উইশলিস্ট
+            - link "cart-button" [ref=e31] [cursor=pointer]:
+              - /url: /cart
+              - img [ref=e33]
+              - generic [ref=e36]: শপিং ব্যাগ
+            - link "Authentication" [ref=e38] [cursor=pointer]:
+              - /url: /my-account
+              - img [ref=e39]
+              - generic "Authentication" [ref=e42]: Sign In
+        - generic [ref=e44]:
+          - link "Wafilife" [ref=e45] [cursor=pointer]:
+            - /url: /
+            - img "Wafilife" [ref=e46]
+          - navigation [ref=e47]:
+            - link "হোম" [ref=e49] [cursor=pointer]:
+              - /url: /
+              - generic [ref=e50]: হোম
+            - generic [ref=e52] [cursor=pointer]:
+              - generic [ref=e53]: বই
+              - img [ref=e55]
+            - link "বিষয়" [ref=e58] [cursor=pointer]:
+              - /url: /cat/books/subject
+              - generic [ref=e59]: বিষয়
+            - link "লেখক" [ref=e61] [cursor=pointer]:
+              - /url: /cat/books/author
+              - generic [ref=e62]: লেখক
+            - link "প্রকাশক" [ref=e64] [cursor=pointer]:
+              - /url: /cat/books/publisher
+              - generic [ref=e65]: প্রকাশক
+            - link "আজকের অফার" [ref=e67] [cursor=pointer]:
+              - /url: /online-book-fair
+              - generic [ref=e68]: আজকের অফার
+            - link "প্রি-অর্ডার" [ref=e70] [cursor=pointer]:
+              - /url: /preorder
+              - generic [ref=e71]: প্রি-অর্ডার
+            - link "ফুড" [ref=e73] [cursor=pointer]:
+              - /url: /food-products
+              - generic [ref=e74]: ফুড
+            - link "লাইফস্টাইল" [ref=e76] [cursor=pointer]:
+              - /url: /lifestyle-products
+              - generic [ref=e77]: লাইফস্টাইল
+            - link "গ্যাজেট" [ref=e79] [cursor=pointer]:
+              - /url: /gadgets
+              - generic [ref=e80]: গ্যাজেট
+            - link "স্টেশনারী" [ref=e82] [cursor=pointer]:
+              - /url: /cat/products/stationary-item
+              - generic [ref=e83]: স্টেশনারী
+            - link "কর্পোরেট" [ref=e85] [cursor=pointer]:
+              - /url: /corporate
+              - generic [ref=e86]: কর্পোরেট
+          - generic [ref=e87]:
+            - button "Search Toggle" [ref=e88] [cursor=pointer]:
+              - img [ref=e89]
+            - link [ref=e91] [cursor=pointer]:
+              - /url: /my-account/wishlist
+              - img [ref=e92]
+            - link "cart-button" [ref=e94] [cursor=pointer]:
+              - /url: /cart
+              - img [ref=e96]
+            - link [ref=e100] [cursor=pointer]:
+              - /url: /my-account
+              - img [ref=e101]
+    - main [ref=e104]:
+      - generic [ref=e107]:
+        - generic [ref=e109]:
+          - img "Brishti Bilash Last Day" [ref=e113] [cursor=pointer]
+          - img "Alokito Shoishob Promotion Home Page" [ref=e118] [cursor=pointer]
+          - img "Wafilife Giveaway Week" [ref=e123] [cursor=pointer]
+          - img "Bristi Bilas Offer Home Page" [ref=e128] [cursor=pointer]
+          - img "Rahnuma Mohaiyoshi Jatra" [ref=e133] [cursor=pointer]
+          - img "Umbrella Special Discount Homepage" [ref=e138] [cursor=pointer]
+          - img "Watch Promotion Home Page" [ref=e143] [cursor=pointer]
+          - img "Caculator Promotion Home Page" [ref=e148] [cursor=pointer]
+          - img "June Deal Free Shippping YES Brand Homepage slider" [ref=e153] [cursor=pointer]
+          - img "Seed Sarabat Free Home Page" [ref=e158] [cursor=pointer]
+          - img "College Admission Fest 2026 Home Page" [ref=e163] [cursor=pointer]
+          - img "June Deal Umrah Corner Home page slider" [ref=e168] [cursor=pointer]
+          - img "Sirate Rasul Homepage Banner" [ref=e173] [cursor=pointer]
+          - img "Technique Publication Promotion Home Page" [ref=e178] [cursor=pointer]
+          - img "Corporate Homepage Slider" [ref=e183] [cursor=pointer]
+          - img "SSC_TO_UNIVERSITY_HOME_PAGE" [ref=e188] [cursor=pointer]
+          - img "electronic-fan-desktop" [ref=e193] [cursor=pointer]
+        - generic:
+          - img [ref=e196] [cursor=pointer]
+          - img [ref=e199] [cursor=pointer]
+      - generic [ref=e202]:
+        - generic [ref=e204]:
+          - generic [ref=e206]:
+            - heading "একাডেমিক" [level=2] [ref=e207]
+            - generic [ref=e208]:
+              - generic [ref=e210]:
+                - link "alt img" [ref=e212] [cursor=pointer]:
+                  - /url: /cat/books/subject/class-11-and-12-hsc
+                  - img "alt img" [ref=e213]
+                - link "একাদশ-দ্বাদশ শ্রেণি (এইচএসসি)" [ref=e215] [cursor=pointer]:
+                  - /url: /cat/books/subject/class-11-and-12-hsc
+              - generic [ref=e217]:
+                - link "alt img" [ref=e219] [cursor=pointer]:
+                  - /url: /cat/books/subject/medical
+                  - img "alt img" [ref=e220]
+                - link "মেডিকেল" [ref=e222] [cursor=pointer]:
+                  - /url: /cat/books/subject/medical
+              - generic [ref=e224]:
+                - link "alt img" [ref=e226] [cursor=pointer]:
+                  - /url: /cat/books/subject/school
+                  - img "alt img" [ref=e227]
+                - link "স্কুল" [ref=e229] [cursor=pointer]:
+                  - /url: /cat/books/subject/school
+              - generic [ref=e231]:
+                - link "alt img" [ref=e233] [cursor=pointer]:
+                  - /url: /cat/books/subject/engineering
+                  - img "alt img" [ref=e234]
+                - link "ইঞ্জিনিয়ারিং" [ref=e236] [cursor=pointer]:
+                  - /url: /cat/books/subject/engineering
+            - link "সব দেখুন" [ref=e237] [cursor=pointer]:
+              - /url: /cat/books/subject/academic
+              - text: সব দেখুন
+              - img [ref=e238]
+          - generic [ref=e241]:
+            - heading "শিশু-কিশোর বই" [level=2] [ref=e242]
+            - generic [ref=e243]:
+              - generic [ref=e245]:
+                - link "alt img" [ref=e247] [cursor=pointer]:
+                  - /url: /cat/books/subject/শিশু-কিশোর
+                  - img "alt img" [ref=e248]
+                - link "শিশু-কিশোর" [ref=e250] [cursor=pointer]:
+                  - /url: /cat/books/subject/শিশু-কিশোর
+              - generic [ref=e252]:
+                - link "alt img" [ref=e254] [cursor=pointer]:
+                  - /url: /cat/books/subject/when-0-4
+                  - img "alt img" [ref=e255]
+                - link "বয়স যখন ০-৪" [ref=e257] [cursor=pointer]:
+                  - /url: /cat/books/subject/when-0-4
+              - generic [ref=e259]:
+                - link "alt img" [ref=e261] [cursor=pointer]:
+                  - /url: /cat/books/subject/when-12-17
+                  - img "alt img" [ref=e262]
+                - link "বয়স যখন ১২-১৭" [ref=e264] [cursor=pointer]:
+                  - /url: /cat/books/subject/when-12-17
+              - generic [ref=e266]:
+                - link "alt img" [ref=e268] [cursor=pointer]:
+                  - /url: /cat/books/subject/when-4-8
+                  - img "alt img" [ref=e269]
+                - link "বয়স যখন ৪-৮" [ref=e271] [cursor=pointer]:
+                  - /url: /cat/books/subject/when-4-8
+            - link "সব দেখুন" [ref=e272] [cursor=pointer]:
+              - /url: /cat/books/subject/শিশু-কিশোরদের-বই
+              - text: সব দেখুন
+              - img [ref=e273]
+          - generic [ref=e276]:
+            - heading "আলিয়া মাদ্রাসা" [level=2] [ref=e277]
+            - generic [ref=e278]:
+              - generic [ref=e280]:
+                - link "alt img" [ref=e282] [cursor=pointer]:
+                  - /url: /cat/books/subject/dakhil-class-nine-ten
+                  - img "alt img" [ref=e283]
+                - 'link "দাখিল: নবম-দশম শ্রেণি" [ref=e285] [cursor=pointer]':
+                  - /url: /cat/books/subject/dakhil-class-nine-ten
+              - generic [ref=e287]:
+                - link "alt img" [ref=e289] [cursor=pointer]:
+                  - /url: /cat/books/subject/dakhil-class-nine
+                  - img "alt img" [ref=e290]
+                - 'link "দাখিল: নবম শ্রেণি" [ref=e292] [cursor=pointer]':
+                  - /url: /cat/books/subject/dakhil-class-nine
+              - generic [ref=e294]:
+                - link "alt img" [ref=e296] [cursor=pointer]:
+                  - /url: /cat/books/subject/alim
+                  - img "alt img" [ref=e297]
+                - link "আলিম" [ref=e299] [cursor=pointer]:
+                  - /url: /cat/books/subject/alim
+              - generic [ref=e301]:
+                - link "alt img" [ref=e303] [cursor=pointer]:
+                  - /url: /cat/books/subject/ibtedayi-class-four
+                  - img "alt img" [ref=e304]
+                - 'link "ইবতেদায়ি: চতুর্থ শ্রেণি" [ref=e306] [cursor=pointer]':
+                  - /url: /cat/books/subject/ibtedayi-class-four
+            - link "সব দেখুন" [ref=e307] [cursor=pointer]:
+              - /url: /cat/books/subject/alia-madrasa
+              - text: সব দেখুন
+              - img [ref=e308]
+          - generic [ref=e311]:
+            - heading "কওমি মাদ্রাসা" [level=2] [ref=e312]
+            - generic [ref=e313]:
+              - generic [ref=e315]:
+                - link "alt img" [ref=e317] [cursor=pointer]:
+                  - /url: /cat/books/subject/adab-department
+                  - img "alt img" [ref=e318]
+                - link "আদব বিভাগ" [ref=e320] [cursor=pointer]:
+                  - /url: /cat/books/subject/adab-department
+              - generic [ref=e322]:
+                - link "alt img" [ref=e324] [cursor=pointer]:
+                  - /url: /cat/books/subject/arabic-and-urdu-dictionary
+                  - img "alt img" [ref=e325]
+                - link "আরবি ও উর্দু অভিধান" [ref=e327] [cursor=pointer]:
+                  - /url: /cat/books/subject/arabic-and-urdu-dictionary
+              - generic [ref=e329]:
+                - link "alt img" [ref=e331] [cursor=pointer]:
+                  - /url: /cat/books/subject/arabic-grammar
+                  - img "alt img" [ref=e332]
+                - link "আরবি ব্যাকরণ" [ref=e334] [cursor=pointer]:
+                  - /url: /cat/books/subject/arabic-grammar
+              - generic [ref=e336]:
+                - link "alt img" [ref=e338] [cursor=pointer]:
+                  - /url: /cat/books/subject/ulumul-hadith-department
+                  - img "alt img" [ref=e339]
+                - link "উলুমুল হাদিস বিভাগ" [ref=e341] [cursor=pointer]:
+                  - /url: /cat/books/subject/ulumul-hadith-department
+            - link "সব দেখুন" [ref=e342] [cursor=pointer]:
+              - /url: /cat/books/subject/qawmi-madrasa
+              - text: সব দেখুন
+              - img [ref=e343]
+          - generic [ref=e346]:
+            - heading "আরবি বিদেশী বই" [level=2] [ref=e347]
+            - generic [ref=e348]:
+              - generic [ref=e350]:
+                - link "alt img" [ref=e352] [cursor=pointer]:
+                  - /url: /cat/books/subject/islamic-literature
+                  - img "alt img" [ref=e353]
+                - link "الأدب العربي - আরবি সাহিত্য" [ref=e355] [cursor=pointer]:
+                  - /url: /cat/books/subject/islamic-literature
+              - generic [ref=e357]:
+                - link "alt img" [ref=e359] [cursor=pointer]:
+                  - /url: /cat/books/subject/islamic-history
+                  - img "alt img" [ref=e360]
+                - link "التاريخ - ইতিহাস" [ref=e362] [cursor=pointer]:
+                  - /url: /cat/books/subject/islamic-history
+              - generic [ref=e364]:
+                - link "alt img" [ref=e366] [cursor=pointer]:
+                  - /url: /cat/books/subject/aqidah
+                  - img "alt img" [ref=e367]
+                - link "عقيدة - আক্বিদাহ" [ref=e369] [cursor=pointer]:
+                  - /url: /cat/books/subject/aqidah
+              - generic [ref=e371]:
+                - link "alt img" [ref=e373] [cursor=pointer]:
+                  - /url: /cat/books/subject/tafseer-ulumul-quran
+                  - img "alt img" [ref=e374]
+                - link "তাফসীর-উলুমুল কুরআন" [ref=e376] [cursor=pointer]:
+                  - /url: /cat/books/subject/tafseer-ulumul-quran
+            - link "সব দেখুন" [ref=e377] [cursor=pointer]:
+              - /url: /cat/books/subject/arabic-imported-books
+              - text: সব দেখুন
+              - img [ref=e378]
+        - img [ref=e381] [cursor=pointer]
+        - img [ref=e384] [cursor=pointer]
+      - generic [ref=e389]:
+        - generic [ref=e390]:
+          - heading "নতুন প্রকাশিত বই" [level=2] [ref=e392]
+          - link "সবগুলো দেখুন" [ref=e393] [cursor=pointer]:
+            - /url: /cat/books/subject/new-releases-books
+            - generic [ref=e394]: সবগুলো দেখুন
+        - generic [ref=e395]:
+          - generic [ref=e397]:
+            - article "ইয়ে ইশক কি আখেরি সাফার" [ref=e399] [cursor=pointer]:
+              - generic [ref=e402]: "46"
+              - link "ইয়ে ইশক কি আখেরি সাফার" [ref=e405]:
+                - /url: /ye-ishq-ki-aakhri-safar/pd/106500
+                - img "ইয়ে ইশক কি আখেরি সাফার" [ref=e406]
+              - generic [ref=e408]:
+                - heading "ইয়ে ইশক কি আখেরি সাফার" [level=2] [ref=e410]:
+                  - link "ইয়ে ইশক কি আখেরি সাফার" [ref=e411]:
+                    - /url: /ye-ishq-ki-aakhri-safar/pd/106500
+                - link "আহমাদ ফারায" [ref=e412]:
+                  - /url: /ye-ishq-ki-aakhri-safar/pd/106500
+                  - generic [ref=e413]: আহমাদ ফারায
+                - link "১৯০৳ ৩৫০৳" [ref=e414]:
+                  - /url: /ye-ishq-ki-aakhri-safar/pd/106500
+                  - generic [ref=e415]:
+                    - generic [ref=e416]: ১৯০৳
+                    - deletion [ref=e417]: ৩৫০৳
+            - article "দি আর্ট অব স্মার্ট ইনভেস্টমেন্ট" [ref=e419] [cursor=pointer]:
+              - generic [ref=e422]: "25"
+              - link "দি আর্ট অব স্মার্ট ইনভেস্টমেন্ট" [ref=e425]:
+                - /url: /the-art-of-smart-investment/pd/106513
+                - img "দি আর্ট অব স্মার্ট ইনভেস্টমেন্ট" [ref=e426]
+              - generic [ref=e428]:
+                - heading "দি আর্ট অব স্মার্ট ইনভেস্টমেন্ট" [level=2] [ref=e430]:
+                  - link "দি আর্ট অব স্মার্ট ইনভেস্টমেন্ট" [ref=e431]:
+                    - /url: /the-art-of-smart-investment/pd/106513
+                - link "সাইফুল হোসেন" [ref=e432]:
+                  - /url: /the-art-of-smart-investment/pd/106513
+                  - generic [ref=e433]: সাইফুল হোসেন
+                - link "৪৫০৳ ৬০০৳" [ref=e434]:
+                  - /url: /the-art-of-smart-investment/pd/106513
+                  - generic [ref=e435]:
+                    - generic [ref=e436]: ৪৫০৳
+                    - deletion [ref=e437]: ৬০০৳
+            - article "মজলিশ-ই শায়েরি" [ref=e439] [cursor=pointer]:
+              - generic [ref=e442]: "46"
+              - link "মজলিশ-ই শায়েরি" [ref=e445]:
+                - /url: /majlish-e-shayari/pd/106501
+                - img "মজলিশ-ই শায়েরি" [ref=e446]
+              - generic [ref=e448]:
+                - heading "মজলিশ-ই শায়েরি" [level=2] [ref=e450]:
+                  - link "মজলিশ-ই শায়েরি" [ref=e451]:
+                    - /url: /majlish-e-shayari/pd/106501
+                - link "মির্জা গালিব" [ref=e452]:
+                  - /url: /majlish-e-shayari/pd/106501
+                  - generic [ref=e453]: মির্জা গালিব
+                - link "১৯০৳ ৩৫০৳" [ref=e454]:
+                  - /url: /majlish-e-shayari/pd/106501
+                  - generic [ref=e455]:
+                    - generic [ref=e456]: ১৯০৳
+                    - deletion [ref=e457]: ৩৫০৳
+            - article "পুণ্যময় জীবনের বার্তা" [ref=e459] [cursor=pointer]:
+              - generic [ref=e462]: "7"
+              - link "পুণ্যময় জীবনের বার্তা" [ref=e465]:
+                - /url: /punnomoy-jiboner-barta/pd/104891
+                - img "পুণ্যময় জীবনের বার্তা" [ref=e466]
+              - generic [ref=e468]:
+                - heading "পুণ্যময় জীবনের বার্তা" [level=2] [ref=e470]:
+                  - link "পুণ্যময় জীবনের বার্তা" [ref=e471]:
+                    - /url: /punnomoy-jiboner-barta/pd/104891
+                - link "নাঈমুল হাসান তানযীম" [ref=e472]:
+                  - /url: /punnomoy-jiboner-barta/pd/104891
+                  - generic [ref=e473]: নাঈমুল হাসান তানযীম
+                - link "৭০৳ ৭৫৳" [ref=e474]:
+                  - /url: /punnomoy-jiboner-barta/pd/104891
+                  - generic [ref=e475]:
+                    - generic [ref=e476]: ৭০৳
+                    - deletion [ref=e477]: ৭৫৳
+            - article "ফায়সালা ও তাকদীরের প্রতি ঈমান" [ref=e479] [cursor=pointer]:
+              - generic [ref=e482]: "10"
+              - link "ফায়সালা ও তাকদীরের প্রতি ঈমান" [ref=e485]:
+                - /url: /foysala-o-taqdirer-proti-iman/pd/106485
+                - img "ফায়সালা ও তাকদীরের প্রতি ঈমান" [ref=e486]
+              - generic [ref=e488]:
+                - heading "ফায়সালা ও তাকদীরের প্রতি ঈমান" [level=2] [ref=e490]:
+                  - link "ফায়সালা ও তাকদীরের প্রতি ঈমান" [ref=e491]:
+                    - /url: /foysala-o-taqdirer-proti-iman/pd/106485
+                - link "ড. মুহাম্মদ বিন ইবরাহীম আল হামাদ" [ref=e492]:
+                  - /url: /foysala-o-taqdirer-proti-iman/pd/106485
+                  - generic [ref=e493]: ড. মুহাম্মদ বিন ইবরাহীম আল হামাদ
+                - link "৪০৫৳ ৪৫০৳" [ref=e494]:
+                  - /url: /foysala-o-taqdirer-proti-iman/pd/106485
+                  - generic [ref=e495]:
+                    - generic [ref=e496]: ৪০৫৳
+                    - deletion [ref=e497]: ৪৫০৳
+            - article "দিল কি বারিশ" [ref=e499] [cursor=pointer]:
+              - generic [ref=e502]: "44"
+              - link "দিল কি বারিশ" [ref=e505]:
+                - /url: /dil-ki-barish/pd/106502
+                - img "দিল কি বারিশ" [ref=e506]
+              - generic [ref=e508]:
+                - heading "দিল কি বারিশ" [level=2] [ref=e510]:
+                  - link "দিল কি বারিশ" [ref=e511]:
+                    - /url: /dil-ki-barish/pd/106502
+                - link "কারিমা হুমায়রা" [ref=e512]:
+                  - /url: /dil-ki-barish/pd/106502
+                  - generic [ref=e513]: কারিমা হুমায়রা
+                - link "১৫৬৳ ২৮০৳" [ref=e514]:
+                  - /url: /dil-ki-barish/pd/106502
+                  - generic [ref=e515]:
+                    - generic [ref=e516]: ১৫৬৳
+                    - deletion [ref=e517]: ২৮০৳
+            - article "গল্পেই লুকানো সাফল্যের সূত্র ১০১ গল্প" [ref=e519] [cursor=pointer]:
+              - generic [ref=e522]: "26"
+              - link "গল্পেই লুকানো সাফল্যের সূত্র ১০১ গল্প" [ref=e525]:
+                - /url: /golpei-lukano-shofolloter-sutro-101-golpo/pd/91699
+                - img "গল্পেই লুকানো সাফল্যের সূত্র ১০১ গল্প" [ref=e526]
+              - generic [ref=e528]:
+                - heading "গল্পেই লুকানো সাফল্যের সূত্র ১০১ গল্প" [level=2] [ref=e530]:
+                  - link "গল্পেই লুকানো সাফল্যের সূত্র ১০১ গল্প" [ref=e531]:
+                    - /url: /golpei-lukano-shofolloter-sutro-101-golpo/pd/91699
+                - link "আশিক খাঁন" [ref=e532]:
+                  - /url: /golpei-lukano-shofolloter-sutro-101-golpo/pd/91699
+                  - generic [ref=e533]: আশিক খাঁন
+                - link "৪৯৯৳ ৬৭৫৳" [ref=e534]:
+                  - /url: /golpei-lukano-shofolloter-sutro-101-golpo/pd/91699
+                  - generic [ref=e535]:
+                    - generic [ref=e536]: ৪৯৯৳
+                    - deletion [ref=e537]: ৬৭৫৳
+            - article "টবে ও ছাদে ফল চাষ" [ref=e539] [cursor=pointer]:
+              - generic [ref=e542]: "25"
+              - link "টবে ও ছাদে ফল চাষ" [ref=e545]:
+                - /url: /tobe-o-chhade-fol-chash/pd/100233
+                - img "টবে ও ছাদে ফল চাষ" [ref=e546]
+              - generic [ref=e548]:
+                - heading "টবে ও ছাদে ফল চাষ" [level=2] [ref=e550]:
+                  - link "টবে ও ছাদে ফল চাষ" [ref=e551]:
+                    - /url: /tobe-o-chhade-fol-chash/pd/100233
+                - link "ড. মোঃ আখতার হোসেন চৌধুরী" [ref=e552]:
+                  - /url: /tobe-o-chhade-fol-chash/pd/100233
+                  - generic [ref=e553]: ড. মোঃ আখতার হোসেন চৌধুরী
+                - link "২২৫৳ ৩০০৳" [ref=e554]:
+                  - /url: /tobe-o-chhade-fol-chash/pd/100233
+                  - generic [ref=e555]:
+                    - generic [ref=e556]: ২২৫৳
+                    - deletion [ref=e557]: ৩০০৳
+            - article "ইরহামহুমা" [ref=e559] [cursor=pointer]:
+              - generic [ref=e562]: "45"
+              - link "ইরহামহুমা" [ref=e565]:
+                - /url: /irhamhuma/pd/92251
+                - img "ইরহামহুমা" [ref=e566]
+              - generic [ref=e568]:
+                - heading "ইরহামহুমা" [level=2] [ref=e570]:
+                  - link "ইরহামহুমা" [ref=e571]:
+                    - /url: /irhamhuma/pd/92251
+                - link "বদরুদ্দোজা বিন মিসবাহ" [ref=e572]:
+                  - /url: /irhamhuma/pd/92251
+                  - generic [ref=e573]: বদরুদ্দোজা বিন মিসবাহ
+                - link "১৬৫৳ ৩০০৳" [ref=e574]:
+                  - /url: /irhamhuma/pd/92251
+                  - generic [ref=e575]:
+                    - generic [ref=e576]: ১৬৫৳
+                    - deletion [ref=e577]: ৩০০৳
+            - article "গবেষণার কম্পাস" [ref=e579] [cursor=pointer]:
+              - link "গবেষণার কম্পাস" [ref=e582]:
+                - /url: /gobeshonar-compass/pd/82372
+                - img "গবেষণার কম্পাস" [ref=e583]
+              - generic [ref=e585]:
+                - heading "গবেষণার কম্পাস" [level=2] [ref=e587]:
+                  - link "গবেষণার কম্পাস" [ref=e588]:
+                    - /url: /gobeshonar-compass/pd/82372
+                - link "ওয়াহিদুর রহমান (ফ্রিল্যান্সার ওয়াহিদ)" [ref=e589]:
+                  - /url: /gobeshonar-compass/pd/82372
+                  - generic [ref=e590]: ওয়াহিদুর রহমান (ফ্রিল্যান্সার ওয়াহিদ)
+                - link "১,৪৩০৳" [ref=e591]:
+                  - /url: /gobeshonar-compass/pd/82372
+                  - generic [ref=e593]: ১,৪৩০৳
+            - article "গোয়েন্দা হুকাকাশি সমগ্র" [ref=e595] [cursor=pointer]:
+              - generic [ref=e598]: "30"
+              - link "গোয়েন্দা হুকাকাশি সমগ্র" [ref=e601]:
+                - /url: /goyenda-hukakashi-samagra/pd/78930
+                - img "গোয়েন্দা হুকাকাশি সমগ্র" [ref=e602]
+              - generic [ref=e604]:
+                - heading "গোয়েন্দা হুকাকাশি সমগ্র" [level=2] [ref=e606]:
+                  - link "গোয়েন্দা হুকাকাশি সমগ্র" [ref=e607]:
+                    - /url: /goyenda-hukakashi-samagra/pd/78930
+                - link "মনোরঞ্জন ভট্টাচার্য্য" [ref=e608]:
+                  - /url: /goyenda-hukakashi-samagra/pd/78930
+                  - generic [ref=e609]: মনোরঞ্জন ভট্টাচার্য্য
+                - link "৪২০৳ ৬০০৳" [ref=e610]:
+                  - /url: /goyenda-hukakashi-samagra/pd/78930
+                  - generic [ref=e611]:
+                    - generic [ref=e612]: ৪২০৳
+                    - deletion [ref=e613]: ৬০০৳
+            - article "গালিভার'স ট্র্যাভেলস [সচিত্র পূর্ণাঙ্গ অনুবাদ]" [ref=e615] [cursor=pointer]:
+              - generic [ref=e618]: "30"
+              - link "গালিভার'স ট্র্যাভেলস [সচিত্র পূর্ণাঙ্গ অনুবাদ]" [ref=e621]:
+                - /url: /gulliver-s-travels/pd/78929
+                - img "গালিভার'স ট্র্যাভেলস [সচিত্র পূর্ণাঙ্গ অনুবাদ]" [ref=e622]
+              - generic [ref=e624]:
+                - heading "গালিভার'স ট্র্যাভেলস [সচিত্র পূর্ণাঙ্গ অনুবাদ]" [level=2] [ref=e626]:
+                  - link "গালিভার'স ট্র্যাভেলস [সচিত্র পূর্ণাঙ্গ অনুবাদ]" [ref=e627]:
+                    - /url: /gulliver-s-travels/pd/78929
+                - link "জনাথন সুইফট" [ref=e628]:
+                  - /url: /gulliver-s-travels/pd/78929
+                  - generic [ref=e629]: জনাথন সুইফট
+                - link "৫২৫৳ ৭৫০৳" [ref=e630]:
+                  - /url: /gulliver-s-travels/pd/78929
+                  - generic [ref=e631]:
+                    - generic [ref=e632]: ৫২৫৳
+                    - deletion [ref=e633]: ৭৫০৳
+            - article "সন্তানের অধিকার" [ref=e635] [cursor=pointer]:
+              - generic [ref=e638]: "30"
+              - link "সন্তানের অধিকার" [ref=e641]:
+                - /url: /sontaner-odikar/pd/78940
+                - img "সন্তানের অধিকার" [ref=e642]
+              - generic [ref=e644]:
+                - heading "সন্তানের অধিকার" [level=2] [ref=e646]:
+                  - link "সন্তানের অধিকার" [ref=e647]:
+                    - /url: /sontaner-odikar/pd/78940
+                - link "ইমদাদুল হক" [ref=e648]:
+                  - /url: /sontaner-odikar/pd/78940
+                  - generic [ref=e649]: ইমদাদুল হক
+                - link "২৮০৳ ৪০০৳" [ref=e650]:
+                  - /url: /sontaner-odikar/pd/78940
+                  - generic [ref=e651]:
+                    - generic [ref=e652]: ২৮০৳
+                    - deletion [ref=e653]: ৪০০৳
+            - article "হাদীসশাস্ত্রে ইমাম আবু হানীফা রহ. এর অমর কীর্তি" [ref=e655] [cursor=pointer]:
+              - generic [ref=e658]: "50"
+              - link "হাদীসশাস্ত্রে ইমাম আবু হানীফা রহ. এর অমর কীর্তি" [ref=e661]:
+                - /url: /hadith-shastre-imam-abu-hanifa-roh-er-omor-kirti/pd/78936
+                - img "হাদীসশাস্ত্রে ইমাম আবু হানীফা রহ. এর অমর কীর্তি" [ref=e662]
+              - generic [ref=e664]:
+                - heading "হাদীসশাস্ত্রে ইমাম আবু হানীফা রহ. এর অমর কীর্তি" [level=2] [ref=e666]:
+                  - link "হাদীসশাস্ত্রে ইমাম আবু হানীফা রহ. এর অমর কীর্তি" [ref=e667]:
+                    - /url: /hadith-shastre-imam-abu-hanifa-roh-er-omor-kirti/pd/78936
+                - link "মাওলানা মুহসিনুদ্দীন খান" [ref=e668]:
+                  - /url: /hadith-shastre-imam-abu-hanifa-roh-er-omor-kirti/pd/78936
+                  - generic [ref=e669]: মাওলানা মুহসিনুদ্দীন খান
+                - link "৪৫০৳ ৯০০৳" [ref=e670]:
+                  - /url: /hadith-shastre-imam-abu-hanifa-roh-er-omor-kirti/pd/78936
+                  - generic [ref=e671]:
+                    - generic [ref=e672]: ৪৫০৳
+                    - deletion [ref=e673]: ৯০০৳
+            - article "বক্তৃতার বিষয়" [ref=e675] [cursor=pointer]:
+              - generic [ref=e678]: "50"
+              - link "বক্তৃতার বিষয়" [ref=e681]:
+                - /url: /boktitar-bisoy/pd/78931
+                - img "বক্তৃতার বিষয়" [ref=e682]
+              - generic [ref=e684]:
+                - heading "বক্তৃতার বিষয়" [level=2] [ref=e686]:
+                  - link "বক্তৃতার বিষয়" [ref=e687]:
+                    - /url: /boktitar-bisoy/pd/78931
+                - link "মাওলানা খন্দকার মনসুর আহমদ" [ref=e688]:
+                  - /url: /boktitar-bisoy/pd/78931
+                  - generic [ref=e689]: মাওলানা খন্দকার মনসুর আহমদ
+                - link "২৯০৳ ৫৮০৳" [ref=e690]:
+                  - /url: /boktitar-bisoy/pd/78931
+                  - generic [ref=e691]:
+                    - generic [ref=e692]: ২৯০৳
+                    - deletion [ref=e693]: ৫৮০৳
+            - article "আলোর আঙিনায়" [ref=e695] [cursor=pointer]:
+              - generic [ref=e698]: "30"
+              - link "আলোর আঙিনায়" [ref=e701]:
+                - /url: /alor-anginai/pd/78933
+                - img "আলোর আঙিনায়" [ref=e702]
+              - generic [ref=e704]:
+                - heading "আলোর আঙিনায়" [level=2] [ref=e706]:
+                  - link "আলোর আঙিনায়" [ref=e707]:
+                    - /url: /alor-anginai/pd/78933
+                - link "মুহাম্মাদ হোসাইন" [ref=e708]:
+                  - /url: /alor-anginai/pd/78933
+                  - generic [ref=e709]: মুহাম্মাদ হোসাইন
+                - link "১৬.১০৳ ২৩৳" [ref=e710]:
+                  - /url: /alor-anginai/pd/78933
+                  - generic [ref=e711]:
+                    - generic [ref=e712]: ১৬.১০৳
+                    - deletion [ref=e713]: ২৩৳
+            - article "বিজয় আল্লাহর দান" [ref=e715] [cursor=pointer]:
+              - generic [ref=e718]: "30"
+              - link "বিজয় আল্লাহর দান" [ref=e721]:
+                - /url: /bijoy-allahor-dan/pd/78938
+                - img "বিজয় আল্লাহর দান" [ref=e722]
+              - generic [ref=e724]:
+                - heading "বিজয় আল্লাহর দান" [level=2] [ref=e726]:
+                  - link "বিজয় আল্লাহর দান" [ref=e727]:
+                    - /url: /bijoy-allahor-dan/pd/78938
+                - link "শায়খ আলী ইবন নায়িফ আশ শাহূদ" [ref=e728]:
+                  - /url: /bijoy-allahor-dan/pd/78938
+                  - generic [ref=e729]: শায়খ আলী ইবন নায়িফ আশ শাহূদ
+                - link "১৯০৳ ২৭২৳" [ref=e730]:
+                  - /url: /bijoy-allahor-dan/pd/78938
+                  - generic [ref=e731]:
+                    - generic [ref=e732]: ১৯০৳
+                    - deletion [ref=e733]: ২৭২৳
+            - article "ছোটোদের কুরবানির ঈদ" [ref=e735] [cursor=pointer]:
+              - generic [ref=e738]: "25"
+              - link "ছোটোদের কুরবানির ঈদ" [ref=e741]:
+                - /url: /chotoder-qurbanir-eid/pd/77792
+                - img "ছোটোদের কুরবানির ঈদ" [ref=e742]
+              - generic [ref=e744]:
+                - heading "ছোটোদের কুরবানির ঈদ" [level=2] [ref=e746]:
+                  - link "ছোটোদের কুরবানির ঈদ" [ref=e747]:
+                    - /url: /chotoder-qurbanir-eid/pd/77792
+                - link "তাওহীদা মাহমুদ" [ref=e748]:
+                  - /url: /chotoder-qurbanir-eid/pd/77792
+                  - generic [ref=e749]: তাওহীদা মাহমুদ
+                - link "১৮৯৳ ২৫৩৳" [ref=e750]:
+                  - /url: /chotoder-qurbanir-eid/pd/77792
+                  - generic [ref=e751]:
+                    - generic [ref=e752]: ১৮৯৳
+                    - deletion [ref=e753]: ২৫৩৳
+            - article "ব্রয়লার ও লেয়ার মুরগি পালন এবং খামার ব্যবস্থাপনা" [ref=e755] [cursor=pointer]:
+              - generic [ref=e758]: "25"
+              - link "ব্রয়লার ও লেয়ার মুরগি পালন এবং খামার ব্যবস্থাপনা" [ref=e761]:
+                - /url: /broiler-o-layer-murgi-palon-ebong-khamar-babosthapona/pd/78867
+                - img "ব্রয়লার ও লেয়ার মুরগি পালন এবং খামার ব্যবস্থাপনা" [ref=e762]
+              - generic [ref=e764]:
+                - heading "ব্রয়লার ও লেয়ার মুরগি পালন এবং খামার ব্যবস্থাপনা" [level=2] [ref=e766]:
+                  - link "ব্রয়লার ও লেয়ার মুরগি পালন এবং খামার ব্যবস্থাপনা" [ref=e767]:
+                    - /url: /broiler-o-layer-murgi-palon-ebong-khamar-babosthapona/pd/78867
+                - link "কৃষিবিদ মো. আজাবুল হক, কৃষিবিদ মো. বখতিয়ার হোসেন" [ref=e768]:
+                  - /url: /broiler-o-layer-murgi-palon-ebong-khamar-babosthapona/pd/78867
+                  - generic [ref=e769]: কৃষিবিদ মো. আজাবুল হক, কৃষিবিদ মো. বখতিয়ার হোসেন
+                - link "৩০০৳ ৪০০৳" [ref=e770]:
+                  - /url: /broiler-o-layer-murgi-palon-ebong-khamar-babosthapona/pd/78867
+                  - generic [ref=e771]:
+                    - generic [ref=e772]: ৩০০৳
+                    - deletion [ref=e773]: ৪০০৳
+            - article "লৌহকপাটের অন্যজীবন" [ref=e775] [cursor=pointer]:
+              - generic [ref=e778]: "25"
+              - link "লৌহকপাটের অন্যজীবন" [ref=e781]:
+                - /url: /louho-kopater-onno-jibon/pd/78796
+                - img "লৌহকপাটের অন্যজীবন" [ref=e782]
+              - generic [ref=e784]:
+                - heading "লৌহকপাটের অন্যজীবন" [level=2] [ref=e786]:
+                  - link "লৌহকপাটের অন্যজীবন" [ref=e787]:
+                    - /url: /louho-kopater-onno-jibon/pd/78796
+                - link "মিয়া গোলাম পরওয়ার" [ref=e788]:
+                  - /url: /louho-kopater-onno-jibon/pd/78796
+                  - generic [ref=e789]: মিয়া গোলাম পরওয়ার
+                - link "৩৩০৳ ৪৪০৳" [ref=e790]:
+                  - /url: /louho-kopater-onno-jibon/pd/78796
+                  - generic [ref=e791]:
+                    - generic [ref=e792]: ৩৩০৳
+                    - deletion [ref=e793]: ৪৪০৳
+          - generic:
+            - img [ref=e795] [cursor=pointer]
+            - img [ref=e798] [cursor=pointer]
+      - generic [ref=e802]:
+        - generic [ref=e803]:
+          - heading "সেইফ ফুড" [level=2] [ref=e805]
+          - link "সবগুলো দেখুন" [ref=e806] [cursor=pointer]:
+            - /url: /food-products
+            - generic [ref=e807]: সবগুলো দেখুন
+        - generic [ref=e809]:
+          - generic [ref=e811]:
+            - link "Dates (Khejur) Dates (Khejur) Dates (Khejur)" [ref=e813] [cursor=pointer]:
+              - /url: /cat/products/food-products/dates-khejur
+              - generic [ref=e814]:
+                - img "Dates (Khejur)" [ref=e816]
+                - img "Dates (Khejur)" [ref=e818]
+              - heading "Dates (Khejur)" [level=3] [ref=e819]
+            - link "Grain food Grain food Grain food" [ref=e821] [cursor=pointer]:
+              - /url: /cat/products/food-products/grain-food
+              - generic [ref=e822]:
+                - img "Grain food" [ref=e824]
+                - img "Grain food" [ref=e826]
+              - heading "Grain food" [level=3] [ref=e827]
+            - link "Honey Honey Honey" [ref=e829] [cursor=pointer]:
+              - /url: /cat/products/food-products/honey
+              - generic [ref=e830]:
+                - img "Honey" [ref=e832]
+                - img "Honey" [ref=e834]
+              - heading "Honey" [level=3] [ref=e835]
+            - link "Nuts Nuts Nuts" [ref=e837] [cursor=pointer]:
+              - /url: /cat/products/food-products/nuts
+              - generic [ref=e838]:
+                - img "Nuts" [ref=e840]
+                - img "Nuts" [ref=e842]
+              - heading "Nuts" [level=3] [ref=e843]
+            - link "Oil Oil Oil" [ref=e845] [cursor=pointer]:
+              - /url: /cat/products/food-products/oil-ghee
+              - generic [ref=e846]:
+                - img "Oil" [ref=e848]
+                - img "Oil" [ref=e850]
+              - heading "Oil" [level=3] [ref=e851]
+            - link "Organic and Herbal Goods Organic and Herbal Goods Organic and Herbal Goods" [ref=e853] [cursor=pointer]:
+              - /url: /cat/products/food-products/organic-and-herbal-goods
+              - generic [ref=e854]:
+                - img "Organic and Herbal Goods" [ref=e856]
+                - img "Organic and Herbal Goods" [ref=e858]
+              - heading "Organic and Herbal Goods" [level=3] [ref=e859]
+            - link "Sauces & Pickles Sauces & Pickles Sauces & Pickles" [ref=e861] [cursor=pointer]:
+              - /url: /cat/products/food-products/sauces-pickles
+              - generic [ref=e862]:
+                - img "Sauces & Pickles" [ref=e864]
+                - img "Sauces & Pickles" [ref=e866]
+              - heading "Sauces & Pickles" [level=3] [ref=e867]
+            - link "Spice & Powder Spice & Powder Spice & Powder" [ref=e869] [cursor=pointer]:
+              - /url: /cat/products/food-products/spice-powder
+              - generic [ref=e870]:
+                - img "Spice & Powder" [ref=e872]
+                - img "Spice & Powder" [ref=e874]
+              - heading "Spice & Powder" [level=3] [ref=e875]
+            - link "গুঁড় গুঁড় গুঁড়" [ref=e877] [cursor=pointer]:
+              - /url: /cat/products/food-products/molasses
+              - generic [ref=e878]:
+                - img "গুঁড়" [ref=e880]
+                - img "গুঁড়" [ref=e882]
+              - heading "গুঁড়" [level=3] [ref=e883]
+          - generic:
+            - img [ref=e885] [cursor=pointer]
+            - img [ref=e888] [cursor=pointer]
+      - generic [ref=e890]:
+        - generic [ref=e893]:
+          - generic [ref=e894]:
+            - heading "ট্রেন্ডিং বই" [level=2] [ref=e896]
+            - link "সবগুলো দেখুন" [ref=e897] [cursor=pointer]:
+              - /url: /cat/books/subject/trending-books
+              - generic [ref=e898]: সবগুলো দেখুন
+          - generic [ref=e899]:
+            - generic [ref=e901]:
+              - article "মুহস্বানাত (পবিত্র নারীদের পাঠশালায়)" [ref=e903] [cursor=pointer]:
+                - generic [ref=e906]: "25"
+                - link "মুহস্বানাত (পবিত্র নারীদের পাঠশালায়)" [ref=e909]:
+                  - /url: /muhsanat-pobittro-narider-pathshalay/pd/7393
+                  - img "মুহস্বানাত (পবিত্র নারীদের পাঠশালায়)" [ref=e910]
+                - generic [ref=e912]:
+                  - heading "মুহস্বানাত (পবিত্র নারীদের পাঠশালায়)" [level=2] [ref=e914]:
+                    - link "মুহস্বানাত (পবিত্র নারীদের পাঠশালায়)" [ref=e915]:
+                      - /url: /muhsanat-pobittro-narider-pathshalay/pd/7393
+                  - link "বারিয়াহ বিনতে আতিয়ার, আব্দুল্লাহ ইবনে জা'ফর" [ref=e916]:
+                    - /url: /muhsanat-pobittro-narider-pathshalay/pd/7393
+                    - generic [ref=e917]: বারিয়াহ বিনতে আতিয়ার, আব্দুল্লাহ ইবনে জা'ফর
+                  - link "৩৩০৳ ৪৪০৳" [ref=e918]:
+                    - /url: /muhsanat-pobittro-narider-pathshalay/pd/7393
+                    - generic [ref=e919]:
+                      - generic [ref=e920]: ৩৩০৳
+                      - deletion [ref=e921]: ৪৪০৳
+              - article "কুরআন সুন্নাহর আলোকে ইসলামী আকীদা" [ref=e923] [cursor=pointer]:
+                - generic [ref=e926]: "30"
+                - link "কুরআন সুন্নাহর আলোকে ইসলামী আকীদা" [ref=e929]:
+                  - /url: /quran-sunnahor-aloke-islami-akida/pd/2213
+                  - img "কুরআন সুন্নাহর আলোকে ইসলামী আকীদা" [ref=e930]
+                - generic [ref=e932]:
+                  - heading "কুরআন সুন্নাহর আলোকে ইসলামী আকীদা" [level=2] [ref=e934]:
+                    - link "কুরআন সুন্নাহর আলোকে ইসলামী আকীদা" [ref=e935]:
+                      - /url: /quran-sunnahor-aloke-islami-akida/pd/2213
+                  - link "ড. খোন্দকার আব্দুল্লাহ জাহাঙ্গীর" [ref=e936]:
+                    - /url: /quran-sunnahor-aloke-islami-akida/pd/2213
+                    - generic [ref=e937]: ড. খোন্দকার আব্দুল্লাহ জাহাঙ্গীর
+                  - link "৩৮৫৳ ৫৫০৳" [ref=e938]:
+                    - /url: /quran-sunnahor-aloke-islami-akida/pd/2213
+                    - generic [ref=e939]:
+                      - generic [ref=e940]: ৩৮৫৳
+                      - deletion [ref=e941]: ৫৫০৳
+              - article "التمرين الكتابى على الطريق الى / এসো আরবি শিখি তামরীন(আত তামরিন আল কিতাবী আলা তারেকু ইলাল আরাবীয়াহ)" [ref=e943] [cursor=pointer]:
+                - link "التمرين الكتابى على الطريق الى / এসো আরবি শিখি তামরীন(আত তামরিন আল কিতাবী আলা তারেকু ইলাল আরাবীয়াহ)" [ref=e946]:
+                  - /url: /eso-arbi-shikhi-tamrin/pd/3022
+                  - img "التمرين الكتابى على الطريق الى / এসো আরবি শিখি তামরীন(আত তামরিন আল কিতাবী আলা তারেকু ইলাল আরাবীয়াহ)" [ref=e947]
+                - generic [ref=e949]:
+                  - heading "التمرين الكتابى على الطريق الى / এসো আরবি শিখি তামরীন(আত তামরিন আল কিতাবী আলা তারেকু ইলাল আরাবীয়াহ)" [level=2] [ref=e951]:
+                    - link "التمرين الكتابى على الطريق الى / এসো আরবি শিখি তামরীন(আত তামরিন আল কিতাবী আলা তারেকু ইলাল আরাবীয়াহ)" [ref=e952]:
+                      - /url: /eso-arbi-shikhi-tamrin/pd/3022
+                  - link "মাওলানা আবু তাহের মেসবাহ" [ref=e953]:
+                    - /url: /eso-arbi-shikhi-tamrin/pd/3022
+                    - generic [ref=e954]: মাওলানা আবু তাহের মেসবাহ
+                  - link "১২০৳" [ref=e955]:
+                    - /url: /eso-arbi-shikhi-tamrin/pd/3022
+                    - generic [ref=e957]: ১২০৳
+              - article "নামাজে মন ফেরানো" [ref=e959] [cursor=pointer]:
+                - generic [ref=e962]: "30"
+                - link "নামাজে মন ফেরানো" [ref=e965]:
+                  - /url: /namaje-mon-ferano/pd/14399
+                  - img "নামাজে মন ফেরানো" [ref=e966]
+                - generic [ref=e968]:
+                  - heading "নামাজে মন ফেরানো" [level=2] [ref=e970]:
+                    - link "নামাজে মন ফেরানো" [ref=e971]:
+                      - /url: /namaje-mon-ferano/pd/14399
+                  - link "শাইখ আব্দুল নাসির জাংদা হাফি." [ref=e972]:
+                    - /url: /namaje-mon-ferano/pd/14399
+                    - generic [ref=e973]: শাইখ আব্দুল নাসির জাংদা হাফি.
+                  - link "২৮০৳ ৪০০৳" [ref=e974]:
+                    - /url: /namaje-mon-ferano/pd/14399
+                    - generic [ref=e975]:
+                      - generic [ref=e976]: ২৮০৳
+                      - deletion [ref=e977]: ৪০০৳
+              - article "চিত্রসহ তাজবীদ শিক্ষা (আত তাজবীদুল মুসাওওয়ার)" [ref=e979] [cursor=pointer]:
+                - generic [ref=e982]: "5"
+                - link "চিত্রসহ তাজবীদ শিক্ষা (আত তাজবীদুল মুসাওওয়ার)" [ref=e985]:
+                  - /url: /chitrasoho-tajweed-shikkha-at-tajweed-musawwar/pd/56486
+                  - img "চিত্রসহ তাজবীদ শিক্ষা (আত তাজবীদুল মুসাওওয়ার)" [ref=e986]
+                - generic [ref=e988]:
+                  - heading "চিত্রসহ তাজবীদ শিক্ষা (আত তাজবীদুল মুসাওওয়ার)" [level=2] [ref=e990]:
+                    - link "চিত্রসহ তাজবীদ শিক্ষা (আত তাজবীদুল মুসাওওয়ার)" [ref=e991]:
+                      - /url: /chitrasoho-tajweed-shikkha-at-tajweed-musawwar/pd/56486
+                  - link "ড. আয়মান রুশদী সুওয়াইদ" [ref=e992]:
+                    - /url: /chitrasoho-tajweed-shikkha-at-tajweed-musawwar/pd/56486
+                    - generic [ref=e993]: ড. আয়মান রুশদী সুওয়াইদ
+                  - link "৫৬১৳ ৫৯০৳" [ref=e994]:
+                    - /url: /chitrasoho-tajweed-shikkha-at-tajweed-musawwar/pd/56486
+                    - generic [ref=e995]:
+                      - generic [ref=e996]: ৫৬১৳
+                      - deletion [ref=e997]: ৫৯০৳
+              - article "বেসিক টু ম্যাজিক ম্যাথ" [ref=e999] [cursor=pointer]:
+                - generic [ref=e1002]: "15"
+                - link "বেসিক টু ম্যাজিক ম্যাথ" [ref=e1005]:
+                  - /url: /magic-math/pd/16517
+                  - img "বেসিক টু ম্যাজিক ম্যাথ" [ref=e1006]
+                - generic [ref=e1008]:
+                  - heading "বেসিক টু ম্যাজিক ম্যাথ" [level=2] [ref=e1010]:
+                    - link "বেসিক টু ম্যাজিক ম্যাথ" [ref=e1011]:
+                      - /url: /magic-math/pd/16517
+                  - link "মোত্তাসিন পাহলভী" [ref=e1012]:
+                    - /url: /magic-math/pd/16517
+                    - generic [ref=e1013]: মোত্তাসিন পাহলভী
+                  - link "৬৮০৳ ৮০০৳" [ref=e1014]:
+                    - /url: /magic-math/pd/16517
+                    - generic [ref=e1015]:
+                      - generic [ref=e1016]: ৬৮০৳
+                      - deletion [ref=e1017]: ৮০০৳
+              - article "১৯ তম শিক্ষক নিবন্ধন Analysis" [ref=e1019] [cursor=pointer]:
+                - generic [ref=e1022]: "5"
+                - link "১৯ তম শিক্ষক নিবন্ধন Analysis" [ref=e1025]:
+                  - /url: /shikkhok-nibonddhon-analysis/pd/25826
+                  - img "১৯ তম শিক্ষক নিবন্ধন Analysis" [ref=e1026]
+                - generic [ref=e1028]:
+                  - heading "১৯ তম শিক্ষক নিবন্ধন Analysis" [level=2] [ref=e1030]:
+                    - link "১৯ তম শিক্ষক নিবন্ধন Analysis" [ref=e1031]:
+                      - /url: /shikkhok-nibonddhon-analysis/pd/25826
+                  - link "গাজী মিজানুর রহমান (বিসিএস)" [ref=e1032]:
+                    - /url: /shikkhok-nibonddhon-analysis/pd/25826
+                    - generic [ref=e1033]: গাজী মিজানুর রহমান (বিসিএস)
+                  - link "৫৪০৳ ৫৭০৳" [ref=e1034]:
+                    - /url: /shikkhok-nibonddhon-analysis/pd/25826
+                    - generic [ref=e1035]:
+                      - generic [ref=e1036]: ৫৪০৳
+                      - deletion [ref=e1037]: ৫৭০৳
+              - article "গল্পে গল্পে অর্থনীতি" [ref=e1039] [cursor=pointer]:
+                - generic [ref=e1042]: "20"
+                - link "গল্পে গল্পে অর্থনীতি" [ref=e1045]:
+                  - /url: /golpe-golpe-arthaniti/pd/21957
+                  - img "গল্পে গল্পে অর্থনীতি" [ref=e1046]
+                - generic [ref=e1048]:
+                  - heading "গল্পে গল্পে অর্থনীতি" [level=2] [ref=e1050]:
+                    - link "গল্পে গল্পে অর্থনীতি" [ref=e1051]:
+                      - /url: /golpe-golpe-arthaniti/pd/21957
+                  - link "মোহাইমিন পাটোয়ারী" [ref=e1052]:
+                    - /url: /golpe-golpe-arthaniti/pd/21957
+                    - generic [ref=e1053]: মোহাইমিন পাটোয়ারী
+                  - link "৩৪৪৳ ৪৩০৳" [ref=e1054]:
+                    - /url: /golpe-golpe-arthaniti/pd/21957
+                    - generic [ref=e1055]:
+                      - generic [ref=e1056]: ৩৪৪৳
+                      - deletion [ref=e1057]: ৪৩০৳
+              - article "ছোটদের প্রিয় রাসূল সা." [ref=e1059] [cursor=pointer]:
+                - generic [ref=e1062]: "10"
+                - link "ছোটদের প্রিয় রাসূল সা." [ref=e1065]:
+                  - /url: /chotoder-priyo-rasool-sa/pd/8548
+                  - img "ছোটদের প্রিয় রাসূল সা." [ref=e1066]
+                - generic [ref=e1068]:
+                  - heading "ছোটদের প্রিয় রাসূল সা." [level=2] [ref=e1070]:
+                    - link "ছোটদের প্রিয় রাসূল সা." [ref=e1071]:
+                      - /url: /chotoder-priyo-rasool-sa/pd/8548
+                  - link "পপুলার সিরিজ, হোসাইন-এ-তানভীর" [ref=e1072]:
+                    - /url: /chotoder-priyo-rasool-sa/pd/8548
+                    - generic [ref=e1073]: পপুলার সিরিজ, হোসাইন-এ-তানভীর
+                  - link "৭৬৫৳ ৮৫০৳" [ref=e1074]:
+                    - /url: /chotoder-priyo-rasool-sa/pd/8548
+                    - generic [ref=e1075]:
+                      - generic [ref=e1076]: ৭৬৫৳
+                      - deletion [ref=e1077]: ৮৫০৳
+              - article "কর্পোরেট এক্সেল" [ref=e1079] [cursor=pointer]:
+                - generic [ref=e1082]: "16"
+                - link "কর্পোরেট এক্সেল" [ref=e1085]:
+                  - /url: /corporate-excel/pd/22985
+                  - img "কর্পোরেট এক্সেল" [ref=e1086]
+                - generic [ref=e1088]:
+                  - heading "কর্পোরেট এক্সেল" [level=2] [ref=e1090]:
+                    - link "কর্পোরেট এক্সেল" [ref=e1091]:
+                      - /url: /corporate-excel/pd/22985
+                  - link "মুহম্মদ আনোয়ার হোসেন ফকির" [ref=e1092]:
+                    - /url: /corporate-excel/pd/22985
+                    - generic [ref=e1093]: মুহম্মদ আনোয়ার হোসেন ফকির
+                  - link "৫৪৬৳ ৬৫০৳" [ref=e1094]:
+                    - /url: /corporate-excel/pd/22985
+                    - generic [ref=e1095]:
+                      - generic [ref=e1096]: ৫৪৬৳
+                      - deletion [ref=e1097]: ৬৫০৳
+              - article "নারীর ফরজ ইলম" [ref=e1099] [cursor=pointer]:
+                - generic [ref=e1102]: "25"
+                - link "নারীর ফরজ ইলম" [ref=e1105]:
+                  - /url: /narir-foroj-ilm/pd/66769
+                  - img "নারীর ফরজ ইলম" [ref=e1106]
+                - generic [ref=e1108]:
+                  - heading "নারীর ফরজ ইলম" [level=2] [ref=e1110]:
+                    - link "নারীর ফরজ ইলম" [ref=e1111]:
+                      - /url: /narir-foroj-ilm/pd/66769
+                  - link "ইফতেখার সিফাত, উম্মে মুহাম্মদ" [ref=e1112]:
+                    - /url: /narir-foroj-ilm/pd/66769
+                    - generic [ref=e1113]: ইফতেখার সিফাত, উম্মে মুহাম্মদ
+                  - link "৩৩৮৳ ৪৫০৳" [ref=e1114]:
+                    - /url: /narir-foroj-ilm/pd/66769
+                    - generic [ref=e1115]:
+                      - generic [ref=e1116]: ৩৩৮৳
+                      - deletion [ref=e1117]: ৪৫০৳
+              - article "ঈমানদীপ্ত দাস্তান (১ম-৮ম খন্ড)" [ref=e1119] [cursor=pointer]:
+                - generic [ref=e1122]: "42"
+                - link "ঈমানদীপ্ত দাস্তান (১ম-৮ম খন্ড)" [ref=e1125]:
+                  - /url: /imandipto-dastan-1-8/pd/2164
+                  - img "ঈমানদীপ্ত দাস্তান (১ম-৮ম খন্ড)" [ref=e1126]
+                - generic [ref=e1128]:
+                  - heading "ঈমানদীপ্ত দাস্তান (১ম-৮ম খন্ড)" [level=2] [ref=e1130]:
+                    - link "ঈমানদীপ্ত দাস্তান (১ম-৮ম খন্ড)" [ref=e1131]:
+                      - /url: /imandipto-dastan-1-8/pd/2164
+                  - link "এনায়েতুল্লাহ আলতামাস" [ref=e1132]:
+                    - /url: /imandipto-dastan-1-8/pd/2164
+                    - generic [ref=e1133]: এনায়েতুল্লাহ আলতামাস
+                  - link "১৭৪৳ - ১,৪৪০৳" [ref=e1134]:
+                    - /url: /imandipto-dastan-1-8/pd/2164
+                    - generic [ref=e1136]: ১৭৪৳ - ১,৪৪০৳
+              - article "আল-মু’জামুল ওয়াফী (আধুনিক আরবী-বাংলা অভিধান) (হার্ডকভার)" [ref=e1138] [cursor=pointer]:
+                - generic [ref=e1141]: "13"
+                - link "আল-মু’জামুল ওয়াফী (আধুনিক আরবী-বাংলা অভিধান) (হার্ডকভার)" [ref=e1144]:
+                  - /url: /al-mujamul-wafi/pd/2121
+                  - img "আল-মু’জামুল ওয়াফী (আধুনিক আরবী-বাংলা অভিধান) (হার্ডকভার)" [ref=e1145]
+                - generic [ref=e1147]:
+                  - heading "আল-মু’জামুল ওয়াফী (আধুনিক আরবী-বাংলা অভিধান) (হার্ডকভার)" [level=2] [ref=e1149]:
+                    - link "আল-মু’জামুল ওয়াফী (আধুনিক আরবী-বাংলা অভিধান) (হার্ডকভার)" [ref=e1150]:
+                      - /url: /al-mujamul-wafi/pd/2121
+                  - link "ড. মুহাম্মদ ফজলুর রহমান" [ref=e1151]:
+                    - /url: /al-mujamul-wafi/pd/2121
+                    - generic [ref=e1152]: ড. মুহাম্মদ ফজলুর রহমান
+                  - link "৪৭৮৳ ৫৫০৳" [ref=e1153]:
+                    - /url: /al-mujamul-wafi/pd/2121
+                    - generic [ref=e1154]:
+                      - generic [ref=e1155]: ৪৭৮৳
+                      - deletion [ref=e1156]: ৫৫০৳
+              - article "Master Book of English for BCS, BANK and UNIVERSITY" [ref=e1158] [cursor=pointer]:
+                - link "Master Book of English for BCS, BANK and UNIVERSITY" [ref=e1161]:
+                  - /url: /মাস্টার-ইংলিশ/pd/27770
+                  - img "Master Book of English for BCS, BANK and UNIVERSITY" [ref=e1162]
+                - generic [ref=e1164]:
+                  - heading "Master Book of English for BCS, BANK and UNIVERSITY" [level=2] [ref=e1166]:
+                    - link "Master Book of English for BCS, BANK and UNIVERSITY" [ref=e1167]:
+                      - /url: /মাস্টার-ইংলিশ/pd/27770
+                  - link "মোঃ জাহাঙ্গীর আলম" [ref=e1168]:
+                    - /url: /মাস্টার-ইংলিশ/pd/27770
+                    - generic [ref=e1169]: মোঃ জাহাঙ্গীর আলম
+                  - link "৬০০৳" [ref=e1170]:
+                    - /url: /মাস্টার-ইংলিশ/pd/27770
+                    - generic [ref=e1172]: ৬০০৳
+              - article "তালিবানে ইলম পথ ও পাথেয়" [ref=e1174] [cursor=pointer]:
+                - generic [ref=e1177]: "50"
+                - link "তালিবানে ইলম পথ ও পাথেয়" [ref=e1180]:
+                  - /url: /talibane-ilom-poth-o-patheo/pd/2866
+                  - img "তালিবানে ইলম পথ ও পাথেয়" [ref=e1181]
+                - generic [ref=e1183]:
+                  - heading "তালিবানে ইলম পথ ও পাথেয়" [level=2] [ref=e1185]:
+                    - link "তালিবানে ইলম পথ ও পাথেয়" [ref=e1186]:
+                      - /url: /talibane-ilom-poth-o-patheo/pd/2866
+                  - link "মাওলানা মুফতী মুহাম্মদ আব্দুল মালেক" [ref=e1187]:
+                    - /url: /talibane-ilom-poth-o-patheo/pd/2866
+                    - generic [ref=e1188]: মাওলানা মুফতী মুহাম্মদ আব্দুল মালেক
+                  - link "৩৯৫৳ ৭৯০৳" [ref=e1189]:
+                    - /url: /talibane-ilom-poth-o-patheo/pd/2866
+                    - generic [ref=e1190]:
+                      - generic [ref=e1191]: ৩৯৫৳
+                      - deletion [ref=e1192]: ৭৯০৳
+              - article "পীরে কামিল (পরিমার্জিত অখণ্ড সংস্করণ)" [ref=e1194] [cursor=pointer]:
+                - generic [ref=e1197]: "50"
+                - link "পীরে কামিল (পরিমার্জিত অখণ্ড সংস্করণ)" [ref=e1200]:
+                  - /url: /pire-kamel-1st-and-2nd-part-black-cover/pd/58223
+                  - img "পীরে কামিল (পরিমার্জিত অখণ্ড সংস্করণ)" [ref=e1201]
+                - generic [ref=e1203]:
+                  - heading "পীরে কামিল (পরিমার্জিত অখণ্ড সংস্করণ)" [level=2] [ref=e1205]:
+                    - link "পীরে কামিল (পরিমার্জিত অখণ্ড সংস্করণ)" [ref=e1206]:
+                      - /url: /pire-kamel-1st-and-2nd-part-black-cover/pd/58223
+                  - link "উমেরা আহমেদ" [ref=e1207]:
+                    - /url: /pire-kamel-1st-and-2nd-part-black-cover/pd/58223
+                    - generic [ref=e1208]: উমেরা আহমেদ
+                  - link "৪৫০৳ ৯০০৳" [ref=e1209]:
+                    - /url: /pire-kamel-1st-and-2nd-part-black-cover/pd/58223
+                    - generic [ref=e1210]:
+                      - generic [ref=e1211]: ৪৫০৳
+                      - deletion [ref=e1212]: ৯০০৳
+              - 'article "মহিমান্বিত কুরআন : শব্দে শব্দে অর্থ (বয়স্ক ভার্সন)" [ref=e1214] [cursor=pointer]':
+                - generic [ref=e1217]: "5"
+                - 'link "মহিমান্বিত কুরআন : শব্দে শব্দে অর্থ (বয়স্ক ভার্সন)" [ref=e1220]':
+                  - /url: /mohimannito-quran/pd/14702
+                  - 'img "মহিমান্বিত কুরআন : শব্দে শব্দে অর্থ (বয়স্ক ভার্সন)" [ref=e1221]'
+                - generic [ref=e1223]:
+                  - 'heading "মহিমান্বিত কুরআন : শব্দে শব্দে অর্থ (বয়স্ক ভার্সন)" [level=2] [ref=e1225]':
+                    - 'link "মহিমান্বিত কুরআন : শব্দে শব্দে অর্থ (বয়স্ক ভার্সন)" [ref=e1226]':
+                      - /url: /mohimannito-quran/pd/14702
+                  - link [ref=e1227]:
+                    - /url: /mohimannito-quran/pd/14702
+                  - link "১,২২৫৳ ১,২৯০৳" [ref=e1229]:
+                    - /url: /mohimannito-quran/pd/14702
+                    - generic [ref=e1230]:
+                      - generic [ref=e1231]: ১,২২৫৳
+                      - deletion [ref=e1232]: ১,২৯০৳
+              - article "প্রফেসর’স বিসিএস প্রিলিমিনারি প্রশ্নব্যাংক" [ref=e1234] [cursor=pointer]:
+                - generic [ref=e1237]: "33"
+                - link "প্রফেসর’স বিসিএস প্রিলিমিনারি প্রশ্নব্যাংক" [ref=e1240]:
+                  - /url: /bcs-preliminary-question-bank/pd/8107
+                  - img "প্রফেসর’স বিসিএস প্রিলিমিনারি প্রশ্নব্যাংক" [ref=e1241]
+                - generic [ref=e1243]:
+                  - heading "প্রফেসর’স বিসিএস প্রিলিমিনারি প্রশ্নব্যাংক" [level=2] [ref=e1245]:
+                    - link "প্রফেসর’স বিসিএস প্রিলিমিনারি প্রশ্নব্যাংক" [ref=e1246]:
+                      - /url: /bcs-preliminary-question-bank/pd/8107
+                  - link [ref=e1247]:
+                    - /url: /bcs-preliminary-question-bank/pd/8107
+                  - link "৪০০৳ ৬০০৳" [ref=e1249]:
+                    - /url: /bcs-preliminary-question-bank/pd/8107
+                    - generic [ref=e1250]:
+                      - generic [ref=e1251]: ৪০০৳
+                      - deletion [ref=e1252]: ৬০০৳
+              - article "খায়রুলস বেসিক ম্যাথ" [ref=e1254] [cursor=pointer]:
+                - generic [ref=e1257]: "34"
+                - link "খায়রুলস বেসিক ম্যাথ" [ref=e1260]:
+                  - /url: /khairuls-basic-math/pd/6837
+                  - img "খায়রুলস বেসিক ম্যাথ" [ref=e1261]
+                - generic [ref=e1263]:
+                  - heading "খায়রুলস বেসিক ম্যাথ" [level=2] [ref=e1265]:
+                    - link "খায়রুলস বেসিক ম্যাথ" [ref=e1266]:
+                      - /url: /khairuls-basic-math/pd/6837
+                  - link "খাইরুল আলম" [ref=e1267]:
+                    - /url: /khairuls-basic-math/pd/6837
+                    - generic [ref=e1268]: খাইরুল আলম
+                  - link "৬৫০৳ ৯৮০৳" [ref=e1269]:
+                    - /url: /khairuls-basic-math/pd/6837
+                    - generic [ref=e1270]:
+                      - generic [ref=e1271]: ৬৫০৳
+                      - deletion [ref=e1272]: ৯৮০৳
+              - article "প্রফেসরস রিসেন্ট জব সল্যুশন" [ref=e1274] [cursor=pointer]:
+                - generic [ref=e1277]: "44"
+                - link "প্রফেসরস রিসেন্ট জব সল্যুশন" [ref=e1280]:
+                  - /url: /professors-recent-job-solution/pd/8100
+                  - img "প্রফেসরস রিসেন্ট জব সল্যুশন" [ref=e1281]
+                - generic [ref=e1283]:
+                  - heading "প্রফেসরস রিসেন্ট জব সল্যুশন" [level=2] [ref=e1285]:
+                    - link "প্রফেসরস রিসেন্ট জব সল্যুশন" [ref=e1286]:
+                      - /url: /professors-recent-job-solution/pd/8100
+                  - link [ref=e1287]:
+                    - /url: /professors-recent-job-solution/pd/8100
+                  - link "৩৩৫৳ ৬০০৳" [ref=e1289]:
+                    - /url: /professors-recent-job-solution/pd/8100
+                    - generic [ref=e1290]:
+                      - generic [ref=e1291]: ৩৩৫৳
+                      - deletion [ref=e1292]: ৬০০৳
+            - generic:
+              - img [ref=e1294] [cursor=pointer]
+              - img [ref=e1297] [cursor=pointer]
+        - generic [ref=e1301]:
+          - generic [ref=e1302]:
+            - heading "প্রি-অর্ডার" [level=2] [ref=e1304]
+            - link "সবগুলো দেখুন" [ref=e1305] [cursor=pointer]:
+              - /url: /cat/books/subject/pre-order
+              - generic [ref=e1306]: সবগুলো দেখুন
+          - generic [ref=e1307]:
+            - generic [ref=e1309]:
+              - 'article "Smoke, Rice, Water : Recipes and Stories from a Bengali Home" [ref=e1311] [cursor=pointer]':
+                - 'link "Smoke, Rice, Water : Recipes and Stories from a Bengali Home" [ref=e1314]':
+                  - /url: /smoke-rice-water-recipes-and-stories-from-a-bengali-home/pd/82221
+                  - 'img "Smoke, Rice, Water : Recipes and Stories from a Bengali Home" [ref=e1315]'
+                - generic [ref=e1317]:
+                  - 'heading "Smoke, Rice, Water : Recipes and Stories from a Bengali Home" [level=2] [ref=e1319]':
+                    - 'link "Smoke, Rice, Water : Recipes and Stories from a Bengali Home" [ref=e1320]':
+                      - /url: /smoke-rice-water-recipes-and-stories-from-a-bengali-home/pd/82221
+                  - link "কিশোয়ার চৌধুরী" [ref=e1321]:
+                    - /url: /smoke-rice-water-recipes-and-stories-from-a-bengali-home/pd/82221
+                    - generic [ref=e1322]: কিশোয়ার চৌধুরী
+                  - link "৩,৭৯৮৳" [ref=e1323]:
+                    - /url: /smoke-rice-water-recipes-and-stories-from-a-bengali-home/pd/82221
+                    - generic [ref=e1325]: ৩,৭৯৮৳
+              - article "শো,ডোন্ট টেল!" [ref=e1327] [cursor=pointer]:
+                - generic [ref=e1330]: "30"
+                - link "শো,ডোন্ট টেল!" [ref=e1333]:
+                  - /url: /show-dont-tel/pd/106994
+                  - img "শো,ডোন্ট টেল!" [ref=e1334]
+                - generic [ref=e1336]:
+                  - heading "শো,ডোন্ট টেল!" [level=2] [ref=e1338]:
+                    - link "শো,ডোন্ট টেল!" [ref=e1339]:
+                      - /url: /show-dont-tel/pd/106994
+                  - link "কয়েস সামী" [ref=e1340]:
+                    - /url: /show-dont-tel/pd/106994
+                    - generic [ref=e1341]: কয়েস সামী
+                  - link "১৮৯৳ ২৭০৳" [ref=e1342]:
+                    - /url: /show-dont-tel/pd/106994
+                    - generic [ref=e1343]:
+                      - generic [ref=e1344]: ১৮৯৳
+                      - deletion [ref=e1345]: ২৭০৳
+              - article "দ্য স্ট্যান্ড" [ref=e1347] [cursor=pointer]:
+                - generic [ref=e1350]: "15"
+                - link "দ্য স্ট্যান্ড" [ref=e1353]:
+                  - /url: /the-stand/pd/92204
+                  - img "দ্য স্ট্যান্ড" [ref=e1354]
+                - generic [ref=e1356]:
+                  - heading "দ্য স্ট্যান্ড" [level=2] [ref=e1358]:
+                    - link "দ্য স্ট্যান্ড" [ref=e1359]:
+                      - /url: /the-stand/pd/92204
+                  - link "স্টিফেন কিং" [ref=e1360]:
+                    - /url: /the-stand/pd/92204
+                    - generic [ref=e1361]: স্টিফেন কিং
+                  - link "১,৭০০৳ ২,০০০৳" [ref=e1362]:
+                    - /url: /the-stand/pd/92204
+                    - generic [ref=e1363]:
+                      - generic [ref=e1364]: ১,৭০০৳
+                      - deletion [ref=e1365]: ২,০০০৳
+              - article "দ্যা ক্যান্সার ইন্ডাস্ট্রি" [ref=e1367] [cursor=pointer]:
+                - generic [ref=e1370]: "35"
+                - link "দ্যা ক্যান্সার ইন্ডাস্ট্রি" [ref=e1373]:
+                  - /url: /the-cancer-industry/pd/103657
+                  - img "দ্যা ক্যান্সার ইন্ডাস্ট্রি" [ref=e1374]
+                - generic [ref=e1376]:
+                  - heading "দ্যা ক্যান্সার ইন্ডাস্ট্রি" [level=2] [ref=e1378]:
+                    - link "দ্যা ক্যান্সার ইন্ডাস্ট্রি" [ref=e1379]:
+                      - /url: /the-cancer-industry/pd/103657
+                  - link "মার্ক স্লোন" [ref=e1380]:
+                    - /url: /the-cancer-industry/pd/103657
+                    - generic [ref=e1381]: মার্ক স্লোন
+                  - link "২২০৳ ৩৪০৳" [ref=e1382]:
+                    - /url: /the-cancer-industry/pd/103657
+                    - generic [ref=e1383]:
+                      - generic [ref=e1384]: ২২০৳
+                      - deletion [ref=e1385]: ৩৪০৳
+              - article "দ্যা মেডিকেল মাফিয়া" [ref=e1387] [cursor=pointer]:
+                - generic [ref=e1390]: "35"
+                - link "দ্যা মেডিকেল মাফিয়া" [ref=e1393]:
+                  - /url: /the-medical-mafia/pd/103593
+                  - img "দ্যা মেডিকেল মাফিয়া" [ref=e1394]
+                - generic [ref=e1396]:
+                  - heading "দ্যা মেডিকেল মাফিয়া" [level=2] [ref=e1398]:
+                    - link "দ্যা মেডিকেল মাফিয়া" [ref=e1399]:
+                      - /url: /the-medical-mafia/pd/103593
+                  - link "রে ময়নিহান, শাহেদ হাসান" [ref=e1400]:
+                    - /url: /the-medical-mafia/pd/103593
+                    - generic [ref=e1401]: রে ময়নিহান, শাহেদ হাসান
+                  - link "৩২৫৳ ৫০০৳" [ref=e1402]:
+                    - /url: /the-medical-mafia/pd/103593
+                    - generic [ref=e1403]:
+                      - generic [ref=e1404]: ৩২৫৳
+                      - deletion [ref=e1405]: ৫০০৳
+              - article "শারহুল আকীদাহ আল-ওয়াসেত্বিয়্যাহ (কালো কভার)" [ref=e1407] [cursor=pointer]:
+                - generic [ref=e1410]: "43"
+                - link "শারহুল আকীদাহ আল-ওয়াসেত্বিয়্যাহ (কালো কভার)" [ref=e1413]:
+                  - /url: /sharhul-aqidah-al-wasiyyah/pd/82426
+                  - img "শারহুল আকীদাহ আল-ওয়াসেত্বিয়্যাহ (কালো কভার)" [ref=e1414]
+                - generic [ref=e1416]:
+                  - heading "শারহুল আকীদাহ আল-ওয়াসেত্বিয়্যাহ (কালো কভার)" [level=2] [ref=e1418]:
+                    - link "শারহুল আকীদাহ আল-ওয়াসেত্বিয়্যাহ (কালো কভার)" [ref=e1419]:
+                      - /url: /sharhul-aqidah-al-wasiyyah/pd/82426
+                  - link "ইমাম ইবনু তাইমিয়া (রহ.)" [ref=e1420]:
+                    - /url: /sharhul-aqidah-al-wasiyyah/pd/82426
+                    - generic [ref=e1421]: ইমাম ইবনু তাইমিয়া (রহ.)
+                  - link "৫৮০৳ ১,০১৮৳" [ref=e1422]:
+                    - /url: /sharhul-aqidah-al-wasiyyah/pd/82426
+                    - generic [ref=e1423]:
+                      - generic [ref=e1424]: ৫৮০৳
+                      - deletion [ref=e1425]: ১,০১৮৳
+              - article "শারহুল আকীদাহ আল-ওয়াসেত্বিয়্যাহ (লাল কভার)" [ref=e1427] [cursor=pointer]:
+                - generic [ref=e1430]: "43"
+                - link "শারহুল আকীদাহ আল-ওয়াসেত্বিয়্যাহ (লাল কভার)" [ref=e1433]:
+                  - /url: /sharhul-aqidah-al-wasiyyah/pd/83511
+                  - img "শারহুল আকীদাহ আল-ওয়াসেত্বিয়্যাহ (লাল কভার)" [ref=e1434]
+                - generic [ref=e1436]:
+                  - heading "শারহুল আকীদাহ আল-ওয়াসেত্বিয়্যাহ (লাল কভার)" [level=2] [ref=e1438]:
+                    - link "শারহুল আকীদাহ আল-ওয়াসেত্বিয়্যাহ (লাল কভার)" [ref=e1439]:
+                      - /url: /sharhul-aqidah-al-wasiyyah/pd/83511
+                  - link "ইমাম ইবনু তাইমিয়া (রহ.)" [ref=e1440]:
+                    - /url: /sharhul-aqidah-al-wasiyyah/pd/83511
+                    - generic [ref=e1441]: ইমাম ইবনু তাইমিয়া (রহ.)
+                  - link "৫৮০৳ ১,০১৮৳" [ref=e1442]:
+                    - /url: /sharhul-aqidah-al-wasiyyah/pd/83511
+                    - generic [ref=e1443]:
+                      - generic [ref=e1444]: ৫৮০৳
+                      - deletion [ref=e1445]: ১,০১৮৳
+              - article "Kids Arabic Activity Book (English Version)" [ref=e1447] [cursor=pointer]:
+                - generic [ref=e1450]: "25"
+                - link "Kids Arabic Activity Book (English Version)" [ref=e1453]:
+                  - /url: /kids-arabic-activity-book-english-version/pd/72181
+                  - img "Kids Arabic Activity Book (English Version)" [ref=e1454]
+                - generic [ref=e1456]:
+                  - heading "Kids Arabic Activity Book (English Version)" [level=2] [ref=e1458]:
+                    - link "Kids Arabic Activity Book (English Version)" [ref=e1459]:
+                      - /url: /kids-arabic-activity-book-english-version/pd/72181
+                  - link "জাহিদ হাসান" [ref=e1460]:
+                    - /url: /kids-arabic-activity-book-english-version/pd/72181
+                    - generic [ref=e1461]: জাহিদ হাসান
+                  - link "২৮২৳ ৩৭৬৳" [ref=e1462]:
+                    - /url: /kids-arabic-activity-book-english-version/pd/72181
+                    - generic [ref=e1463]:
+                      - generic [ref=e1464]: ২৮২৳
+                      - deletion [ref=e1465]: ৩৭৬৳
+              - article "মাদ্রাসা শিক্ষার্থীদের জন্য English Therapy" [ref=e1467] [cursor=pointer]:
+                - link "মাদ্রাসা শিক্ষার্থীদের জন্য English Therapy" [ref=e1470]:
+                  - /url: /madrasa-shikkharthider-jonno-english-therapy/pd/106297
+                  - img "মাদ্রাসা শিক্ষার্থীদের জন্য English Therapy" [ref=e1471]
+                - generic [ref=e1473]:
+                  - heading "মাদ্রাসা শিক্ষার্থীদের জন্য English Therapy" [level=2] [ref=e1475]:
+                    - link "মাদ্রাসা শিক্ষার্থীদের জন্য English Therapy" [ref=e1476]:
+                      - /url: /madrasa-shikkharthider-jonno-english-therapy/pd/106297
+                  - link "সাইফুল ইসলাম" [ref=e1477]:
+                    - /url: /madrasa-shikkharthider-jonno-english-therapy/pd/106297
+                    - generic [ref=e1478]: সাইফুল ইসলাম
+                  - link "৪৯৯৳" [ref=e1479]:
+                    - /url: /madrasa-shikkharthider-jonno-english-therapy/pd/106297
+                    - generic [ref=e1481]: ৪৯৯৳
+              - article "আকাশ দ্য বিলিভার" [ref=e1483] [cursor=pointer]:
+                - generic [ref=e1486]: "30"
+                - link "আকাশ দ্য বিলিভার" [ref=e1489]:
+                  - /url: /akash-the-believer/pd/78471
+                  - img "আকাশ দ্য বিলিভার" [ref=e1490]
+                - generic [ref=e1492]:
+                  - heading "আকাশ দ্য বিলিভার" [level=2] [ref=e1494]:
+                    - link "আকাশ দ্য বিলিভার" [ref=e1495]:
+                      - /url: /akash-the-believer/pd/78471
+                  - link "আল-আমীন রুহান" [ref=e1496]:
+                    - /url: /akash-the-believer/pd/78471
+                    - generic [ref=e1497]: আল-আমীন রুহান
+                  - link "২৬৬৳ ৩৮০৳" [ref=e1498]:
+                    - /url: /akash-the-believer/pd/78471
+                    - generic [ref=e1499]:
+                      - generic [ref=e1500]: ২৬৬৳
+                      - deletion [ref=e1501]: ৩৮০৳
+              - article "আফটার কারবালা" [ref=e1503] [cursor=pointer]:
+                - generic [ref=e1506]: "25"
+                - link "আফটার কারবালা" [ref=e1509]:
+                  - /url: /after-karbala/pd/82175
+                  - img "আফটার কারবালা" [ref=e1510]
+                - generic [ref=e1512]:
+                  - heading "আফটার কারবালা" [level=2] [ref=e1514]:
+                    - link "আফটার কারবালা" [ref=e1515]:
+                      - /url: /after-karbala/pd/82175
+                  - link "আব্দুল্লাহ ইবনে মাহমুদ" [ref=e1516]:
+                    - /url: /after-karbala/pd/82175
+                    - generic [ref=e1517]: আব্দুল্লাহ ইবনে মাহমুদ
+                  - link "৭৮৮৳ ১,০৫০৳" [ref=e1518]:
+                    - /url: /after-karbala/pd/82175
+                    - generic [ref=e1519]:
+                      - generic [ref=e1520]: ৭৮৮৳
+                      - deletion [ref=e1521]: ১,০৫০৳
+              - article "প্রিয় লরা" [ref=e1523] [cursor=pointer]:
+                - generic [ref=e1526]: "25"
+                - link "প্রিয় লরা" [ref=e1529]:
+                  - /url: /prio-lura/pd/106995
+                  - img "প্রিয় লরা" [ref=e1530]
+                - generic [ref=e1532]:
+                  - heading "প্রিয় লরা" [level=2] [ref=e1534]:
+                    - link "প্রিয় লরা" [ref=e1535]:
+                      - /url: /prio-lura/pd/106995
+                  - link "জেমা আমর" [ref=e1536]:
+                    - /url: /prio-lura/pd/106995
+                    - generic [ref=e1537]: জেমা আমর
+                  - link "২০২৳ ২৭০৳" [ref=e1538]:
+                    - /url: /prio-lura/pd/106995
+                    - generic [ref=e1539]:
+                      - generic [ref=e1540]: ২০২৳
+                      - deletion [ref=e1541]: ২৭০৳
+              - article "স্মৃতির পাতায় তুমি" [ref=e1543] [cursor=pointer]:
+                - generic [ref=e1546]: "20"
+                - link "স্মৃতির পাতায় তুমি" [ref=e1549]:
+                  - /url: /sritir-patay-tomi/pd/92248
+                  - img "স্মৃতির পাতায় তুমি" [ref=e1550]
+                - generic [ref=e1552]:
+                  - heading "স্মৃতির পাতায় তুমি" [level=2] [ref=e1554]:
+                    - link "স্মৃতির পাতায় তুমি" [ref=e1555]:
+                      - /url: /sritir-patay-tomi/pd/92248
+                  - link "আফসানা" [ref=e1556]:
+                    - /url: /sritir-patay-tomi/pd/92248
+                    - generic [ref=e1557]: আফসানা
+                  - link "১৬০৳ ২০০৳" [ref=e1558]:
+                    - /url: /sritir-patay-tomi/pd/92248
+                    - generic [ref=e1559]:
+                      - generic [ref=e1560]: ১৬০৳
+                      - deletion [ref=e1561]: ২০০৳
+              - article "মুঠোবন্দি রোদ্দুর" [ref=e1563] [cursor=pointer]:
+                - generic [ref=e1566]: "20"
+                - link "মুঠোবন্দি রোদ্দুর" [ref=e1569]:
+                  - /url: /muthobondi-roddur/pd/92242
+                  - img "মুঠোবন্দি রোদ্দুর" [ref=e1570]
+                - generic [ref=e1572]:
+                  - heading "মুঠোবন্দি রোদ্দুর" [level=2] [ref=e1574]:
+                    - link "মুঠোবন্দি রোদ্দুর" [ref=e1575]:
+                      - /url: /muthobondi-roddur/pd/92242
+                  - link "সাইয়্যারা খান" [ref=e1576]:
+                    - /url: /muthobondi-roddur/pd/92242
+                    - generic [ref=e1577]: সাইয়্যারা খান
+                  - link "৩৯২৳ ৪৯০৳" [ref=e1578]:
+                    - /url: /muthobondi-roddur/pd/92242
+                    - generic [ref=e1579]:
+                      - generic [ref=e1580]: ৩৯২৳
+                      - deletion [ref=e1581]: ৪৯০৳
+              - article "নীড়" [ref=e1583] [cursor=pointer]:
+                - generic [ref=e1586]: "20"
+                - link "নীড়" [ref=e1589]:
+                  - /url: /neer/pd/92250
+                  - img "নীড়" [ref=e1590]
+                - generic [ref=e1592]:
+                  - heading "নীড়" [level=2] [ref=e1594]:
+                    - link "নীড়" [ref=e1595]:
+                      - /url: /neer/pd/92250
+                  - link "কাজী জেবুন্নেসা" [ref=e1596]:
+                    - /url: /neer/pd/92250
+                    - generic [ref=e1597]: কাজী জেবুন্নেসা
+                  - link "৩৯২৳ ৪৯০৳" [ref=e1598]:
+                    - /url: /neer/pd/92250
+                    - generic [ref=e1599]:
+                      - generic [ref=e1600]: ৩৯২৳
+                      - deletion [ref=e1601]: ৪৯০৳
+              - article "শামায়েলে তিরমিযী" [ref=e1603] [cursor=pointer]:
+                - generic [ref=e1606]: "30"
+                - link "শামায়েলে তিরমিযী" [ref=e1609]:
+                  - /url: /shamaile-tirmidhi/pd/86477
+                  - img "শামায়েলে তিরমিযী" [ref=e1610]
+                - generic [ref=e1612]:
+                  - heading "শামায়েলে তিরমিযী" [level=2] [ref=e1614]:
+                    - link "শামায়েলে তিরমিযী" [ref=e1615]:
+                      - /url: /shamaile-tirmidhi/pd/86477
+                  - link "ইমাম আবু ঈসা আত তিরমিযী (রহঃ)" [ref=e1616]:
+                    - /url: /shamaile-tirmidhi/pd/86477
+                    - generic [ref=e1617]: ইমাম আবু ঈসা আত তিরমিযী (রহঃ)
+                  - link "২১০৳ ৩০০৳" [ref=e1618]:
+                    - /url: /shamaile-tirmidhi/pd/86477
+                    - generic [ref=e1619]:
+                      - generic [ref=e1620]: ২১০৳
+                      - deletion [ref=e1621]: ৩০০৳
+              - article "উসুলুস সুন্নাহ" [ref=e1623] [cursor=pointer]:
+                - generic [ref=e1626]: "30"
+                - link "উসুলুস সুন্নাহ" [ref=e1629]:
+                  - /url: /usulus-sunnah/pd/86476
+                  - img "উসুলুস সুন্নাহ" [ref=e1630]
+                - generic [ref=e1632]:
+                  - heading "উসুলুস সুন্নাহ" [level=2] [ref=e1634]:
+                    - link "উসুলুস সুন্নাহ" [ref=e1635]:
+                      - /url: /usulus-sunnah/pd/86476
+                  - link "ইমাম আবু বাকর আল-হুমাইদি" [ref=e1636]:
+                    - /url: /usulus-sunnah/pd/86476
+                    - generic [ref=e1637]: ইমাম আবু বাকর আল-হুমাইদি
+                  - link "৩৫০৳ ৫০০৳" [ref=e1638]:
+                    - /url: /usulus-sunnah/pd/86476
+                    - generic [ref=e1639]:
+                      - generic [ref=e1640]: ৩৫০৳
+                      - deletion [ref=e1641]: ৫০০৳
+              - article "তাফসীরে উশরিল আখীর মিনাল কুরআনিল কারিম" [ref=e1643] [cursor=pointer]:
+                - generic [ref=e1646]: "30"
+                - link "তাফসীরে উশরিল আখীর মিনাল কুরআনিল কারিম" [ref=e1649]:
+                  - /url: /tafsir-ushril-akhir-minal-quranil-karim/pd/86478
+                  - img "তাফসীরে উশরিল আখীর মিনাল কুরআনিল কারিম" [ref=e1650]
+                - generic [ref=e1652]:
+                  - heading "তাফসীরে উশরিল আখীর মিনাল কুরআনিল কারিম" [level=2] [ref=e1654]:
+                    - link "তাফসীরে উশরিল আখীর মিনাল কুরআনিল কারিম" [ref=e1655]:
+                      - /url: /tafsir-ushril-akhir-minal-quranil-karim/pd/86478
+                  - link "সৌদী আরবের বিজ্ঞ ওলামা-মাশায়েখ" [ref=e1656]:
+                    - /url: /tafsir-ushril-akhir-minal-quranil-karim/pd/86478
+                    - generic [ref=e1657]: সৌদী আরবের বিজ্ঞ ওলামা-মাশায়েখ
+                  - link "২১০৳ ৩০০৳" [ref=e1658]:
+                    - /url: /tafsir-ushril-akhir-minal-quranil-karim/pd/86478
+                    - generic [ref=e1659]:
+                      - generic [ref=e1660]: ২১০৳
+                      - deletion [ref=e1661]: ৩০০৳
+              - article "১০ সেকেন্ড" [ref=e1663] [cursor=pointer]:
+                - generic [ref=e1666]: "25"
+                - link "১০ সেকেন্ড" [ref=e1669]:
+                  - /url: /10-seconds/pd/88181
+                  - img "১০ সেকেন্ড" [ref=e1670]
+                - generic [ref=e1672]:
+                  - heading "১০ সেকেন্ড" [level=2] [ref=e1674]:
+                    - link "১০ সেকেন্ড" [ref=e1675]:
+                      - /url: /10-seconds/pd/88181
+                  - link "সুমন ভূঁইয়া" [ref=e1676]:
+                    - /url: /10-seconds/pd/88181
+                    - generic [ref=e1677]: সুমন ভূঁইয়া
+                  - link "৩০০৳ ৪০০৳" [ref=e1678]:
+                    - /url: /10-seconds/pd/88181
+                    - generic [ref=e1679]:
+                      - generic [ref=e1680]: ৩০০৳
+                      - deletion [ref=e1681]: ৪০০৳
+              - article "আর্টেমিস ফাউল অ্যান্ড দ্য লাস্ট গার্ডিয়ান" [ref=e1683] [cursor=pointer]:
+                - generic [ref=e1686]: "16"
+                - link "আর্টেমিস ফাউল অ্যান্ড দ্য লাস্ট গার্ডিয়ান" [ref=e1689]:
+                  - /url: /artemis-faul-and-the-last-guardian/pd/82345
+                  - img "আর্টেমিস ফাউল অ্যান্ড দ্য লাস্ট গার্ডিয়ান" [ref=e1690]
+                - generic [ref=e1692]:
+                  - heading "আর্টেমিস ফাউল অ্যান্ড দ্য লাস্ট গার্ডিয়ান" [level=2] [ref=e1694]:
+                    - link "আর্টেমিস ফাউল অ্যান্ড দ্য লাস্ট গার্ডিয়ান" [ref=e1695]:
+                      - /url: /artemis-faul-and-the-last-guardian/pd/82345
+                  - link "ওয়েন কোলফার" [ref=e1696]:
+                    - /url: /artemis-faul-and-the-last-guardian/pd/82345
+                    - generic [ref=e1697]: ওয়েন কোলফার
+                  - link "৪০৩৳ ৪৮০৳" [ref=e1698]:
+                    - /url: /artemis-faul-and-the-last-guardian/pd/82345
+                    - generic [ref=e1699]:
+                      - generic [ref=e1700]: ৪০৩৳
+                      - deletion [ref=e1701]: ৪৮০৳
+            - generic:
+              - img [ref=e1703] [cursor=pointer]
+              - img [ref=e1706] [cursor=pointer]
+      - generic [ref=e1709]:
+        - generic [ref=e1711]:
+          - generic [ref=e1713]:
+            - 'heading "রাজনীতি: বাংলাদেশ" [level=2] [ref=e1714]'
+            - generic [ref=e1715]:
+              - 'article "বাংলাদেশ: স্বায়ত্তশাসন থেকে স্বাধীনতা" [ref=e1717] [cursor=pointer]':
+                - generic [ref=e1720]: "18"
+                - 'link "বাংলাদেশ: স্বায়ত্তশাসন থেকে স্বাধীনতা" [ref=e1723]':
+                  - /url: /bangladesh-sayottoshason-theke-sadhinota/pd/21948
+                  - 'img "বাংলাদেশ: স্বায়ত্তশাসন থেকে স্বাধীনতা" [ref=e1724]'
+                - generic [ref=e1726]:
+                  - 'heading "বাংলাদেশ: স্বায়ত্তশাসন থেকে স্বাধীনতা" [level=2] [ref=e1728]':
+                    - 'link "বাংলাদেশ: স্বায়ত্তশাসন থেকে স্বাধীনতা" [ref=e1729]':
+                      - /url: /bangladesh-sayottoshason-theke-sadhinota/pd/21948
+                  - link "মওদুদ আহমদ" [ref=e1730]:
+                    - /url: /bangladesh-sayottoshason-theke-sadhinota/pd/21948
+                    - generic [ref=e1731]: মওদুদ আহমদ
+                  - link "৩১৯.৮০৳ ৩৯০৳" [ref=e1732]:
+                    - /url: /bangladesh-sayottoshason-theke-sadhinota/pd/21948
+                    - generic [ref=e1733]:
+                      - generic [ref=e1734]: ৩১৯.৮০৳
+                      - deletion [ref=e1735]: ৩৯০৳
+              - article "রাজনীতির এপিঠ ওপিঠ" [ref=e1737] [cursor=pointer]:
+                - generic [ref=e1740]: "27"
+                - link "রাজনীতির এপিঠ ওপিঠ" [ref=e1743]:
+                  - /url: /rajnitir-apith-obith/pd/35259
+                  - img "রাজনীতির এপিঠ ওপিঠ" [ref=e1744]
+                - generic [ref=e1746]:
+                  - heading "রাজনীতির এপিঠ ওপিঠ" [level=2] [ref=e1748]:
+                    - link "রাজনীতির এপিঠ ওপিঠ" [ref=e1749]:
+                      - /url: /rajnitir-apith-obith/pd/35259
+                  - link "মাসুদ মজুমদার" [ref=e1750]:
+                    - /url: /rajnitir-apith-obith/pd/35259
+                    - generic [ref=e1751]: মাসুদ মজুমদার
+                  - link "৪০৯৳ ৫৬০৳" [ref=e1752]:
+                    - /url: /rajnitir-apith-obith/pd/35259
+                    - generic [ref=e1753]:
+                      - generic [ref=e1754]: ৪০৯৳
+                      - deletion [ref=e1755]: ৫৬০৳
+              - article "ডিজিটাল কর্তৃত্ববাদ, নজরদারি পুঁজিবাদ ও মানুষের স্বাধীন ইচ্ছার ভবিষ্যৎ" [ref=e1757] [cursor=pointer]:
+                - generic [ref=e1760]: "18"
+                - link "ডিজিটাল কর্তৃত্ববাদ, নজরদারি পুঁজিবাদ ও মানুষের স্বাধীন ইচ্ছার ভবিষ্যৎ" [ref=e1763]:
+                  - /url: /digital-kartritwabad-najardari-punjibad-o-manusher-swadhin-i/pd/24064
+                  - img "ডিজিটাল কর্তৃত্ববাদ, নজরদারি পুঁজিবাদ ও মানুষের স্বাধীন ইচ্ছার ভবিষ্যৎ" [ref=e1764]
+                - generic [ref=e1766]:
+                  - heading "ডিজিটাল কর্তৃত্ববাদ, নজরদারি পুঁজিবাদ ও মানুষের স্বাধীন ইচ্ছার ভবিষ্যৎ" [level=2] [ref=e1768]:
+                    - link "ডিজিটাল কর্তৃত্ববাদ, নজরদারি পুঁজিবাদ ও মানুষের স্বাধীন ইচ্ছার ভবিষ্যৎ" [ref=e1769]:
+                      - /url: /digital-kartritwabad-najardari-punjibad-o-manusher-swadhin-i/pd/24064
+                  - link "কল্লোল মোস্তফা" [ref=e1770]:
+                    - /url: /digital-kartritwabad-najardari-punjibad-o-manusher-swadhin-i/pd/24064
+                    - generic [ref=e1771]: কল্লোল মোস্তফা
+                  - link "৪৯২৳ ৬০০৳" [ref=e1772]:
+                    - /url: /digital-kartritwabad-najardari-punjibad-o-manusher-swadhin-i/pd/24064
+                    - generic [ref=e1773]:
+                      - generic [ref=e1774]: ৪৯২৳
+                      - deletion [ref=e1775]: ৬০০৳
+              - article "আমার ফাঁসি চাই" [ref=e1777] [cursor=pointer]:
+                - generic [ref=e1780]: "40"
+                - link "আমার ফাঁসি চাই" [ref=e1783]:
+                  - /url: /amar-fashi-cai/pd/57324
+                  - img "আমার ফাঁসি চাই" [ref=e1784]
+                - generic [ref=e1786]:
+                  - heading "আমার ফাঁসি চাই" [level=2] [ref=e1788]:
+                    - link "আমার ফাঁসি চাই" [ref=e1789]:
+                      - /url: /amar-fashi-cai/pd/57324
+                  - link "মতিয়ুর রহমান রেন্টু" [ref=e1790]:
+                    - /url: /amar-fashi-cai/pd/57324
+                    - generic [ref=e1791]: মতিয়ুর রহমান রেন্টু
+                  - link "৪৮০৳ ৮০০৳" [ref=e1792]:
+                    - /url: /amar-fashi-cai/pd/57324
+                    - generic [ref=e1793]:
+                      - generic [ref=e1794]: ৪৮০৳
+                      - deletion [ref=e1795]: ৮০০৳
+            - link "সব দেখুন" [ref=e1796] [cursor=pointer]:
+              - /url: /cat/books/subject/rajnitibangladesh
+              - text: সব দেখুন
+              - img [ref=e1797]
+          - generic [ref=e1800]:
+            - heading "আত্ম উন্নয়ন ও মোটিভেশন" [level=2] [ref=e1801]
+            - generic [ref=e1802]:
+              - article "সফল হওয়ার সহজ উপায় - ক্যারিয়ার- ২" [ref=e1804] [cursor=pointer]:
+                - generic [ref=e1807]: "25"
+                - link "সফল হওয়ার সহজ উপায় - ক্যারিয়ার- ২" [ref=e1810]:
+                  - /url: /sofol-howar-sohoj-upaye-career-2/pd/7347
+                  - img "সফল হওয়ার সহজ উপায় - ক্যারিয়ার- ২" [ref=e1811]
+                - generic [ref=e1813]:
+                  - heading "সফল হওয়ার সহজ উপায় - ক্যারিয়ার- ২" [level=2] [ref=e1815]:
+                    - link "সফল হওয়ার সহজ উপায় - ক্যারিয়ার- ২" [ref=e1816]:
+                      - /url: /sofol-howar-sohoj-upaye-career-2/pd/7347
+                  - link "এস. এম. মুকুল" [ref=e1817]:
+                    - /url: /sofol-howar-sohoj-upaye-career-2/pd/7347
+                    - generic [ref=e1818]: এস. এম. মুকুল
+                  - link "১৮০৳ ২৪০৳" [ref=e1819]:
+                    - /url: /sofol-howar-sohoj-upaye-career-2/pd/7347
+                    - generic [ref=e1820]:
+                      - generic [ref=e1821]: ১৮০৳
+                      - deletion [ref=e1822]: ২৪০৳
+              - article "আপনার সময় ব্যবস্থাপনা" [ref=e1824] [cursor=pointer]:
+                - generic [ref=e1827]: "25"
+                - link "আপনার সময় ব্যবস্থাপনা" [ref=e1830]:
+                  - /url: /apnar-somoy-bebosthapona/pd/7521
+                  - img "আপনার সময় ব্যবস্থাপনা" [ref=e1831]
+                - generic [ref=e1833]:
+                  - heading "আপনার সময় ব্যবস্থাপনা" [level=2] [ref=e1835]:
+                    - link "আপনার সময় ব্যবস্থাপনা" [ref=e1836]:
+                      - /url: /apnar-somoy-bebosthapona/pd/7521
+                  - link "অ্যালেন লেকেইন" [ref=e1837]:
+                    - /url: /apnar-somoy-bebosthapona/pd/7521
+                    - generic [ref=e1838]: অ্যালেন লেকেইন
+                  - link "৩০০৳ ৪০০৳" [ref=e1839]:
+                    - /url: /apnar-somoy-bebosthapona/pd/7521
+                    - generic [ref=e1840]:
+                      - generic [ref=e1841]: ৩০০৳
+                      - deletion [ref=e1842]: ৪০০৳
+              - article "হু মুভড মাই চিজ?" [ref=e1844] [cursor=pointer]:
+                - generic [ref=e1847]: "16"
+                - link "হু মুভড মাই চিজ?" [ref=e1850]:
+                  - /url: /who-moved-my-cheese/pd/8848
+                  - img "হু মুভড মাই চিজ?" [ref=e1851]
+                - generic [ref=e1853]:
+                  - heading "হু মুভড মাই চিজ?" [level=2] [ref=e1855]:
+                    - link "হু মুভড মাই চিজ?" [ref=e1856]:
+                      - /url: /who-moved-my-cheese/pd/8848
+                  - link "স্পেনসার জনসন" [ref=e1857]:
+                    - /url: /who-moved-my-cheese/pd/8848
+                    - generic [ref=e1858]: স্পেনসার জনসন
+                  - link "১৩৪৳ ১৬০৳" [ref=e1859]:
+                    - /url: /who-moved-my-cheese/pd/8848
+                    - generic [ref=e1860]:
+                      - generic [ref=e1861]: ১৩৪৳
+                      - deletion [ref=e1862]: ১৬০৳
+              - article "চাকরি হবে পরকালে?" [ref=e1864] [cursor=pointer]:
+                - generic [ref=e1867]: "38"
+                - link "চাকরি হবে পরকালে?" [ref=e1870]:
+                  - /url: /cakri-hobe-porokale/pd/68086
+                  - img "চাকরি হবে পরকালে?" [ref=e1871]
+                - generic [ref=e1873]:
+                  - heading "চাকরি হবে পরকালে?" [level=2] [ref=e1875]:
+                    - link "চাকরি হবে পরকালে?" [ref=e1876]:
+                      - /url: /cakri-hobe-porokale/pd/68086
+                  - link "লিয়াকত হোসেন খোকন" [ref=e1877]:
+                    - /url: /cakri-hobe-porokale/pd/68086
+                    - generic [ref=e1878]: লিয়াকত হোসেন খোকন
+                  - link "১৫৫৳ ২৫০৳" [ref=e1879]:
+                    - /url: /cakri-hobe-porokale/pd/68086
+                    - generic [ref=e1880]:
+                      - generic [ref=e1881]: ১৫৫৳
+                      - deletion [ref=e1882]: ২৫০৳
+            - link "সব দেখুন" [ref=e1883] [cursor=pointer]:
+              - /url: /cat/books/subject/আত্ম-উন্নয়ন-ও-মোটিভেশন
+              - text: সব দেখুন
+              - img [ref=e1884]
+          - generic [ref=e1887]:
+            - heading "মার্কেটিং ও সেলিং" [level=2] [ref=e1888]
+            - generic [ref=e1889]:
+              - article "ফেসবুক মার্কেটিং" [ref=e1891] [cursor=pointer]:
+                - generic [ref=e1894]: "14"
+                - link "ফেসবুক মার্কেটিং" [ref=e1897]:
+                  - /url: /facebook-marketing/pd/7264
+                  - img "ফেসবুক মার্কেটিং" [ref=e1898]
+                - generic [ref=e1900]:
+                  - heading "ফেসবুক মার্কেটিং" [level=2] [ref=e1902]:
+                    - link "ফেসবুক মার্কেটিং" [ref=e1903]:
+                      - /url: /facebook-marketing/pd/7264
+                  - link "মোহাম্মদ আবদুল লতিফ" [ref=e1904]:
+                    - /url: /facebook-marketing/pd/7264
+                    - generic [ref=e1905]: মোহাম্মদ আবদুল লতিফ
+                  - link "২১৫৳ ২৫০৳" [ref=e1906]:
+                    - /url: /facebook-marketing/pd/7264
+                    - generic [ref=e1907]:
+                      - generic [ref=e1908]: ২১৫৳
+                      - deletion [ref=e1909]: ২৫০৳
+              - article "কপিরাইটিং দ্য ফিউচার অব কন্টেন্ট" [ref=e1911] [cursor=pointer]:
+                - generic [ref=e1914]: "22"
+                - link "কপিরাইটিং দ্য ফিউচার অব কন্টেন্ট" [ref=e1917]:
+                  - /url: /copywriting-the-feature-of-content/pd/24183
+                  - img "কপিরাইটিং দ্য ফিউচার অব কন্টেন্ট" [ref=e1918]
+                - generic [ref=e1920]:
+                  - heading "কপিরাইটিং দ্য ফিউচার অব কন্টেন্ট" [level=2] [ref=e1922]:
+                    - link "কপিরাইটিং দ্য ফিউচার অব কন্টেন্ট" [ref=e1923]:
+                      - /url: /copywriting-the-feature-of-content/pd/24183
+                  - link [ref=e1924]:
+                    - /url: /copywriting-the-feature-of-content/pd/24183
+                  - link "২৮১৳ ৩৬০৳" [ref=e1926]:
+                    - /url: /copywriting-the-feature-of-content/pd/24183
+                    - generic [ref=e1927]:
+                      - generic [ref=e1928]: ২৮১৳
+                      - deletion [ref=e1929]: ৩৬০৳
+              - article "পার্সোনাল ব্র্যান্ডিং" [ref=e1931] [cursor=pointer]:
+                - generic [ref=e1934]: "15"
+                - link "পার্সোনাল ব্র্যান্ডিং" [ref=e1937]:
+                  - /url: /personal-branding/pd/8912
+                  - img "পার্সোনাল ব্র্যান্ডিং" [ref=e1938]
+                - generic [ref=e1940]:
+                  - heading "পার্সোনাল ব্র্যান্ডিং" [level=2] [ref=e1942]:
+                    - link "পার্সোনাল ব্র্যান্ডিং" [ref=e1943]:
+                      - /url: /personal-branding/pd/8912
+                  - link "মোঃ সোহান হায়দার, মো. তাজদীন হাসান" [ref=e1944]:
+                    - /url: /personal-branding/pd/8912
+                    - generic [ref=e1945]: মোঃ সোহান হায়দার, মো. তাজদীন হাসান
+                  - link "৩০৬৳ ৩৬০৳" [ref=e1946]:
+                    - /url: /personal-branding/pd/8912
+                    - generic [ref=e1947]:
+                      - generic [ref=e1948]: ৩০৬৳
+                      - deletion [ref=e1949]: ৩৬০৳
+              - article "সিক্রেট সাকসেস অব ডিজিটাল মার্কেটিং" [ref=e1951] [cursor=pointer]:
+                - generic [ref=e1954]: "25"
+                - link "সিক্রেট সাকসেস অব ডিজিটাল মার্কেটিং" [ref=e1957]:
+                  - /url: /secret-success-of-dijital-marketing/pd/32751
+                  - img "সিক্রেট সাকসেস অব ডিজিটাল মার্কেটিং" [ref=e1958]
+                - generic [ref=e1960]:
+                  - heading "সিক্রেট সাকসেস অব ডিজিটাল মার্কেটিং" [level=2] [ref=e1962]:
+                    - link "সিক্রেট সাকসেস অব ডিজিটাল মার্কেটিং" [ref=e1963]:
+                      - /url: /secret-success-of-dijital-marketing/pd/32751
+                  - link "তাজবীর সজীব" [ref=e1964]:
+                    - /url: /secret-success-of-dijital-marketing/pd/32751
+                    - generic [ref=e1965]: তাজবীর সজীব
+                  - link "৩০০৳ ৪০০৳" [ref=e1966]:
+                    - /url: /secret-success-of-dijital-marketing/pd/32751
+                    - generic [ref=e1967]:
+                      - generic [ref=e1968]: ৩০০৳
+                      - deletion [ref=e1969]: ৪০০৳
+            - link "সব দেখুন" [ref=e1970] [cursor=pointer]:
+              - /url: /cat/books/subject/মার্কেটিং-ও-সেলিং
+              - text: সব দেখুন
+              - img [ref=e1971]
+          - generic [ref=e1974]:
+            - heading "কম্পিউটার প্রোগ্রামিং" [level=2] [ref=e1975]
+            - generic [ref=e1976]:
+              - article "বাবুদের জন্য প্রোগ্রামিং" [ref=e1978] [cursor=pointer]:
+                - generic [ref=e1981]: "18"
+                - link "বাবুদের জন্য প্রোগ্রামিং" [ref=e1984]:
+                  - /url: /babuder-jonno-programming/pd/14661
+                  - img "বাবুদের জন্য প্রোগ্রামিং" [ref=e1985]
+                - generic [ref=e1987]:
+                  - heading "বাবুদের জন্য প্রোগ্রামিং" [level=2] [ref=e1989]:
+                    - link "বাবুদের জন্য প্রোগ্রামিং" [ref=e1990]:
+                      - /url: /babuder-jonno-programming/pd/14661
+                  - link "প্রাপ্তী রহমান" [ref=e1991]:
+                    - /url: /babuder-jonno-programming/pd/14661
+                    - generic [ref=e1992]: প্রাপ্তী রহমান
+                  - link "২১৮.৯৪৳ ২৬৭৳" [ref=e1993]:
+                    - /url: /babuder-jonno-programming/pd/14661
+                    - generic [ref=e1994]:
+                      - generic [ref=e1995]: ২১৮.৯৪৳
+                      - deletion [ref=e1996]: ২৬৭৳
+              - article "প্রোগ্রামিং ল্যাঙ্গুয়েজ এন্ড সি - প্রোগ্রাম" [ref=e1998] [cursor=pointer]:
+                - generic [ref=e2001]: "25"
+                - link "প্রোগ্রামিং ল্যাঙ্গুয়েজ এন্ড সি - প্রোগ্রাম" [ref=e2004]:
+                  - /url: /programming-language-and-c-program/pd/19710
+                  - img "প্রোগ্রামিং ল্যাঙ্গুয়েজ এন্ড সি - প্রোগ্রাম" [ref=e2005]
+                - generic [ref=e2007]:
+                  - heading "প্রোগ্রামিং ল্যাঙ্গুয়েজ এন্ড সি - প্রোগ্রাম" [level=2] [ref=e2009]:
+                    - link "প্রোগ্রামিং ল্যাঙ্গুয়েজ এন্ড সি - প্রোগ্রাম" [ref=e2010]:
+                      - /url: /programming-language-and-c-program/pd/19710
+                  - link "মুহাম্মাদ ইয়াহিয়া জহির" [ref=e2011]:
+                    - /url: /programming-language-and-c-program/pd/19710
+                    - generic [ref=e2012]: মুহাম্মাদ ইয়াহিয়া জহির
+                  - link "১০৫৳ ১৪০৳" [ref=e2013]:
+                    - /url: /programming-language-and-c-program/pd/19710
+                    - generic [ref=e2014]:
+                      - generic [ref=e2015]: ১০৫৳
+                      - deletion [ref=e2016]: ১৪০৳
+              - article "সহজ বাংলায় R প্রোগ্রামিং ২য় খন্ড" [ref=e2018] [cursor=pointer]:
+                - generic [ref=e2021]: "18"
+                - link "সহজ বাংলায় R প্রোগ্রামিং ২য় খন্ড" [ref=e2024]:
+                  - /url: /sohoj-banglay-r-programming-2nd-part/pd/13415
+                  - img "সহজ বাংলায় R প্রোগ্রামিং ২য় খন্ড" [ref=e2025]
+                - generic [ref=e2027]:
+                  - heading "সহজ বাংলায় R প্রোগ্রামিং ২য় খন্ড" [level=2] [ref=e2029]:
+                    - link "সহজ বাংলায় R প্রোগ্রামিং ২য় খন্ড" [ref=e2030]:
+                      - /url: /sohoj-banglay-r-programming-2nd-part/pd/13415
+                  - link "ড. মুনশী নাসের ইবনে আফজাল" [ref=e2031]:
+                    - /url: /sohoj-banglay-r-programming-2nd-part/pd/13415
+                    - generic [ref=e2032]: ড. মুনশী নাসের ইবনে আফজাল
+                  - link "১৬৪৳ ২০০৳" [ref=e2033]:
+                    - /url: /sohoj-banglay-r-programming-2nd-part/pd/13415
+                    - generic [ref=e2034]:
+                      - generic [ref=e2035]: ১৬৪৳
+                      - deletion [ref=e2036]: ২০০৳
+              - 'article "নিজে নিজে শিখি: পাইথন প্রোগ্রামিং(অ্যাডভান্স)" [ref=e2038] [cursor=pointer]':
+                - generic [ref=e2041]: "15"
+                - 'link "নিজে নিজে শিখি: পাইথন প্রোগ্রামিং(অ্যাডভান্স)" [ref=e2044]':
+                  - /url: /nije-nije-shikhi-python-programming-advance/pd/17082
+                  - 'img "নিজে নিজে শিখি: পাইথন প্রোগ্রামিং(অ্যাডভান্স)" [ref=e2045]'
+                - generic [ref=e2047]:
+                  - 'heading "নিজে নিজে শিখি: পাইথন প্রোগ্রামিং(অ্যাডভান্স)" [level=2] [ref=e2049]':
+                    - 'link "নিজে নিজে শিখি: পাইথন প্রোগ্রামিং(অ্যাডভান্স)" [ref=e2050]':
+                      - /url: /nije-nije-shikhi-python-programming-advance/pd/17082
+                  - link "মাহবুবুর রহমান (আইসিটি), রাজিব আহমেদ (আইসিটি)" [ref=e2051]:
+                    - /url: /nije-nije-shikhi-python-programming-advance/pd/17082
+                    - generic [ref=e2052]: মাহবুবুর রহমান (আইসিটি), রাজিব আহমেদ (আইসিটি)
+                  - link "১১১৳ ১৩০৳" [ref=e2053]:
+                    - /url: /nije-nije-shikhi-python-programming-advance/pd/17082
+                    - generic [ref=e2054]:
+                      - generic [ref=e2055]: ১১১৳
+                      - deletion [ref=e2056]: ১৩০৳
+            - link "সব দেখুন" [ref=e2057] [cursor=pointer]:
+              - /url: /cat/books/subject/কম্পিউটার-প্রোগ্রামিং
+              - text: সব দেখুন
+              - img [ref=e2058]
+          - generic [ref=e2061]:
+            - heading "ফ্রিল্যান্সিং ও আউটসোর্সিং" [level=2] [ref=e2062]
+            - generic [ref=e2063]:
+              - article "হালালভাবে ডিজিটাল মার্কেটিং" [ref=e2065] [cursor=pointer]:
+                - generic [ref=e2068]: "25"
+                - link "হালালভাবে ডিজিটাল মার্কেটিং" [ref=e2071]:
+                  - /url: /halal-vabe-digital-marketing/pd/23710
+                  - img "হালালভাবে ডিজিটাল মার্কেটিং" [ref=e2072]
+                - generic [ref=e2074]:
+                  - heading "হালালভাবে ডিজিটাল মার্কেটিং" [level=2] [ref=e2076]:
+                    - link "হালালভাবে ডিজিটাল মার্কেটিং" [ref=e2077]:
+                      - /url: /halal-vabe-digital-marketing/pd/23710
+                  - link "মোঃ নূরুল্লাহ হোসাইন" [ref=e2078]:
+                    - /url: /halal-vabe-digital-marketing/pd/23710
+                    - generic [ref=e2079]: মোঃ নূরুল্লাহ হোসাইন
+                  - link "২৯০৳ ৩৮৭৳" [ref=e2080]:
+                    - /url: /halal-vabe-digital-marketing/pd/23710
+                    - generic [ref=e2081]:
+                      - generic [ref=e2082]: ২৯০৳
+                      - deletion [ref=e2083]: ৩৮৭৳
+              - article "ফ্রিল্যান্সার ডট কম" [ref=e2085] [cursor=pointer]:
+                - generic [ref=e2088]: "25"
+                - link "ফ্রিল্যান্সার ডট কম" [ref=e2091]:
+                  - /url: /freelancer-dot-com/pd/9969
+                  - img "ফ্রিল্যান্সার ডট কম" [ref=e2092]
+                - generic [ref=e2094]:
+                  - heading "ফ্রিল্যান্সার ডট কম" [level=2] [ref=e2096]:
+                    - link "ফ্রিল্যান্সার ডট কম" [ref=e2097]:
+                      - /url: /freelancer-dot-com/pd/9969
+                  - link "মাহবুবুর রহমান (আইসিটি)" [ref=e2098]:
+                    - /url: /freelancer-dot-com/pd/9969
+                    - generic [ref=e2099]: মাহবুবুর রহমান (আইসিটি)
+                  - link "১৩৫৳ ১৮০৳" [ref=e2100]:
+                    - /url: /freelancer-dot-com/pd/9969
+                    - generic [ref=e2101]:
+                      - generic [ref=e2102]: ১৩৫৳
+                      - deletion [ref=e2103]: ১৮০৳
+              - article "আমি হবো ফ্রিল্যান্সার" [ref=e2105] [cursor=pointer]:
+                - link "আমি হবো ফ্রিল্যান্সার" [ref=e2108]:
+                  - /url: /ami-hobo-freelancer/pd/70771
+                  - img "আমি হবো ফ্রিল্যান্সার" [ref=e2109]
+                - generic [ref=e2111]:
+                  - heading "আমি হবো ফ্রিল্যান্সার" [level=2] [ref=e2113]:
+                    - link "আমি হবো ফ্রিল্যান্সার" [ref=e2114]:
+                      - /url: /ami-hobo-freelancer/pd/70771
+                  - link "ওয়াহিদুর রহমান (ফ্রিল্যান্সার ওয়াহিদ)" [ref=e2115]:
+                    - /url: /ami-hobo-freelancer/pd/70771
+                    - generic [ref=e2116]: ওয়াহিদুর রহমান (ফ্রিল্যান্সার ওয়াহিদ)
+                  - link "৩৮০৳" [ref=e2117]:
+                    - /url: /ami-hobo-freelancer/pd/70771
+                    - generic [ref=e2119]: ৩৮০৳
+              - article "ফ্রিডম ফ্রিল্যান্সার" [ref=e2121] [cursor=pointer]:
+                - generic [ref=e2124]: "16"
+                - link "ফ্রিডম ফ্রিল্যান্সার" [ref=e2127]:
+                  - /url: /freedom-freelancer/pd/23963
+                  - img "ফ্রিডম ফ্রিল্যান্সার" [ref=e2128]
+                - generic [ref=e2130]:
+                  - heading "ফ্রিডম ফ্রিল্যান্সার" [level=2] [ref=e2132]:
+                    - link "ফ্রিডম ফ্রিল্যান্সার" [ref=e2133]:
+                      - /url: /freedom-freelancer/pd/23963
+                  - link "আরিফুল ইসলাম" [ref=e2134]:
+                    - /url: /freedom-freelancer/pd/23963
+                    - generic [ref=e2135]: আরিফুল ইসলাম
+                  - link "৩০২৳ ৩৬০৳" [ref=e2136]:
+                    - /url: /freedom-freelancer/pd/23963
+                    - generic [ref=e2137]:
+                      - generic [ref=e2138]: ৩০২৳
+                      - deletion [ref=e2139]: ৩৬০৳
+            - link "সব দেখুন" [ref=e2140] [cursor=pointer]:
+              - /url: /cat/books/subject/ফ্রিল্যান্সিং-ও-আউটসোর্স
+              - text: সব দেখুন
+              - img [ref=e2141]
+          - generic [ref=e2144]:
+            - heading "ব্যবসা, বিনিয়োগ ও অর্থনীতি" [level=2] [ref=e2145]
+            - generic [ref=e2146]:
+              - article "ফেসবুক মার্কেটিং" [ref=e2148] [cursor=pointer]:
+                - generic [ref=e2151]: "14"
+                - link "ফেসবুক মার্কেটিং" [ref=e2154]:
+                  - /url: /facebook-marketing/pd/7264
+                  - img "ফেসবুক মার্কেটিং" [ref=e2155]
+                - generic [ref=e2157]:
+                  - heading "ফেসবুক মার্কেটিং" [level=2] [ref=e2159]:
+                    - link "ফেসবুক মার্কেটিং" [ref=e2160]:
+                      - /url: /facebook-marketing/pd/7264
+                  - link "মোহাম্মদ আবদুল লতিফ" [ref=e2161]:
+                    - /url: /facebook-marketing/pd/7264
+                    - generic [ref=e2162]: মোহাম্মদ আবদুল লতিফ
+                  - link "২১৫৳ ২৫০৳" [ref=e2163]:
+                    - /url: /facebook-marketing/pd/7264
+                    - generic [ref=e2164]:
+                      - generic [ref=e2165]: ২১৫৳
+                      - deletion [ref=e2166]: ২৫০৳
+              - 'article "Exploding the Population Myth Consumption Versus population : Which is the Climate Bomb?" [ref=e2168] [cursor=pointer]':
+                - generic [ref=e2171]: "18"
+                - 'link "Exploding the Population Myth Consumption Versus population : Which is the Climate Bomb?" [ref=e2174]':
+                  - /url: /এক্সপ্লোডিং-দ্য-পপুল্যাশন-মিথ-কন্সাম্পশন-ভার্সেস-পপুল্যাশন-উ/pd/22323
+                  - 'img "Exploding the Population Myth Consumption Versus population : Which is the Climate Bomb?" [ref=e2175]'
+                - generic [ref=e2177]:
+                  - 'heading "Exploding the Population Myth Consumption Versus population : Which is the Climate Bomb?" [level=2] [ref=e2179]':
+                    - 'link "Exploding the Population Myth Consumption Versus population : Which is the Climate Bomb?" [ref=e2180]':
+                      - /url: /এক্সপ্লোডিং-দ্য-পপুল্যাশন-মিথ-কন্সাম্পশন-ভার্সেস-পপুল্যাশন-উ/pd/22323
+                  - link "এ. আতিক রাহমান" [ref=e2181]:
+                    - /url: /এক্সপ্লোডিং-দ্য-পপুল্যাশন-মিথ-কন্সাম্পশন-ভার্সেস-পপুল্যাশন-উ/pd/22323
+                    - generic [ref=e2182]: এ. আতিক রাহমান
+                  - link "২৭০.৬০৳ ৩৩০৳" [ref=e2183]:
+                    - /url: /এক্সপ্লোডিং-দ্য-পপুল্যাশন-মিথ-কন্সাম্পশন-ভার্সেস-পপুল্যাশন-উ/pd/22323
+                    - generic [ref=e2184]:
+                      - generic [ref=e2185]: ২৭০.৬০৳
+                      - deletion [ref=e2186]: ৩৩০৳
+              - article "কপিরাইটিং দ্য ফিউচার অব কন্টেন্ট" [ref=e2188] [cursor=pointer]:
+                - generic [ref=e2191]: "22"
+                - link "কপিরাইটিং দ্য ফিউচার অব কন্টেন্ট" [ref=e2194]:
+                  - /url: /copywriting-the-feature-of-content/pd/24183
+                  - img "কপিরাইটিং দ্য ফিউচার অব কন্টেন্ট" [ref=e2195]
+                - generic [ref=e2197]:
+                  - heading "কপিরাইটিং দ্য ফিউচার অব কন্টেন্ট" [level=2] [ref=e2199]:
+                    - link "কপিরাইটিং দ্য ফিউচার অব কন্টেন্ট" [ref=e2200]:
+                      - /url: /copywriting-the-feature-of-content/pd/24183
+                  - link [ref=e2201]:
+                    - /url: /copywriting-the-feature-of-content/pd/24183
+                  - link "২৮১৳ ৩৬০৳" [ref=e2203]:
+                    - /url: /copywriting-the-feature-of-content/pd/24183
+                    - generic [ref=e2204]:
+                      - generic [ref=e2205]: ২৮১৳
+                      - deletion [ref=e2206]: ৩৬০৳
+              - 'article "Readings in Islamic Banking: Performance, Efficiency &amp; Stability" [ref=e2208] [cursor=pointer]':
+                - 'link "Readings in Islamic Banking: Performance, Efficiency &amp; Stability" [ref=e2211]':
+                  - /url: /readings-in-islamic-banking-performance-efficiency-amp-stabi/pd/29901
+                  - 'img "Readings in Islamic Banking: Performance, Efficiency &amp; Stability" [ref=e2212]'
+                - generic [ref=e2214]:
+                  - 'heading "Readings in Islamic Banking: Performance, Efficiency &amp; Stability" [level=2] [ref=e2216]':
+                    - 'link "Readings in Islamic Banking: Performance, Efficiency &amp; Stability" [ref=e2217]':
+                      - /url: /readings-in-islamic-banking-performance-efficiency-amp-stabi/pd/29901
+                  - link "প্রফেসর ড. এস এম আলী আক্কাস" [ref=e2218]:
+                    - /url: /readings-in-islamic-banking-performance-efficiency-amp-stabi/pd/29901
+                    - generic [ref=e2219]: প্রফেসর ড. এস এম আলী আক্কাস
+                  - link "১,০০০৳" [ref=e2220]:
+                    - /url: /readings-in-islamic-banking-performance-efficiency-amp-stabi/pd/29901
+                    - generic [ref=e2222]: ১,০০০৳
+            - link "সব দেখুন" [ref=e2223] [cursor=pointer]:
+              - /url: /cat/books/subject/business-investment-economics
+              - text: সব দেখুন
+              - img [ref=e2224]
+          - generic [ref=e2227]:
+            - heading "থ্রিলার ও অ্যাডভেঞ্চার গল্প" [level=2] [ref=e2228]
+            - generic [ref=e2229]:
+              - article "আটচল্লিশ ঘণ্টা" [ref=e2231] [cursor=pointer]:
+                - generic [ref=e2234]: "30"
+                - link "আটচল্লিশ ঘণ্টা" [ref=e2237]:
+                  - /url: /atchollish-ghonta/pd/63680
+                  - img "আটচল্লিশ ঘণ্টা" [ref=e2238]
+                - generic [ref=e2240]:
+                  - heading "আটচল্লিশ ঘণ্টা" [level=2] [ref=e2242]:
+                    - link "আটচল্লিশ ঘণ্টা" [ref=e2243]:
+                      - /url: /atchollish-ghonta/pd/63680
+                  - link "রবিন জামান খান" [ref=e2244]:
+                    - /url: /atchollish-ghonta/pd/63680
+                    - generic [ref=e2245]: রবিন জামান খান
+                  - link "৩৩৬৳ ৪৮০৳" [ref=e2246]:
+                    - /url: /atchollish-ghonta/pd/63680
+                    - generic [ref=e2247]:
+                      - generic [ref=e2248]: ৩৩৬৳
+                      - deletion [ref=e2249]: ৪৮০৳
+              - article "শত্রু সন্ধান-শত্রু সিরিজ-১" [ref=e2251] [cursor=pointer]:
+                - generic [ref=e2254]: "20"
+                - link "শত্রু সন্ধান-শত্রু সিরিজ-১" [ref=e2257]:
+                  - /url: /shatru-sandhan/pd/41953
+                  - img "শত্রু সন্ধান-শত্রু সিরিজ-১" [ref=e2258]
+                - generic [ref=e2260]:
+                  - heading "শত্রু সন্ধান-শত্রু সিরিজ-১" [level=2] [ref=e2262]:
+                    - link "শত্রু সন্ধান-শত্রু সিরিজ-১" [ref=e2263]:
+                      - /url: /shatru-sandhan/pd/41953
+                  - link "প্রান্ত ঘোষ দস্তিদার" [ref=e2264]:
+                    - /url: /shatru-sandhan/pd/41953
+                    - generic [ref=e2265]: প্রান্ত ঘোষ দস্তিদার
+                  - link "২৮০৳ ৩৫০৳" [ref=e2266]:
+                    - /url: /shatru-sandhan/pd/41953
+                    - generic [ref=e2267]:
+                      - generic [ref=e2268]: ২৮০৳
+                      - deletion [ref=e2269]: ৩৫০৳
+              - article "কিয়নগজি ১০০ দিন" [ref=e2271] [cursor=pointer]:
+                - generic [ref=e2274]: "30"
+                - link "কিয়নগজি ১০০ দিন" [ref=e2277]:
+                  - /url: /kiongoji-100-din/pd/39437
+                  - img "কিয়নগজি ১০০ দিন" [ref=e2278]
+                - generic [ref=e2280]:
+                  - heading "কিয়নগজি ১০০ দিন" [level=2] [ref=e2282]:
+                    - link "কিয়নগজি ১০০ দিন" [ref=e2283]:
+                      - /url: /kiongoji-100-din/pd/39437
+                  - link "গোলাম কিবরিয়া" [ref=e2284]:
+                    - /url: /kiongoji-100-din/pd/39437
+                    - generic [ref=e2285]: গোলাম কিবরিয়া
+                  - link "২৩৮৳ ৩৪০৳" [ref=e2286]:
+                    - /url: /kiongoji-100-din/pd/39437
+                    - generic [ref=e2287]:
+                      - generic [ref=e2288]: ২৩৮৳
+                      - deletion [ref=e2289]: ৩৪০৳
+              - 'article "তরফদার: অন্তিম পর্ব" [ref=e2291] [cursor=pointer]':
+                - generic [ref=e2294]: "30"
+                - 'link "তরফদার: অন্তিম পর্ব" [ref=e2297]':
+                  - /url: /torofder-ontim-porbo/pd/71814
+                  - 'img "তরফদার: অন্তিম পর্ব" [ref=e2298]'
+                - generic [ref=e2300]:
+                  - 'heading "তরফদার: অন্তিম পর্ব" [level=2] [ref=e2302]':
+                    - 'link "তরফদার: অন্তিম পর্ব" [ref=e2303]':
+                      - /url: /torofder-ontim-porbo/pd/71814
+                  - link "মাইনুল হাসান শিমুল" [ref=e2304]:
+                    - /url: /torofder-ontim-porbo/pd/71814
+                    - generic [ref=e2305]: মাইনুল হাসান শিমুল
+                  - link "৩৩৬৳ ৪৮০৳" [ref=e2306]:
+                    - /url: /torofder-ontim-porbo/pd/71814
+                    - generic [ref=e2307]:
+                      - generic [ref=e2308]: ৩৩৬৳
+                      - deletion [ref=e2309]: ৪৮০৳
+            - link "সব দেখুন" [ref=e2310] [cursor=pointer]:
+              - /url: /cat/books/subject/থ্রিলার-ও-অ্যাডভেঞ্চার-গ
+              - text: সব দেখুন
+              - img [ref=e2311]
+          - generic [ref=e2314]:
+            - heading "গল্প" [level=2] [ref=e2315]
+            - generic [ref=e2316]:
+              - 'article "ভিনদেশি রূপকথা: ব্যাঙ রাজকুমার" [ref=e2318] [cursor=pointer]':
+                - generic [ref=e2321]: "20"
+                - 'link "ভিনদেশি রূপকথা: ব্যাঙ রাজকুমার" [ref=e2324]':
+                  - /url: /vindeshi-rupkotha-bang-rajkumar/pd/94378
+                  - 'img "ভিনদেশি রূপকথা: ব্যাঙ রাজকুমার" [ref=e2325]'
+                - generic [ref=e2327]:
+                  - 'heading "ভিনদেশি রূপকথা: ব্যাঙ রাজকুমার" [level=2] [ref=e2329]':
+                    - 'link "ভিনদেশি রূপকথা: ব্যাঙ রাজকুমার" [ref=e2330]':
+                      - /url: /vindeshi-rupkotha-bang-rajkumar/pd/94378
+                  - link [ref=e2331]:
+                    - /url: /vindeshi-rupkotha-bang-rajkumar/pd/94378
+                  - link "৭২৳ ৯০৳" [ref=e2333]:
+                    - /url: /vindeshi-rupkotha-bang-rajkumar/pd/94378
+                    - generic [ref=e2334]:
+                      - generic [ref=e2335]: ৭২৳
+                      - deletion [ref=e2336]: ৯০৳
+              - article "ট্রেজার আইল্যান্ড" [ref=e2338] [cursor=pointer]:
+                - generic [ref=e2341]: "20"
+                - link "ট্রেজার আইল্যান্ড" [ref=e2344]:
+                  - /url: /trejar-island/pd/107010
+                  - img "ট্রেজার আইল্যান্ড" [ref=e2345]
+                - generic [ref=e2347]:
+                  - heading "ট্রেজার আইল্যান্ড" [level=2] [ref=e2349]:
+                    - link "ট্রেজার আইল্যান্ড" [ref=e2350]:
+                      - /url: /trejar-island/pd/107010
+                  - link "রবার্ট লুই স্টিভেনসন" [ref=e2351]:
+                    - /url: /trejar-island/pd/107010
+                    - generic [ref=e2352]: রবার্ট লুই স্টিভেনসন
+                  - link "১৪৪৳ ১৮০৳" [ref=e2353]:
+                    - /url: /trejar-island/pd/107010
+                    - generic [ref=e2354]:
+                      - generic [ref=e2355]: ১৪৪৳
+                      - deletion [ref=e2356]: ১৮০৳
+              - article "চক্ষুহরা" [ref=e2358] [cursor=pointer]:
+                - generic [ref=e2361]: "20"
+                - link "চক্ষুহরা" [ref=e2364]:
+                  - /url: /chakkhuhora/pd/72134
+                  - img "চক্ষুহরা" [ref=e2365]
+                - generic [ref=e2367]:
+                  - heading "চক্ষুহরা" [level=2] [ref=e2369]:
+                    - link "চক্ষুহরা" [ref=e2370]:
+                      - /url: /chakkhuhora/pd/72134
+                  - link "আনোয়ারা আল্পনা" [ref=e2371]:
+                    - /url: /chakkhuhora/pd/72134
+                    - generic [ref=e2372]: আনোয়ারা আল্পনা
+                  - link "২০৮৳ ২৬০৳" [ref=e2373]:
+                    - /url: /chakkhuhora/pd/72134
+                    - generic [ref=e2374]:
+                      - generic [ref=e2375]: ২০৮৳
+                      - deletion [ref=e2376]: ২৬০৳
+              - article "তুমি আমার হলুদ ফুল" [ref=e2378] [cursor=pointer]:
+                - generic [ref=e2381]: "30"
+                - link "তুমি আমার হলুদ ফুল" [ref=e2384]:
+                  - /url: /contemporary-story/pd/72451
+                  - img "তুমি আমার হলুদ ফুল" [ref=e2385]
+                - generic [ref=e2387]:
+                  - heading "তুমি আমার হলুদ ফুল" [level=2] [ref=e2389]:
+                    - link "তুমি আমার হলুদ ফুল" [ref=e2390]:
+                      - /url: /contemporary-story/pd/72451
+                  - link "তাহিরা আক্তার" [ref=e2391]:
+                    - /url: /contemporary-story/pd/72451
+                    - generic [ref=e2392]: তাহিরা আক্তার
+                  - link "১৪০৳ ২০০৳" [ref=e2393]:
+                    - /url: /contemporary-story/pd/72451
+                    - generic [ref=e2394]:
+                      - generic [ref=e2395]: ১৪০৳
+                      - deletion [ref=e2396]: ২০০৳
+            - link "সব দেখুন" [ref=e2397] [cursor=pointer]:
+              - /url: /cat/books/subject/গল্প
+              - text: সব দেখুন
+              - img [ref=e2398]
+        - img [ref=e2401] [cursor=pointer]
+        - img [ref=e2404] [cursor=pointer]
+      - generic [ref=e2408]:
+        - generic [ref=e2409]:
+          - heading "জনপ্রিয় লেখক" [level=2] [ref=e2411]
+          - link "সবগুলো দেখুন" [ref=e2412] [cursor=pointer]:
+            - /url: /cat/books/author
+            - generic [ref=e2413]: সবগুলো দেখুন
+        - generic [ref=e2415]:
+          - generic [ref=e2417]:
+            - link "ড. খোন্দকার আব্দুল্লাহ জাহাঙ্গীর ড. খোন্দকার আব্দুল্লাহ জাহাঙ্গীর" [ref=e2419] [cursor=pointer]:
+              - /url: /cat/books/author/dr-khandkar-abdullah-jahangir
+              - generic [ref=e2420]:
+                - img "ড. খোন্দকার আব্দুল্লাহ জাহাঙ্গীর" [ref=e2422]
+                - heading "ড. খোন্দকার আব্দুল্লাহ জাহাঙ্গীর" [level=3] [ref=e2423]
+            - link "ড. আলী মুহাম্মদ সাল্লাবী ড. আলী মুহাম্মদ সাল্লাবী" [ref=e2425] [cursor=pointer]:
+              - /url: /cat/books/author/dr-ali-muhammad-sallabi
+              - generic [ref=e2426]:
+                - img "ড. আলী মুহাম্মদ সাল্লাবী" [ref=e2428]
+                - heading "ড. আলী মুহাম্মদ সাল্লাবী" [level=3] [ref=e2429]
+            - link "ড. মোহাম্মদ মানজুরে ইলাহী ড. মোহাম্মদ মানজুরে ইলাহী" [ref=e2431] [cursor=pointer]:
+              - /url: /cat/books/author/dr-muhammad-manjure-ilahi
+              - generic [ref=e2432]:
+                - img "ড. মোহাম্মদ মানজুরে ইলাহী" [ref=e2434]
+                - heading "ড. মোহাম্মদ মানজুরে ইলাহী" [level=3] [ref=e2435]
+            - link "ড. রাগিব সারজানী ড. রাগিব সারজানী" [ref=e2437] [cursor=pointer]:
+              - /url: /cat/books/author/ড-রাগেব-সারজানী
+              - generic [ref=e2438]:
+                - img "ড. রাগিব সারজানী" [ref=e2440]
+                - heading "ড. রাগিব সারজানী" [level=3] [ref=e2441]
+            - link "মুসা আল হাফিজ মুসা আল হাফিজ" [ref=e2443] [cursor=pointer]:
+              - /url: /cat/books/author/মুসা-আল-হাফিজ
+              - generic [ref=e2444]:
+                - img "মুসা আল হাফিজ" [ref=e2446]
+                - heading "মুসা আল হাফিজ" [level=3] [ref=e2447]
+            - link "আরিফ আজাদ আরিফ আজাদ" [ref=e2449] [cursor=pointer]:
+              - /url: /cat/books/author/আরিফ-আজাদ
+              - generic [ref=e2450]:
+                - img "আরিফ আজাদ" [ref=e2452]
+                - heading "আরিফ আজাদ" [level=3] [ref=e2453]
+            - link "আরিফুল ইসলাম আরিফুল ইসলাম" [ref=e2455] [cursor=pointer]:
+              - /url: /cat/books/author/আরিফুল-ইসলাম
+              - generic [ref=e2456]:
+                - img "আরিফুল ইসলাম" [ref=e2458]
+                - heading "আরিফুল ইসলাম" [level=3] [ref=e2459]
+            - link "ডা. শামসুল আরেফীন ডা. শামসুল আরেফীন" [ref=e2461] [cursor=pointer]:
+              - /url: /cat/books/author/ডা-শামসুল-আরেফীন
+              - generic [ref=e2462]:
+                - img "ডা. শামসুল আরেফীন" [ref=e2464]
+                - heading "ডা. শামসুল আরেফীন" [level=3] [ref=e2465]
+            - link "মাহমুদ বিন নূর মাহমুদ বিন নূর" [ref=e2467] [cursor=pointer]:
+              - /url: /cat/books/author/মাহমুদ-বিন-নূর
+              - generic [ref=e2468]:
+                - img "মাহমুদ বিন নূর" [ref=e2470]
+                - heading "মাহমুদ বিন নূর" [level=3] [ref=e2471]
+            - link "মিজানুর রহমান আজহারি মিজানুর রহমান আজহারি" [ref=e2473] [cursor=pointer]:
+              - /url: /cat/books/author/মিজানুর-রহমান-আজহারি
+              - generic [ref=e2474]:
+                - img "মিজানুর রহমান আজহারি" [ref=e2476]
+                - heading "মিজানুর রহমান আজহারি" [level=3] [ref=e2477]
+            - link "ড. মোহাম্মদ সরোয়ার হোসেন ড. মোহাম্মদ সরোয়ার হোসেন" [ref=e2479] [cursor=pointer]:
+              - /url: /cat/books/author/dr-mohammad-sarwar-hossen
+              - generic [ref=e2480]:
+                - img "ড. মোহাম্মদ সরোয়ার হোসেন" [ref=e2482]
+                - heading "ড. মোহাম্মদ সরোয়ার হোসেন" [level=3] [ref=e2483]
+            - link "আরিফুল ইসলাম আরিফুল ইসলাম" [ref=e2485] [cursor=pointer]:
+              - /url: /cat/books/author/ariful-islam
+              - generic [ref=e2486]:
+                - img "আরিফুল ইসলাম" [ref=e2488]
+                - heading "আরিফুল ইসলাম" [level=3] [ref=e2489]
+          - generic:
+            - img [ref=e2491] [cursor=pointer]
+            - img [ref=e2494] [cursor=pointer]
+      - generic [ref=e2499]:
+        - generic [ref=e2500]:
+          - heading "কুরআনের তরজমা ও তাফসীর" [level=2] [ref=e2502]
+          - link "সবগুলো দেখুন" [ref=e2503] [cursor=pointer]:
+            - /url: /cat/books/subject/al-quaraner-tarjama-o-tafseer
+            - generic [ref=e2504]: সবগুলো দেখুন
+        - generic [ref=e2505]:
+          - generic [ref=e2507]:
+            - article "তাফসীরে উশরিল আখীর মিনাল কুরআনিল কারিম" [ref=e2509] [cursor=pointer]:
+              - generic [ref=e2512]: "30"
+              - link "তাফসীরে উশরিল আখীর মিনাল কুরআনিল কারিম" [ref=e2515]:
+                - /url: /tafsir-ushril-akhir-minal-quranil-karim/pd/86478
+                - img "তাফসীরে উশরিল আখীর মিনাল কুরআনিল কারিম" [ref=e2516]
+              - generic [ref=e2518]:
+                - heading "তাফসীরে উশরিল আখীর মিনাল কুরআনিল কারিম" [level=2] [ref=e2520]:
+                  - link "তাফসীরে উশরিল আখীর মিনাল কুরআনিল কারিম" [ref=e2521]:
+                    - /url: /tafsir-ushril-akhir-minal-quranil-karim/pd/86478
+                - link "সৌদী আরবের বিজ্ঞ ওলামা-মাশায়েখ" [ref=e2522]:
+                  - /url: /tafsir-ushril-akhir-minal-quranil-karim/pd/86478
+                  - generic [ref=e2523]: সৌদী আরবের বিজ্ঞ ওলামা-মাশায়েখ
+                - link "২১০৳ ৩০০৳" [ref=e2524]:
+                  - /url: /tafsir-ushril-akhir-minal-quranil-karim/pd/86478
+                  - generic [ref=e2525]:
+                    - generic [ref=e2526]: ২১০৳
+                    - deletion [ref=e2527]: ৩০০৳
+            - article "আল ফাউযুল কাবির ফি উসূলিত তাফসির" [ref=e2529] [cursor=pointer]:
+              - generic [ref=e2532]: "35"
+              - link "আল ফাউযুল কাবির ফি উসূলিত তাফসির" [ref=e2535]:
+                - /url: /al-fauzul-kabir-fi-usulit-tafsir/pd/103914
+                - img "আল ফাউযুল কাবির ফি উসূলিত তাফসির" [ref=e2536]
+              - generic [ref=e2538]:
+                - heading "আল ফাউযুল কাবির ফি উসূলিত তাফসির" [level=2] [ref=e2540]:
+                  - link "আল ফাউযুল কাবির ফি উসূলিত তাফসির" [ref=e2541]:
+                    - /url: /al-fauzul-kabir-fi-usulit-tafsir/pd/103914
+                - link "মুফতি মোহাম্মদ আমিমুল ইহসান" [ref=e2542]:
+                  - /url: /al-fauzul-kabir-fi-usulit-tafsir/pd/103914
+                  - generic [ref=e2543]: মুফতি মোহাম্মদ আমিমুল ইহসান
+                - link "৬৯৫৳ ১,০৬৮৳" [ref=e2544]:
+                  - /url: /al-fauzul-kabir-fi-usulit-tafsir/pd/103914
+                  - generic [ref=e2545]:
+                    - generic [ref=e2546]: ৬৯৫৳
+                    - deletion [ref=e2547]: ১,০৬৮৳
+            - article "তাফসীর ইবনে কাছীর-৮ম খণ্ড" [ref=e2549] [cursor=pointer]:
+              - generic [ref=e2552]: "32"
+              - link "তাফসীর ইবনে কাছীর-৮ম খণ্ড" [ref=e2555]:
+                - /url: /tafsir-ibne-kasir-oshtom-khondo/pd/6451
+                - img "তাফসীর ইবনে কাছীর-৮ম খণ্ড" [ref=e2556]
+              - generic [ref=e2558]:
+                - heading "তাফসীর ইবনে কাছীর-৮ম খণ্ড" [level=2] [ref=e2560]:
+                  - link "তাফসীর ইবনে কাছীর-৮ম খণ্ড" [ref=e2561]:
+                    - /url: /tafsir-ibne-kasir-oshtom-khondo/pd/6451
+                - link "আল্লামা ইব্‌নে কাছীর (রহ.)" [ref=e2562]:
+                  - /url: /tafsir-ibne-kasir-oshtom-khondo/pd/6451
+                  - generic [ref=e2563]: আল্লামা ইব্‌নে কাছীর (রহ.)
+                - link "৬৮০৳ ১,০০০৳" [ref=e2564]:
+                  - /url: /tafsir-ibne-kasir-oshtom-khondo/pd/6451
+                  - generic [ref=e2565]:
+                    - generic [ref=e2566]: ৬৮০৳
+                    - deletion [ref=e2567]: ১,০০০৳
+            - article "তাফহীমুল কুরআন ১-১৯ খণ্ড" [ref=e2569] [cursor=pointer]:
+              - generic [ref=e2572]: "20"
+              - link "তাফহীমুল কুরআন ১-১৯ খণ্ড" [ref=e2575]:
+                - /url: /tafhimul-quran-1-and-19-part-rokomari-collection/pd/82116
+                - img "তাফহীমুল কুরআন ১-১৯ খণ্ড" [ref=e2576]
+              - generic [ref=e2578]:
+                - heading "তাফহীমুল কুরআন ১-১৯ খণ্ড" [level=2] [ref=e2580]:
+                  - link "তাফহীমুল কুরআন ১-১৯ খণ্ড" [ref=e2581]:
+                    - /url: /tafhimul-quran-1-and-19-part-rokomari-collection/pd/82116
+                - link "মাওলানা মুহাম্মাদ আবদুর রহীম (রহ)" [ref=e2582]:
+                  - /url: /tafhimul-quran-1-and-19-part-rokomari-collection/pd/82116
+                  - generic [ref=e2583]: মাওলানা মুহাম্মাদ আবদুর রহীম (রহ)
+                - link "৩,০০০৳ ৩,৭৬০৳" [ref=e2584]:
+                  - /url: /tafhimul-quran-1-and-19-part-rokomari-collection/pd/82116
+                  - generic [ref=e2585]:
+                    - generic [ref=e2586]: ৩,০০০৳
+                    - deletion [ref=e2587]: ৩,৭৬০৳
+            - article "তরজমায় শায়খুল হিন্দ-২য় খণ্ড" [ref=e2589] [cursor=pointer]:
+              - link "তরজমায় শায়খুল হিন্দ-২য় খণ্ড" [ref=e2592]:
+                - /url: /torjomai-shaikul-hind-2nd-part/pd/81967
+                - img "তরজমায় শায়খুল হিন্দ-২য় খণ্ড" [ref=e2593]
+              - generic [ref=e2595]:
+                - heading "তরজমায় শায়খুল হিন্দ-২য় খণ্ড" [level=2] [ref=e2597]:
+                  - link "তরজমায় শায়খুল হিন্দ-২য় খণ্ড" [ref=e2598]:
+                    - /url: /torjomai-shaikul-hind-2nd-part/pd/81967
+                - link "শাইখুল হিন্দ মাওলানা মাহমুদ হাসান দেওবন্দী রহ." [ref=e2599]:
+                  - /url: /torjomai-shaikul-hind-2nd-part/pd/81967
+                  - generic [ref=e2600]: শাইখুল হিন্দ মাওলানা মাহমুদ হাসান দেওবন্দী রহ.
+                - link "১,০০০৳" [ref=e2601]:
+                  - /url: /torjomai-shaikul-hind-2nd-part/pd/81967
+                  - generic [ref=e2603]: ১,০০০৳
+            - article "তরজমায় শায়খুল হিন্দ-১ম খণ্ড" [ref=e2605] [cursor=pointer]:
+              - link "তরজমায় শায়খুল হিন্দ-১ম খণ্ড" [ref=e2608]:
+                - /url: /torjomai-shaikul-hind/pd/81966
+                - img "তরজমায় শায়খুল হিন্দ-১ম খণ্ড" [ref=e2609]
+              - generic [ref=e2611]:
+                - heading "তরজমায় শায়খুল হিন্দ-১ম খণ্ড" [level=2] [ref=e2613]:
+                  - link "তরজমায় শায়খুল হিন্দ-১ম খণ্ড" [ref=e2614]:
+                    - /url: /torjomai-shaikul-hind/pd/81966
+                - link "শাইখুল হিন্দ মাওলানা মাহমুদ হাসান দেওবন্দী রহ." [ref=e2615]:
+                  - /url: /torjomai-shaikul-hind/pd/81966
+                  - generic [ref=e2616]: শাইখুল হিন্দ মাওলানা মাহমুদ হাসান দেওবন্দী রহ.
+                - link "১,০০০৳" [ref=e2617]:
+                  - /url: /torjomai-shaikul-hind/pd/81966
+                  - generic [ref=e2619]: ১,০০০৳
+            - article "তরজমায় শায়খুল হিন্দ-৪ র্থ খণ্ড" [ref=e2621] [cursor=pointer]:
+              - link "তরজমায় শায়খুল হিন্দ-৪ র্থ খণ্ড" [ref=e2624]:
+                - /url: /torjomai-shaikul-hind-4th-part/pd/81969
+                - img "তরজমায় শায়খুল হিন্দ-৪ র্থ খণ্ড" [ref=e2625]
+              - generic [ref=e2627]:
+                - heading "তরজমায় শায়খুল হিন্দ-৪ র্থ খণ্ড" [level=2] [ref=e2629]:
+                  - link "তরজমায় শায়খুল হিন্দ-৪ র্থ খণ্ড" [ref=e2630]:
+                    - /url: /torjomai-shaikul-hind-4th-part/pd/81969
+                - link "শাইখুল হিন্দ মাওলানা মাহমুদ হাসান দেওবন্দী রহ." [ref=e2631]:
+                  - /url: /torjomai-shaikul-hind-4th-part/pd/81969
+                  - generic [ref=e2632]: শাইখুল হিন্দ মাওলানা মাহমুদ হাসান দেওবন্দী রহ.
+                - link "৯০০৳" [ref=e2633]:
+                  - /url: /torjomai-shaikul-hind-4th-part/pd/81969
+                  - generic [ref=e2635]: ৯০০৳
+            - article "তরজমায় শায়খুল হিন্দ-৩য় খণ্ড" [ref=e2637] [cursor=pointer]:
+              - link "তরজমায় শায়খুল হিন্দ-৩য় খণ্ড" [ref=e2640]:
+                - /url: /torjomai-shaikul-hind-3rd-part/pd/81968
+                - img "তরজমায় শায়খুল হিন্দ-৩য় খণ্ড" [ref=e2641]
+              - generic [ref=e2643]:
+                - heading "তরজমায় শায়খুল হিন্দ-৩য় খণ্ড" [level=2] [ref=e2645]:
+                  - link "তরজমায় শায়খুল হিন্দ-৩য় খণ্ড" [ref=e2646]:
+                    - /url: /torjomai-shaikul-hind-3rd-part/pd/81968
+                - link "শাইখুল হিন্দ মাওলানা মাহমুদ হাসান দেওবন্দী রহ." [ref=e2647]:
+                  - /url: /torjomai-shaikul-hind-3rd-part/pd/81968
+                  - generic [ref=e2648]: শাইখুল হিন্দ মাওলানা মাহমুদ হাসান দেওবন্দী রহ.
+                - link "৯০০৳" [ref=e2649]:
+                  - /url: /torjomai-shaikul-hind-3rd-part/pd/81968
+                  - generic [ref=e2651]: ৯০০৳
+            - article "তাফসীর আস সাদী (২য় খন্ড)" [ref=e2653] [cursor=pointer]:
+              - generic [ref=e2656]: "15"
+              - link "তাফসীর আস সাদী (২য় খন্ড)" [ref=e2659]:
+                - /url: /tafsir-as-sadi-2nd-part/pd/76084
+                - img "তাফসীর আস সাদী (২য় খন্ড)" [ref=e2660]
+              - generic [ref=e2662]:
+                - heading "তাফসীর আস সাদী (২য় খন্ড)" [level=2] [ref=e2664]:
+                  - link "তাফসীর আস সাদী (২য় খন্ড)" [ref=e2665]:
+                    - /url: /tafsir-as-sadi-2nd-part/pd/76084
+                - link "আব্দুর রহমান নাসির আস সাদী" [ref=e2666]:
+                  - /url: /tafsir-as-sadi-2nd-part/pd/76084
+                  - generic [ref=e2667]: আব্দুর রহমান নাসির আস সাদী
+                - link "৫৫৩৳ ৬৫০৳" [ref=e2668]:
+                  - /url: /tafsir-as-sadi-2nd-part/pd/76084
+                  - generic [ref=e2669]:
+                    - generic [ref=e2670]: ৫৫৩৳
+                    - deletion [ref=e2671]: ৬৫০৳
+            - article "আসান তরজমাতুল কুরআন প্রথম ও দ্বিতীয় খন্ড" [ref=e2673] [cursor=pointer]:
+              - generic [ref=e2676]: "45"
+              - link "আসান তরজমাতুল কুরআন প্রথম ও দ্বিতীয় খন্ড" [ref=e2679]:
+                - /url: /asan-tarjomatul-quran-1st-and-2nd-khando/pd/75127
+                - img "আসান তরজমাতুল কুরআন প্রথম ও দ্বিতীয় খন্ড" [ref=e2680]
+              - generic [ref=e2682]:
+                - heading "আসান তরজমাতুল কুরআন প্রথম ও দ্বিতীয় খন্ড" [level=2] [ref=e2684]:
+                  - link "আসান তরজমাতুল কুরআন প্রথম ও দ্বিতীয় খন্ড" [ref=e2685]:
+                    - /url: /asan-tarjomatul-quran-1st-and-2nd-khando/pd/75127
+                - link "মুফতী মুবাশশির বিন মিল্লী, মাওলানা খালেদ সাইফুল্লাহ রাহমানী" [ref=e2686]:
+                  - /url: /asan-tarjomatul-quran-1st-and-2nd-khando/pd/75127
+                  - generic [ref=e2687]: মুফতী মুবাশশির বিন মিল্লী, মাওলানা খালেদ সাইফুল্লাহ রাহমানী
+                - link "১,১০০৳ ২,০০০৳" [ref=e2688]:
+                  - /url: /asan-tarjomatul-quran-1st-and-2nd-khando/pd/75127
+                  - generic [ref=e2689]:
+                    - generic [ref=e2690]: ১,১০০৳
+                    - deletion [ref=e2691]: ২,০০০৳
+            - article "তাফসিরে উসমানী (৩য় খন্ড) ইসলামিক ফাউন্ডেশন" [ref=e2693] [cursor=pointer]:
+              - generic [ref=e2696]: "15"
+              - link "তাফসিরে উসমানী (৩য় খন্ড) ইসলামিক ফাউন্ডেশন" [ref=e2699]:
+                - /url: /tafsire-usmani-3rd-part-islamic-foundation/pd/74940
+                - img "তাফসিরে উসমানী (৩য় খন্ড) ইসলামিক ফাউন্ডেশন" [ref=e2700]
+              - generic [ref=e2702]:
+                - heading "তাফসিরে উসমানী (৩য় খন্ড) ইসলামিক ফাউন্ডেশন" [level=2] [ref=e2704]:
+                  - link "তাফসিরে উসমানী (৩য় খন্ড) ইসলামিক ফাউন্ডেশন" [ref=e2705]:
+                    - /url: /tafsire-usmani-3rd-part-islamic-foundation/pd/74940
+                - link "মাওলানা শাব্বীর আহমদ উসমানী" [ref=e2706]:
+                  - /url: /tafsire-usmani-3rd-part-islamic-foundation/pd/74940
+                  - generic [ref=e2707]: মাওলানা শাব্বীর আহমদ উসমানী
+                - link "৬৩৭৳ ৭৫০৳" [ref=e2708]:
+                  - /url: /tafsire-usmani-3rd-part-islamic-foundation/pd/74940
+                  - generic [ref=e2709]:
+                    - generic [ref=e2710]: ৬৩৭৳
+                    - deletion [ref=e2711]: ৭৫০৳
+            - article "তাফসিরে উসমানী (২য় খন্ড) ইসলামিক ফাউন্ডেশন" [ref=e2713] [cursor=pointer]:
+              - generic [ref=e2716]: "15"
+              - link "তাফসিরে উসমানী (২য় খন্ড) ইসলামিক ফাউন্ডেশন" [ref=e2719]:
+                - /url: /tafsire-usmani-2nd-part-islamic-foundation/pd/74939
+                - img "তাফসিরে উসমানী (২য় খন্ড) ইসলামিক ফাউন্ডেশন" [ref=e2720]
+              - generic [ref=e2722]:
+                - heading "তাফসিরে উসমানী (২য় খন্ড) ইসলামিক ফাউন্ডেশন" [level=2] [ref=e2724]:
+                  - link "তাফসিরে উসমানী (২য় খন্ড) ইসলামিক ফাউন্ডেশন" [ref=e2725]:
+                    - /url: /tafsire-usmani-2nd-part-islamic-foundation/pd/74939
+                - link "মাওলানা শাব্বীর আহমদ উসমানী" [ref=e2726]:
+                  - /url: /tafsire-usmani-2nd-part-islamic-foundation/pd/74939
+                  - generic [ref=e2727]: মাওলানা শাব্বীর আহমদ উসমানী
+                - link "৫৯৫৳ ৭০০৳" [ref=e2728]:
+                  - /url: /tafsire-usmani-2nd-part-islamic-foundation/pd/74939
+                  - generic [ref=e2729]:
+                    - generic [ref=e2730]: ৫৯৫৳
+                    - deletion [ref=e2731]: ৭০০৳
+            - article "তাফসিরে উসমানী (১-৪ খন্ড) ইসলামিক ফাউন্ডেশন" [ref=e2733] [cursor=pointer]:
+              - generic [ref=e2736]: "15"
+              - link "তাফসিরে উসমানী (১-৪ খন্ড) ইসলামিক ফাউন্ডেশন" [ref=e2739]:
+                - /url: /tafsire-usmani-1-4-islamic-foundation/pd/74937
+                - img "তাফসিরে উসমানী (১-৪ খন্ড) ইসলামিক ফাউন্ডেশন" [ref=e2740]
+              - generic [ref=e2742]:
+                - heading "তাফসিরে উসমানী (১-৪ খন্ড) ইসলামিক ফাউন্ডেশন" [level=2] [ref=e2744]:
+                  - link "তাফসিরে উসমানী (১-৪ খন্ড) ইসলামিক ফাউন্ডেশন" [ref=e2745]:
+                    - /url: /tafsire-usmani-1-4-islamic-foundation/pd/74937
+                - link "মাওলানা শাব্বীর আহমদ উসমানী, মাওলানা মাহমুদুল হাসান" [ref=e2746]:
+                  - /url: /tafsire-usmani-1-4-islamic-foundation/pd/74937
+                  - generic [ref=e2747]: মাওলানা শাব্বীর আহমদ উসমানী, মাওলানা মাহমুদুল হাসান
+                - link "২,৫৫০৳ ৩,০০০৳" [ref=e2748]:
+                  - /url: /tafsire-usmani-1-4-islamic-foundation/pd/74937
+                  - generic [ref=e2749]:
+                    - generic [ref=e2750]: ২,৫৫০৳
+                    - deletion [ref=e2751]: ৩,০০০৳
+            - article "তাফসিরে উসমানী (১ম খন্ড) ইসলামিক ফাউন্ডেশন" [ref=e2753] [cursor=pointer]:
+              - generic [ref=e2756]: "15"
+              - link "তাফসিরে উসমানী (১ম খন্ড) ইসলামিক ফাউন্ডেশন" [ref=e2759]:
+                - /url: /tafsire-usmani-1st-part-islamic-foundation/pd/74938
+                - img "তাফসিরে উসমানী (১ম খন্ড) ইসলামিক ফাউন্ডেশন" [ref=e2760]
+              - generic [ref=e2762]:
+                - heading "তাফসিরে উসমানী (১ম খন্ড) ইসলামিক ফাউন্ডেশন" [level=2] [ref=e2764]:
+                  - link "তাফসিরে উসমানী (১ম খন্ড) ইসলামিক ফাউন্ডেশন" [ref=e2765]:
+                    - /url: /tafsire-usmani-1st-part-islamic-foundation/pd/74938
+                - link "মাওলানা শাব্বীর আহমদ উসমানী, ইসলামিক ফাউন্ডেশন বাংলাদেশ" [ref=e2766]:
+                  - /url: /tafsire-usmani-1st-part-islamic-foundation/pd/74938
+                  - generic [ref=e2767]: মাওলানা শাব্বীর আহমদ উসমানী, ইসলামিক ফাউন্ডেশন বাংলাদেশ
+                - link "৬৩৭৳ ৭৫০৳" [ref=e2768]:
+                  - /url: /tafsire-usmani-1st-part-islamic-foundation/pd/74938
+                  - generic [ref=e2769]:
+                    - generic [ref=e2770]: ৬৩৭৳
+                    - deletion [ref=e2771]: ৭৫০৳
+            - article "তাফসিরে উসমানী (৪র্থ খন্ড) ইসলামিক ফাউন্ডেশন" [ref=e2773] [cursor=pointer]:
+              - generic [ref=e2776]: "15"
+              - link "তাফসিরে উসমানী (৪র্থ খন্ড) ইসলামিক ফাউন্ডেশন" [ref=e2779]:
+                - /url: /tafsire-usmani-4th-part-islamic-foundation/pd/74941
+                - img "তাফসিরে উসমানী (৪র্থ খন্ড) ইসলামিক ফাউন্ডেশন" [ref=e2780]
+              - generic [ref=e2782]:
+                - heading "তাফসিরে উসমানী (৪র্থ খন্ড) ইসলামিক ফাউন্ডেশন" [level=2] [ref=e2784]:
+                  - link "তাফসিরে উসমানী (৪র্থ খন্ড) ইসলামিক ফাউন্ডেশন" [ref=e2785]:
+                    - /url: /tafsire-usmani-4th-part-islamic-foundation/pd/74941
+                - link "মাওলানা শাব্বীর আহমদ উসমানী" [ref=e2786]:
+                  - /url: /tafsire-usmani-4th-part-islamic-foundation/pd/74941
+                  - generic [ref=e2787]: মাওলানা শাব্বীর আহমদ উসমানী
+                - link "৬৮০৳ ৮০০৳" [ref=e2788]:
+                  - /url: /tafsire-usmani-4th-part-islamic-foundation/pd/74941
+                  - generic [ref=e2789]:
+                    - generic [ref=e2790]: ৬৮০৳
+                    - deletion [ref=e2791]: ৮০০৳
+            - article "তরজমায়ে কুরআন মজীদ" [ref=e2793] [cursor=pointer]:
+              - generic [ref=e2796]: "15"
+              - link "তরজমায়ে কুরআন মজীদ" [ref=e2799]:
+                - /url: /tarjama-e-quran-majid/pd/73928
+                - img "তরজমায়ে কুরআন মজীদ" [ref=e2800]
+              - generic [ref=e2802]:
+                - heading "তরজমায়ে কুরআন মজীদ" [level=2] [ref=e2804]:
+                  - link "তরজমায়ে কুরআন মজীদ" [ref=e2805]:
+                    - /url: /tarjama-e-quran-majid/pd/73928
+                - link "সাইয়েদ আবুল আলা মওদূদী" [ref=e2806]:
+                  - /url: /tarjama-e-quran-majid/pd/73928
+                  - generic [ref=e2807]: সাইয়েদ আবুল আলা মওদূদী
+                - link "৬৯৯৳ ৮২০৳" [ref=e2808]:
+                  - /url: /tarjama-e-quran-majid/pd/73928
+                  - generic [ref=e2809]:
+                    - generic [ref=e2810]: ৬৯৯৳
+                    - deletion [ref=e2811]: ৮২০৳
+            - article "তাফসীরে বয়ানুল কুরআন (1-4)" [ref=e2813] [cursor=pointer]:
+              - generic [ref=e2816]: "17"
+              - link "তাফসীরে বয়ানুল কুরআন (1-4)" [ref=e2819]:
+                - /url: /তাফসীরে-বয়ানুল-কুরআন-1-4/pd/73885
+                - img "তাফসীরে বয়ানুল কুরআন (1-4)" [ref=e2820]
+              - generic [ref=e2822]:
+                - heading "তাফসীরে বয়ানুল কুরআন (1-4)" [level=2] [ref=e2824]:
+                  - link "তাফসীরে বয়ানুল কুরআন (1-4)" [ref=e2825]:
+                    - /url: /তাফসীরে-বয়ানুল-কুরআন-1-4/pd/73885
+                - link "হযরত মাওলানা আশরাফ আলী থানভী (রহঃ)" [ref=e2826]:
+                  - /url: /তাফসীরে-বয়ানুল-কুরআন-1-4/pd/73885
+                  - generic [ref=e2827]: হযরত মাওলানা আশরাফ আলী থানভী (রহঃ)
+                - link "২,০৭৫৳ ২,৫০০৳" [ref=e2828]:
+                  - /url: /তাফসীরে-বয়ানুল-কুরআন-1-4/pd/73885
+                  - generic [ref=e2829]:
+                    - generic [ref=e2830]: ২,০৭৫৳
+                    - deletion [ref=e2831]: ২,৫০০৳
+            - article "হেরার আলো ক্বরীয়ানা আল-কুরআন" [ref=e2833] [cursor=pointer]:
+              - generic [ref=e2836]: "64"
+              - link "হেরার আলো ক্বরীয়ানা আল-কুরআন" [ref=e2839]:
+                - /url: /herar-alo-qariyana-al-quran/pd/72846
+                - img "হেরার আলো ক্বরীয়ানা আল-কুরআন" [ref=e2840]
+              - generic [ref=e2842]:
+                - heading "হেরার আলো ক্বরীয়ানা আল-কুরআন" [level=2] [ref=e2844]:
+                  - link "হেরার আলো ক্বরীয়ানা আল-কুরআন" [ref=e2845]:
+                    - /url: /herar-alo-qariyana-al-quran/pd/72846
+                - link [ref=e2846]:
+                  - /url: /herar-alo-qariyana-al-quran/pd/72846
+                - link "১,২৫০৳ ৩,৫০০৳" [ref=e2848]:
+                  - /url: /herar-alo-qariyana-al-quran/pd/72846
+                  - generic [ref=e2849]:
+                    - generic [ref=e2850]: ১,২৫০৳
+                    - deletion [ref=e2851]: ৩,৫০০৳
+            - article "তাফসীরে সূরা তাওবা ২য়" [ref=e2853] [cursor=pointer]:
+              - generic [ref=e2856]: "35"
+              - link "তাফসীরে সূরা তাওবা ২য়" [ref=e2859]:
+                - /url: /tphasr-sr-tb-2a/pd/70024
+                - img "তাফসীরে সূরা তাওবা ২য়" [ref=e2860]
+              - generic [ref=e2862]:
+                - heading "তাফসীরে সূরা তাওবা ২য়" [level=2] [ref=e2864]:
+                  - link "তাফসীরে সূরা তাওবা ২য়" [ref=e2865]:
+                    - /url: /tphasr-sr-tb-2a/pd/70024
+                - link "ড. শহীদ আব্দুল্লাহ আযযাম (রহঃ)" [ref=e2866]:
+                  - /url: /tphasr-sr-tb-2a/pd/70024
+                  - generic [ref=e2867]: ড. শহীদ আব্দুল্লাহ আযযাম (রহঃ)
+                - link "৩২৫৳ ৫০০৳" [ref=e2868]:
+                  - /url: /tphasr-sr-tb-2a/pd/70024
+                  - generic [ref=e2869]:
+                    - generic [ref=e2870]: ৩২৫৳
+                    - deletion [ref=e2871]: ৫০০৳
+            - article "তাফসীরে কাবীর - ১" [ref=e2873] [cursor=pointer]:
+              - generic [ref=e2876]: "10"
+              - link "তাফসীরে কাবীর - ১" [ref=e2879]:
+                - /url: /tafsire-kabir-1/pd/69212
+                - img "তাফসীরে কাবীর - ১" [ref=e2880]
+              - generic [ref=e2882]:
+                - heading "তাফসীরে কাবীর - ১" [level=2] [ref=e2884]:
+                  - link "তাফসীরে কাবীর - ১" [ref=e2885]:
+                    - /url: /tafsire-kabir-1/pd/69212
+                - link "ইমাম ফকরুদ্দীন আররাযী (র:)" [ref=e2886]:
+                  - /url: /tafsire-kabir-1/pd/69212
+                  - generic [ref=e2887]: ইমাম ফকরুদ্দীন আররাযী (র:)
+                - link "৪০৫৳ ৪৫০৳" [ref=e2888]:
+                  - /url: /tafsire-kabir-1/pd/69212
+                  - generic [ref=e2889]:
+                    - generic [ref=e2890]: ৪০৫৳
+                    - deletion [ref=e2891]: ৪৫০৳
+          - generic:
+            - img [ref=e2893] [cursor=pointer]
+            - img [ref=e2896] [cursor=pointer]
+      - generic [ref=e2899]:
+        - generic [ref=e2901]:
+          - img "Best Seller Icon" [ref=e2903]
+          - heading "বইমেলা বেস্টসেলার ২০২৬" [level=2] [ref=e2905]
+        - generic [ref=e2906]:
+          - generic [ref=e2908]:
+            - generic [ref=e2910]:
+              - generic [ref=e2912]:
+                - img "ইসলামি আদর্শ ও মতবাদ icon" [ref=e2914]
+                - heading "ইসলামি আদর্শ ও মতবাদ" [level=3] [ref=e2915]
+              - list [ref=e2917]:
+                - listitem [ref=e2918]:
+                  - link "1 হিউম্যান বিয়িং শতাব্দীর বুদ্ধিবৃত্তিক দাসত্ব হিউম্যান বিয়িং শতাব্দীর বুদ্ধিবৃত্তিক দাসত্ব ইফতেখার সিফাত ২১৭৳ ২৯০৳(২৫% ছাড়ে)" [ref=e2919] [cursor=pointer]:
+                    - /url: /human-being-shotabdir-buddhi-bittik-dashotto/pd/5178
+                    - generic [ref=e2920]:
+                      - generic [ref=e2923]: "1"
+                      - img "হিউম্যান বিয়িং শতাব্দীর বুদ্ধিবৃত্তিক দাসত্ব" [ref=e2924]
+                    - generic [ref=e2925]:
+                      - heading "হিউম্যান বিয়িং শতাব্দীর বুদ্ধিবৃত্তিক দাসত্ব" [level=4] [ref=e2926]
+                      - generic [ref=e2927]: ইফতেখার সিফাত
+                      - generic [ref=e2929]:
+                        - generic [ref=e2930]: ২১৭৳
+                        - deletion [ref=e2931]: ২৯০৳
+                        - generic [ref=e2932]: (২৫% ছাড়ে)
+                - listitem [ref=e2933]:
+                  - link "2 ডাবল স্ট্যান্ডার্ড ২.০ ডাবল স্ট্যান্ডার্ড ২.০ ডা. শামসুল আরেফীন ২৯০৳ ৩৯২৳(২৬% ছাড়ে)" [ref=e2934] [cursor=pointer]:
+                    - /url: /double-standard-20/pd/4637
+                    - generic [ref=e2935]:
+                      - generic [ref=e2938]: "2"
+                      - img "ডাবল স্ট্যান্ডার্ড ২.০" [ref=e2939]
+                    - generic [ref=e2940]:
+                      - heading "ডাবল স্ট্যান্ডার্ড ২.০" [level=4] [ref=e2941]
+                      - generic [ref=e2942]: ডা. শামসুল আরেফীন
+                      - generic [ref=e2944]:
+                        - generic [ref=e2945]: ২৯০৳
+                        - deletion [ref=e2946]: ৩৯২৳
+                        - generic [ref=e2947]: (২৬% ছাড়ে)
+                - listitem [ref=e2948]:
+                  - link "3 ইসলামি খেলাফত ইসলামি খেলাফত মাওলানা জাহিদ ইকবাল ৪৮০৳ ৬৪০৳(২৫% ছাড়ে)" [ref=e2949] [cursor=pointer]:
+                    - /url: /islami-khelafot/pd/69532
+                    - generic [ref=e2950]:
+                      - generic [ref=e2953]: "3"
+                      - img "ইসলামি খেলাফত" [ref=e2954]
+                    - generic [ref=e2955]:
+                      - heading "ইসলামি খেলাফত" [level=4] [ref=e2956]
+                      - generic [ref=e2957]: মাওলানা জাহিদ ইকবাল
+                      - generic [ref=e2959]:
+                        - generic [ref=e2960]: ৪৮০৳
+                        - deletion [ref=e2961]: ৬৪০৳
+                        - generic [ref=e2962]: (২৫% ছাড়ে)
+                - listitem [ref=e2963]:
+                  - link "4 সংশয়বাদ সংশয়বাদ হযরত মাওলানা আশরাফ আলী থানভী (রহঃ) ১৪০৳ ২৮০৳(৫০% ছাড়ে)" [ref=e2964] [cursor=pointer]:
+                    - /url: /shongshoybad/pd/69849
+                    - generic [ref=e2965]:
+                      - generic [ref=e2968]: "4"
+                      - img "সংশয়বাদ" [ref=e2969]
+                    - generic [ref=e2970]:
+                      - heading "সংশয়বাদ" [level=4] [ref=e2971]
+                      - generic [ref=e2972]: হযরত মাওলানা আশরাফ আলী থানভী (রহঃ)
+                      - generic [ref=e2974]:
+                        - generic [ref=e2975]: ১৪০৳
+                        - deletion [ref=e2976]: ২৮০৳
+                        - generic [ref=e2977]: (৫০% ছাড়ে)
+                - listitem [ref=e2978]:
+                  - link "5 ইসলাম ও গণতন্ত্র ইসলাম ও গণতন্ত্র প্রফেসর খুরশিদ আহমাদ ১০৫৳ ১৪০৳(২৫% ছাড়ে)" [ref=e2979] [cursor=pointer]:
+                    - /url: /islam-o-gonotontro/pd/70053
+                    - generic [ref=e2980]:
+                      - generic [ref=e2983]: "5"
+                      - img "ইসলাম ও গণতন্ত্র" [ref=e2984]
+                    - generic [ref=e2985]:
+                      - heading "ইসলাম ও গণতন্ত্র" [level=4] [ref=e2986]
+                      - generic [ref=e2987]: প্রফেসর খুরশিদ আহমাদ
+                      - generic [ref=e2989]:
+                        - generic [ref=e2990]: ১০৫৳
+                        - deletion [ref=e2991]: ১৪০৳
+                        - generic [ref=e2992]: (২৫% ছাড়ে)
+                - listitem [ref=e2993]:
+                  - link "6 সত্যের সংকেত সত্যের সংকেত মুহাম্মাদ মুশফিকুর রহমান মিনার ১৬৫৳ ২২০৳(২৫% ছাড়ে)" [ref=e2994] [cursor=pointer]:
+                    - /url: /sotter-songket/pd/69741
+                    - generic [ref=e2995]:
+                      - generic [ref=e2998]: "6"
+                      - img "সত্যের সংকেত" [ref=e2999]
+                    - generic [ref=e3000]:
+                      - heading "সত্যের সংকেত" [level=4] [ref=e3001]
+                      - generic [ref=e3002]: মুহাম্মাদ মুশফিকুর রহমান মিনার
+                      - generic [ref=e3004]:
+                        - generic [ref=e3005]: ১৬৫৳
+                        - deletion [ref=e3006]: ২২০৳
+                        - generic [ref=e3007]: (২৫% ছাড়ে)
+                - listitem [ref=e3008]:
+                  - 'link "7 উপমহাদেশে খেলাফত আন্দোলন: সংকট ও সম্ভাবনার ইতিহাস উপমহাদেশে খেলাফত আন্দোলন: সংকট ও সম্ভাবনার ইতিহাস মাওলানা জাহিদ ইকবাল ৩৫২৳ ৬৪০৳(৪৫% ছাড়ে)" [ref=e3009] [cursor=pointer]':
+                    - /url: /upomohadeshe-khelafot-andolon/pd/69690
+                    - generic [ref=e3010]:
+                      - generic [ref=e3013]: "7"
+                      - 'img "উপমহাদেশে খেলাফত আন্দোলন: সংকট ও সম্ভাবনার ইতিহাস" [ref=e3014]'
+                    - generic [ref=e3015]:
+                      - 'heading "উপমহাদেশে খেলাফত আন্দোলন: সংকট ও সম্ভাবনার ইতিহাস" [level=4] [ref=e3016]'
+                      - generic [ref=e3017]: মাওলানা জাহিদ ইকবাল
+                      - generic [ref=e3019]:
+                        - generic [ref=e3020]: ৩৫২৳
+                        - deletion [ref=e3021]: ৬৪০৳
+                        - generic [ref=e3022]: (৪৫% ছাড়ে)
+                - listitem [ref=e3023]:
+                  - link "8 সাংগঠনিক পাঠ সহায়িকা সাংগঠনিক পাঠ সহায়িকা এম আর শামছী ৬৫০৳ ১,০০০৳(৩৫% ছাড়ে)" [ref=e3024] [cursor=pointer]:
+                    - /url: /shangothonik-path-shohayika/pd/69490
+                    - generic [ref=e3025]:
+                      - generic [ref=e3028]: "8"
+                      - img "সাংগঠনিক পাঠ সহায়িকা" [ref=e3029]
+                    - generic [ref=e3030]:
+                      - heading "সাংগঠনিক পাঠ সহায়িকা" [level=4] [ref=e3031]
+                      - generic [ref=e3032]: এম আর শামছী
+                      - generic [ref=e3034]:
+                        - generic [ref=e3035]: ৬৫০৳
+                        - deletion [ref=e3036]: ১,০০০৳
+                        - generic [ref=e3037]: (৩৫% ছাড়ে)
+                - listitem [ref=e3038]:
+                  - link "9 হে আমার ছেলে হে আমার ছেলে শাইখ আলী তানতাভী ৩৯৳ ৭০৳(৪৪% ছাড়ে)" [ref=e3039] [cursor=pointer]:
+                    - /url: /hia-amir-chel/pd/64699
+                    - generic [ref=e3040]:
+                      - generic [ref=e3043]: "9"
+                      - img "হে আমার ছেলে" [ref=e3044]
+                    - generic [ref=e3045]:
+                      - heading "হে আমার ছেলে" [level=4] [ref=e3046]
+                      - generic [ref=e3047]: শাইখ আলী তানতাভী
+                      - generic [ref=e3049]:
+                        - generic [ref=e3050]: ৩৯৳
+                        - deletion [ref=e3051]: ৭০৳
+                        - generic [ref=e3052]: (৪৪% ছাড়ে)
+                - listitem [ref=e3053]:
+                  - link "10 ইসলাম আমি কেন মুগ্ধ হলাম ইসলাম আমি কেন মুগ্ধ হলাম ড. খালেদ আবু সালেহ ১২০৳ ২৪০৳(৫০% ছাড়ে)" [ref=e3054] [cursor=pointer]:
+                    - /url: /islam-ami-keno-mugdho-holam/pd/70322
+                    - generic [ref=e3055]:
+                      - generic [ref=e3058]: "10"
+                      - img "ইসলাম আমি কেন মুগ্ধ হলাম" [ref=e3059]
+                    - generic [ref=e3060]:
+                      - heading "ইসলাম আমি কেন মুগ্ধ হলাম" [level=4] [ref=e3061]
+                      - generic [ref=e3062]: ড. খালেদ আবু সালেহ
+                      - generic [ref=e3064]:
+                        - generic [ref=e3065]: ১২০৳
+                        - deletion [ref=e3066]: ২৪০৳
+                        - generic [ref=e3067]: (৫০% ছাড়ে)
+              - link "সব দেখুন" [ref=e3069] [cursor=pointer]:
+                - /url: /cat/books/subject/অন্ধকার-থেকে-আলোতে?currentYearBookFair=true
+                - generic [ref=e3070]: সব দেখুন
+                - img [ref=e3071]
+            - generic [ref=e3074]:
+              - generic [ref=e3076]:
+                - img "ইতিহাস ও ঐতিহ্য icon" [ref=e3078]
+                - heading "ইতিহাস ও ঐতিহ্য" [level=3] [ref=e3079]
+              - list [ref=e3081]:
+                - listitem [ref=e3082]:
+                  - link "1 ইসলামের ইতিহাস (নববী যুগ থেকে বর্তমান) ইসলামের ইতিহাস (নববী যুগ থেকে বর্তমান) ড. মুহাম্মাদ ইবরাহিম আশ-শারিকি ৩৭৫৳ ৫০০৳(২৫% ছাড়ে)" [ref=e3083] [cursor=pointer]:
+                    - /url: /islamer-itihash/pd/4632
+                    - generic [ref=e3084]:
+                      - generic [ref=e3087]: "1"
+                      - img "ইসলামের ইতিহাস (নববী যুগ থেকে বর্তমান)" [ref=e3088]
+                    - generic [ref=e3089]:
+                      - heading "ইসলামের ইতিহাস (নববী যুগ থেকে বর্তমান)" [level=4] [ref=e3090]
+                      - generic [ref=e3091]: ড. মুহাম্মাদ ইবরাহিম আশ-শারিকি
+                      - generic [ref=e3093]:
+                        - generic [ref=e3094]: ৩৭৫৳
+                        - deletion [ref=e3095]: ৫০০৳
+                        - generic [ref=e3096]: (২৫% ছাড়ে)
+                - listitem [ref=e3097]:
+                  - link "2 অদৃশ্য সাম্রাজ্য (বিশ্বশাসনের নীলনকশা) অদৃশ্য সাম্রাজ্য (বিশ্বশাসনের নীলনকশা) শামীম হোসাইন ৮২৫৳ ১,৫০০৳(৪৫% ছাড়ে)" [ref=e3098] [cursor=pointer]:
+                    - /url: /adrishya-samrajya/pd/70545
+                    - generic [ref=e3099]:
+                      - generic [ref=e3102]: "2"
+                      - img "অদৃশ্য সাম্রাজ্য (বিশ্বশাসনের নীলনকশা)" [ref=e3103]
+                    - generic [ref=e3104]:
+                      - heading "অদৃশ্য সাম্রাজ্য (বিশ্বশাসনের নীলনকশা)" [level=4] [ref=e3105]
+                      - generic [ref=e3106]: শামীম হোসাইন
+                      - generic [ref=e3108]:
+                        - generic [ref=e3109]: ৮২৫৳
+                        - deletion [ref=e3110]: ১,৫০০৳
+                        - generic [ref=e3111]: (৪৫% ছাড়ে)
+                - listitem [ref=e3112]:
+                  - link "3 বঙ্গকথা বঙ্গকথা আহমেদ আফগানী ৬৩৮৳ ৮৫০৳(২৫% ছাড়ে)" [ref=e3113] [cursor=pointer]:
+                    - /url: /bongokotha/pd/30312
+                    - generic [ref=e3114]:
+                      - generic [ref=e3117]: "3"
+                      - img "বঙ্গকথা" [ref=e3118]
+                    - generic [ref=e3119]:
+                      - heading "বঙ্গকথা" [level=4] [ref=e3120]
+                      - generic [ref=e3121]: আহমেদ আফগানী
+                      - generic [ref=e3123]:
+                        - generic [ref=e3124]: ৬৩৮৳
+                        - deletion [ref=e3125]: ৮৫০৳
+                        - generic [ref=e3126]: (২৫% ছাড়ে)
+                - listitem [ref=e3127]:
+                  - link "4 ইহুদিবাদের বিরুদ্ধে সংগ্রাম ইহুদিবাদের বিরুদ্ধে সংগ্রাম সাইয়েদ কুতুব (রহঃ) ১০৫৳ ১৪০৳(২৫% ছাড়ে)" [ref=e3128] [cursor=pointer]:
+                    - /url: /ihudibader-biruddhe-songgram/pd/63920
+                    - generic [ref=e3129]:
+                      - generic [ref=e3132]: "4"
+                      - img "ইহুদিবাদের বিরুদ্ধে সংগ্রাম" [ref=e3133]
+                    - generic [ref=e3134]:
+                      - heading "ইহুদিবাদের বিরুদ্ধে সংগ্রাম" [level=4] [ref=e3135]
+                      - generic [ref=e3136]: সাইয়েদ কুতুব (রহঃ)
+                      - generic [ref=e3138]:
+                        - generic [ref=e3139]: ১০৫৳
+                        - deletion [ref=e3140]: ১৪০৳
+                        - generic [ref=e3141]: (২৫% ছাড়ে)
+                - listitem [ref=e3142]:
+                  - 'link "5 আঙিনা : বিপ্লব সংখ্যা আঙিনা : বিপ্লব সংখ্যা ১৫০৳" [ref=e3143] [cursor=pointer]':
+                    - /url: /angina-biplob-songkha/pd/67277
+                    - generic [ref=e3144]:
+                      - generic [ref=e3147]: "5"
+                      - 'img "আঙিনা : বিপ্লব সংখ্যা" [ref=e3148]'
+                    - generic [ref=e3149]:
+                      - 'heading "আঙিনা : বিপ্লব সংখ্যা" [level=4] [ref=e3150]'
+                      - generic [ref=e3153]: ১৫০৳
+                - listitem [ref=e3154]:
+                  - link "6 ভারতীয় আগ্রাসন ভারতীয় আগ্রাসন ড. ইয়াসির ক্বাদি ১৫০৳" [ref=e3155] [cursor=pointer]:
+                    - /url: /bharotio-agrashon/pd/69980
+                    - generic [ref=e3156]:
+                      - generic [ref=e3159]: "6"
+                      - img "ভারতীয় আগ্রাসন" [ref=e3160]
+                    - generic [ref=e3161]:
+                      - heading "ভারতীয় আগ্রাসন" [level=4] [ref=e3162]
+                      - generic [ref=e3163]: ড. ইয়াসির ক্বাদি
+                      - generic [ref=e3166]: ১৫০৳
+                - listitem [ref=e3167]:
+                  - link "7 ইসরায়েল ও প্রোপাগান্ডার রাজনীতি ইসরায়েল ও প্রোপাগান্ডার রাজনীতি ইলান পাপে ও অন্যান্য ৫১০৳ ৬৮০৳(২৫% ছাড়ে)" [ref=e3168] [cursor=pointer]:
+                    - /url: /israel-o-propagandar-rajniti/pd/57527
+                    - generic [ref=e3169]:
+                      - generic [ref=e3172]: "7"
+                      - img "ইসরায়েল ও প্রোপাগান্ডার রাজনীতি" [ref=e3173]
+                    - generic [ref=e3174]:
+                      - heading "ইসরায়েল ও প্রোপাগান্ডার রাজনীতি" [level=4] [ref=e3175]
+                      - generic [ref=e3176]: ইলান পাপে ও অন্যান্য
+                      - generic [ref=e3178]:
+                        - generic [ref=e3179]: ৫১০৳
+                        - deletion [ref=e3180]: ৬৮০৳
+                        - generic [ref=e3181]: (২৫% ছাড়ে)
+                - listitem [ref=e3182]:
+                  - link "8 ইরাকের যোদ্ধা ও ভিন্ন কিছু গল্প ইরাকের যোদ্ধা ও ভিন্ন কিছু গল্প সায়ীদ উসমান ১৫০৳ ৩০০৳(৫০% ছাড়ে)" [ref=e3183] [cursor=pointer]:
+                    - /url: /iraqer-zoddha-o-vinno-kichu-golpo/pd/65296
+                    - generic [ref=e3184]:
+                      - generic [ref=e3187]: "8"
+                      - img "ইরাকের যোদ্ধা ও ভিন্ন কিছু গল্প" [ref=e3188]
+                    - generic [ref=e3189]:
+                      - heading "ইরাকের যোদ্ধা ও ভিন্ন কিছু গল্প" [level=4] [ref=e3190]
+                      - generic [ref=e3191]: সায়ীদ উসমান
+                      - generic [ref=e3193]:
+                        - generic [ref=e3194]: ১৫০৳
+                        - deletion [ref=e3195]: ৩০০৳
+                        - generic [ref=e3196]: (৫০% ছাড়ে)
+                - listitem [ref=e3197]:
+                  - 'link "9 জাতিসংঘ প্রতিবেদনে জুলাই অভ্যুত্থান: মানবাধিকার সংকট ও সমাধান জাতিসংঘ প্রতিবেদনে জুলাই অভ্যুত্থান: মানবাধিকার সংকট ও সমাধান ৬০০৳ ৮০০৳(২৫% ছাড়ে)" [ref=e3198] [cursor=pointer]':
+                    - /url: /jatisongho-protibedone-july-ovvutthan-manobdhikar-songkot-o/pd/67120
+                    - generic [ref=e3199]:
+                      - generic [ref=e3202]: "9"
+                      - 'img "জাতিসংঘ প্রতিবেদনে জুলাই অভ্যুত্থান: মানবাধিকার সংকট ও সমাধান" [ref=e3203]'
+                    - generic [ref=e3204]:
+                      - 'heading "জাতিসংঘ প্রতিবেদনে জুলাই অভ্যুত্থান: মানবাধিকার সংকট ও সমাধান" [level=4] [ref=e3205]'
+                      - generic [ref=e3207]:
+                        - generic [ref=e3208]: ৬০০৳
+                        - deletion [ref=e3209]: ৮০০৳
+                        - generic [ref=e3210]: (২৫% ছাড়ে)
+                - listitem [ref=e3211]:
+                  - link "10 বখতিয়ারের বাংলাদেশ বখতিয়ারের বাংলাদেশ মনযূর আহমাদ ৯০০৳ ১,২০০৳(২৫% ছাড়ে)" [ref=e3212] [cursor=pointer]:
+                    - /url: /bakhtiarer-bangladesh/pd/70042
+                    - generic [ref=e3213]:
+                      - generic [ref=e3216]: "10"
+                      - img "বখতিয়ারের বাংলাদেশ" [ref=e3217]
+                    - generic [ref=e3218]:
+                      - heading "বখতিয়ারের বাংলাদেশ" [level=4] [ref=e3219]
+                      - generic [ref=e3220]: মনযূর আহমাদ
+                      - generic [ref=e3222]:
+                        - generic [ref=e3223]: ৯০০৳
+                        - deletion [ref=e3224]: ১,২০০৳
+                        - generic [ref=e3225]: (২৫% ছাড়ে)
+              - link "সব দেখুন" [ref=e3227] [cursor=pointer]:
+                - /url: /cat/books/subject/history-and-traditions?currentYearBookFair=true
+                - generic [ref=e3228]: সব দেখুন
+                - img [ref=e3229]
+            - generic [ref=e3232]:
+              - generic [ref=e3234]:
+                - img "শিশু কিশোরদের বই icon" [ref=e3236]
+                - heading "শিশু কিশোরদের বই" [level=3] [ref=e3237]
+              - list [ref=e3239]:
+                - listitem [ref=e3240]:
+                  - link "1 আল্লাহর সুন্দর সুন্দর নাম আল্লাহর সুন্দর সুন্দর নাম আরিফ আজাদ ৫১০৳ ৬০০৳(১৫% ছাড়ে)" [ref=e3241] [cursor=pointer]:
+                    - /url: /allahr-sundor-sundor-nam/pd/69284
+                    - generic [ref=e3242]:
+                      - generic [ref=e3245]: "1"
+                      - img "আল্লাহর সুন্দর সুন্দর নাম" [ref=e3246]
+                    - generic [ref=e3247]:
+                      - heading "আল্লাহর সুন্দর সুন্দর নাম" [level=4] [ref=e3248]
+                      - generic [ref=e3249]: আরিফ আজাদ
+                      - generic [ref=e3251]:
+                        - generic [ref=e3252]: ৫১০৳
+                        - deletion [ref=e3253]: ৬০০৳
+                        - generic [ref=e3254]: (১৫% ছাড়ে)
+                - listitem [ref=e3255]:
+                  - link "2 মুসলিম বিজ্ঞানীদের গল্প (লেভেল ০১) মুসলিম বিজ্ঞানীদের গল্প (লেভেল ০১) আসাদুল্লাহ ফুয়াদ ৭২০৳ ৯০০৳(২০% ছাড়ে)" [ref=e3256] [cursor=pointer]:
+                    - /url: /muslim-bigganider-golpo-leavel-01/pd/69278
+                    - generic [ref=e3257]:
+                      - generic [ref=e3260]: "2"
+                      - img "মুসলিম বিজ্ঞানীদের গল্প (লেভেল ০১)" [ref=e3261]
+                    - generic [ref=e3262]:
+                      - heading "মুসলিম বিজ্ঞানীদের গল্প (লেভেল ০১)" [level=4] [ref=e3263]
+                      - generic [ref=e3264]: আসাদুল্লাহ ফুয়াদ
+                      - generic [ref=e3266]:
+                        - generic [ref=e3267]: ৭২০৳
+                        - deletion [ref=e3268]: ৯০০৳
+                        - generic [ref=e3269]: (২০% ছাড়ে)
+                - listitem [ref=e3270]:
+                  - link "3 ছোটদের Spoken English ছোটদের Spoken English উম্মে মাইসুন ১৯৬.৮০৳ ২৪০৳(১৮% ছাড়ে)" [ref=e3271] [cursor=pointer]:
+                    - /url: /chotoder-spoken-english/pd/13980
+                    - generic [ref=e3272]:
+                      - generic [ref=e3275]: "3"
+                      - img "ছোটদের Spoken English" [ref=e3276]
+                    - generic [ref=e3277]:
+                      - heading "ছোটদের Spoken English" [level=4] [ref=e3278]
+                      - generic [ref=e3279]: উম্মে মাইসুন
+                      - generic [ref=e3281]:
+                        - generic [ref=e3282]: ১৯৬.৮০৳
+                        - deletion [ref=e3283]: ২৪০৳
+                        - generic [ref=e3284]: (১৮% ছাড়ে)
+                - listitem [ref=e3285]:
+                  - link "4 ছোটদের কুরআনী গল্প (নবিগণের জীবন থেকে চয়নকৃত) ছোটদের কুরআনী গল্প (নবিগণের জীবন থেকে চয়নকৃত) ফারহীন জান্নাত মুনাদী ৩২০৳ ৪০০৳(২০% ছাড়ে)" [ref=e3286] [cursor=pointer]:
+                    - /url: /chotoder-qurani-golpo-nobigon-er-jibon-theke-choyonkrito/pd/69786
+                    - generic [ref=e3287]:
+                      - generic [ref=e3290]: "4"
+                      - img "ছোটদের কুরআনী গল্প (নবিগণের জীবন থেকে চয়নকৃত)" [ref=e3291]
+                    - generic [ref=e3292]:
+                      - heading "ছোটদের কুরআনী গল্প (নবিগণের জীবন থেকে চয়নকৃত)" [level=4] [ref=e3293]
+                      - generic [ref=e3294]: ফারহীন জান্নাত মুনাদী
+                      - generic [ref=e3296]:
+                        - generic [ref=e3297]: ৩২০৳
+                        - deletion [ref=e3298]: ৪০০৳
+                        - generic [ref=e3299]: (২০% ছাড়ে)
+                - listitem [ref=e3300]:
+                  - link "5 শিশু-কিশোর সিরিজ হাদীসের গল্প (১-১১) শিশু-কিশোর সিরিজ হাদীসের গল্প (১-১১) ইয়াহইয়া ইউসুফ নদভী ১,১৮৬.৫০৳ ১,৬৯৫৳(৩০% ছাড়ে)" [ref=e3301] [cursor=pointer]:
+                    - /url: /shishu-kishor-sieries/pd/65633
+                    - generic [ref=e3302]:
+                      - generic [ref=e3305]: "5"
+                      - img "শিশু-কিশোর সিরিজ হাদীসের গল্প (১-১১)" [ref=e3306]
+                    - generic [ref=e3307]:
+                      - heading "শিশু-কিশোর সিরিজ হাদীসের গল্প (১-১১)" [level=4] [ref=e3308]
+                      - generic [ref=e3309]: ইয়াহইয়া ইউসুফ নদভী
+                      - generic [ref=e3311]:
+                        - generic [ref=e3312]: ১,১৮৬.৫০৳
+                        - deletion [ref=e3313]: ১,৬৯৫৳
+                        - generic [ref=e3314]: (৩০% ছাড়ে)
+                - listitem [ref=e3315]:
+                  - link "6 বুবুনী কোথায় বুবুনী কোথায় সানজিদা সিদ্দিকী কথা ১৩৫৳ ১৮০৳(২৫% ছাড়ে)" [ref=e3316] [cursor=pointer]:
+                    - /url: /bubuni-kothay/pd/68263
+                    - generic [ref=e3317]:
+                      - generic [ref=e3320]: "6"
+                      - img "বুবুনী কোথায়" [ref=e3321]
+                    - generic [ref=e3322]:
+                      - heading "বুবুনী কোথায়" [level=4] [ref=e3323]
+                      - generic [ref=e3324]: সানজিদা সিদ্দিকী কথা
+                      - generic [ref=e3326]:
+                        - generic [ref=e3327]: ১৩৫৳
+                        - deletion [ref=e3328]: ১৮০৳
+                        - generic [ref=e3329]: (২৫% ছাড়ে)
+                - listitem [ref=e3330]:
+                  - link "7 বীরত্বের গল্পমালা (কিশোর সিরিজ- ১৮) বীরত্বের গল্পমালা (কিশোর সিরিজ- ১৮) মুহাম্মাদ মাহমুদ আল কাজী ৭০৳ ১৪০৳(৫০% ছাড়ে)" [ref=e3331] [cursor=pointer]:
+                    - /url: /birotter-golpomala/pd/66825
+                    - generic [ref=e3332]:
+                      - generic [ref=e3335]: "7"
+                      - img "বীরত্বের গল্পমালা (কিশোর সিরিজ- ১৮)" [ref=e3336]
+                    - generic [ref=e3337]:
+                      - heading "বীরত্বের গল্পমালা (কিশোর সিরিজ- ১৮)" [level=4] [ref=e3338]
+                      - generic [ref=e3339]: মুহাম্মাদ মাহমুদ আল কাজী
+                      - generic [ref=e3341]:
+                        - generic [ref=e3342]: ৭০৳
+                        - deletion [ref=e3343]: ১৪০৳
+                        - generic [ref=e3344]: (৫০% ছাড়ে)
+                - listitem [ref=e3345]:
+                  - link "8 প্রিয় নবীজির মুজেযা - প্রথম পর্ব (কিশোর সিরিজ- ১৯) প্রিয় নবীজির মুজেযা - প্রথম পর্ব (কিশোর সিরিজ- ১৯) প্রফেসর দেওয়ান মো. আজিজুল ইসলাম ৭০৳ ১৪০৳(৫০% ছাড়ে)" [ref=e3346] [cursor=pointer]:
+                    - /url: /priyo-nobijir-mojeja-prothom-porbo/pd/66826
+                    - generic [ref=e3347]:
+                      - generic [ref=e3350]: "8"
+                      - img "প্রিয় নবীজির মুজেযা - প্রথম পর্ব (কিশোর সিরিজ- ১৯)" [ref=e3351]
+                    - generic [ref=e3352]:
+                      - heading "প্রিয় নবীজির মুজেযা - প্রথম পর্ব (কিশোর সিরিজ- ১৯)" [level=4] [ref=e3353]
+                      - generic [ref=e3354]: প্রফেসর দেওয়ান মো. আজিজুল ইসলাম
+                      - generic [ref=e3356]:
+                        - generic [ref=e3357]: ৭০৳
+                        - deletion [ref=e3358]: ১৪০৳
+                        - generic [ref=e3359]: (৫০% ছাড়ে)
+                - listitem [ref=e3360]:
+                  - link "9 প্রিয় নবীজির মুজেযা - দ্বিতীয় পর্ব (কিশোর সিরিজ- ২০) প্রিয় নবীজির মুজেযা - দ্বিতীয় পর্ব (কিশোর সিরিজ- ২০) প্রফেসর দেওয়ান মো. আজিজুল ইসলাম ৭০৳ ১৪০৳(৫০% ছাড়ে)" [ref=e3361] [cursor=pointer]:
+                    - /url: /priyo-nobijir-mojeja-ditio-porbo/pd/66827
+                    - generic [ref=e3362]:
+                      - generic [ref=e3365]: "9"
+                      - img "প্রিয় নবীজির মুজেযা - দ্বিতীয় পর্ব (কিশোর সিরিজ- ২০)" [ref=e3366]
+                    - generic [ref=e3367]:
+                      - heading "প্রিয় নবীজির মুজেযা - দ্বিতীয় পর্ব (কিশোর সিরিজ- ২০)" [level=4] [ref=e3368]
+                      - generic [ref=e3369]: প্রফেসর দেওয়ান মো. আজিজুল ইসলাম
+                      - generic [ref=e3371]:
+                        - generic [ref=e3372]: ৭০৳
+                        - deletion [ref=e3373]: ১৪০৳
+                        - generic [ref=e3374]: (৫০% ছাড়ে)
+                - listitem [ref=e3375]:
+                  - link "10 মুসলিম বিজ্ঞানীদের গল্প (লেভেল ০২) মুসলিম বিজ্ঞানীদের গল্প (লেভেল ০২) লিটল উম্মাহ টিম ৭২০৳ ৯০০৳(২০% ছাড়ে)" [ref=e3376] [cursor=pointer]:
+                    - /url: /muslim-bigganider-golpo-level-2/pd/70035
+                    - generic [ref=e3377]:
+                      - generic [ref=e3380]: "10"
+                      - img "মুসলিম বিজ্ঞানীদের গল্প (লেভেল ০২)" [ref=e3381]
+                    - generic [ref=e3382]:
+                      - heading "মুসলিম বিজ্ঞানীদের গল্প (লেভেল ০২)" [level=4] [ref=e3383]
+                      - generic [ref=e3384]: লিটল উম্মাহ টিম
+                      - generic [ref=e3386]:
+                        - generic [ref=e3387]: ৭২০৳
+                        - deletion [ref=e3388]: ৯০০৳
+                        - generic [ref=e3389]: (২০% ছাড়ে)
+              - link "সব দেখুন" [ref=e3391] [cursor=pointer]:
+                - /url: /cat/books/subject/শিশু-কিশোরদের-বই?currentYearBookFair=true
+                - generic [ref=e3392]: সব দেখুন
+                - img [ref=e3393]
+            - generic [ref=e3396]:
+              - generic [ref=e3398]:
+                - img "ইসলামী সাহিত্য icon" [ref=e3400]
+                - heading "ইসলামী সাহিত্য" [level=3] [ref=e3401]
+              - list [ref=e3403]:
+                - listitem [ref=e3404]:
+                  - link "1 দ্বিখণ্ডিত ভালোবাসা দ্বিখণ্ডিত ভালোবাসা মুহাম্মাদ আতীক উল্লাহ ৫০০৳ ১,০০০৳(৫০% ছাড়ে)" [ref=e3405] [cursor=pointer]:
+                    - /url: /dikhondito-valobasha/pd/69811
+                    - generic [ref=e3406]:
+                      - generic [ref=e3409]: "1"
+                      - img "দ্বিখণ্ডিত ভালোবাসা" [ref=e3410]
+                    - generic [ref=e3411]:
+                      - heading "দ্বিখণ্ডিত ভালোবাসা" [level=4] [ref=e3412]
+                      - generic [ref=e3413]: মুহাম্মাদ আতীক উল্লাহ
+                      - generic [ref=e3415]:
+                        - generic [ref=e3416]: ৫০০৳
+                        - deletion [ref=e3417]: ১,০০০৳
+                        - generic [ref=e3418]: (৫০% ছাড়ে)
+                - listitem [ref=e3419]:
+                  - link "2 বগি নাম্বার ত বগি নাম্বার ত বিলাল আব্দুল্লাহ ২৪০৳ ৪০০৳(৪০% ছাড়ে)" [ref=e3420] [cursor=pointer]:
+                    - /url: /bogi-number-to/pd/63906
+                    - generic [ref=e3421]:
+                      - generic [ref=e3424]: "2"
+                      - img "বগি নাম্বার ত" [ref=e3425]
+                    - generic [ref=e3426]:
+                      - heading "বগি নাম্বার ত" [level=4] [ref=e3427]
+                      - generic [ref=e3428]: বিলাল আব্দুল্লাহ
+                      - generic [ref=e3430]:
+                        - generic [ref=e3431]: ২৪০৳
+                        - deletion [ref=e3432]: ৪০০৳
+                        - generic [ref=e3433]: (৪০% ছাড়ে)
+                - listitem [ref=e3434]:
+                  - link "3 স্পেনের ঈগল স্পেনের ঈগল নসীম হিজাযী ২৭৫৳ ৫০০৳(৪৫% ছাড়ে)" [ref=e3435] [cursor=pointer]:
+                    - /url: /spainer-igol/pd/1043
+                    - generic [ref=e3436]:
+                      - generic [ref=e3439]: "3"
+                      - img "স্পেনের ঈগল" [ref=e3440]
+                    - generic [ref=e3441]:
+                      - heading "স্পেনের ঈগল" [level=4] [ref=e3442]
+                      - generic [ref=e3443]: নসীম হিজাযী
+                      - generic [ref=e3445]:
+                        - generic [ref=e3446]: ২৭৫৳
+                        - deletion [ref=e3447]: ৫০০৳
+                        - generic [ref=e3448]: (৪৫% ছাড়ে)
+                - listitem [ref=e3449]:
+                  - link "4 সোয়াদ সোয়াদ এরদোগান তুজান ১৩০৳ ২৬০৳(৫০% ছাড়ে)" [ref=e3450] [cursor=pointer]:
+                    - /url: /soad/pd/4084
+                    - generic [ref=e3451]:
+                      - generic [ref=e3454]: "4"
+                      - img "সোয়াদ" [ref=e3455]
+                    - generic [ref=e3456]:
+                      - heading "সোয়াদ" [level=4] [ref=e3457]
+                      - generic [ref=e3458]: এরদোগান তুজান
+                      - generic [ref=e3460]:
+                        - generic [ref=e3461]: ১৩০৳
+                        - deletion [ref=e3462]: ২৬০৳
+                        - generic [ref=e3463]: (৫০% ছাড়ে)
+                - listitem [ref=e3464]:
+                  - link "5 রাজকুমারী ২ (ব্লাড অব দ্য প্রিন্সেস) রাজকুমারী ২ (ব্লাড অব দ্য প্রিন্সেস) ড. করম হোসাইন শাহরাহি ১৮৮৳ ২৫০৳(২৫% ছাড়ে)" [ref=e3465] [cursor=pointer]:
+                    - /url: /blood-of-the-princess/pd/716
+                    - generic [ref=e3466]:
+                      - generic [ref=e3469]: "5"
+                      - img "রাজকুমারী ২ (ব্লাড অব দ্য প্রিন্সেস)" [ref=e3470]
+                    - generic [ref=e3471]:
+                      - heading "রাজকুমারী ২ (ব্লাড অব দ্য প্রিন্সেস)" [level=4] [ref=e3472]
+                      - generic [ref=e3473]: ড. করম হোসাইন শাহরাহি
+                      - generic [ref=e3475]:
+                        - generic [ref=e3476]: ১৮৮৳
+                        - deletion [ref=e3477]: ২৫০৳
+                        - generic [ref=e3478]: (২৫% ছাড়ে)
+                - listitem [ref=e3479]:
+                  - link "6 আবে হায়াত আবে হায়াত উমেরা আহমেদ ৬৭০৳ ১,০০০৳(৩৩% ছাড়ে)" [ref=e3480] [cursor=pointer]:
+                    - /url: /abey-hayat/pd/69244
+                    - generic [ref=e3481]:
+                      - generic [ref=e3484]: "6"
+                      - img "আবে হায়াত" [ref=e3485]
+                    - generic [ref=e3486]:
+                      - heading "আবে হায়াত" [level=4] [ref=e3487]
+                      - generic [ref=e3488]: উমেরা আহমেদ
+                      - generic [ref=e3490]:
+                        - generic [ref=e3491]: ৬৭০৳
+                        - deletion [ref=e3492]: ১,০০০৳
+                        - generic [ref=e3493]: (৩৩% ছাড়ে)
+                - listitem [ref=e3494]:
+                  - link "7 আজি হতে হাজার বছর আগে আজি হতে হাজার বছর আগে আরিফ আজাদ ২৭৭৳ ৩৮০৳(২৭% ছাড়ে)" [ref=e3495] [cursor=pointer]:
+                    - /url: /aji-hote-hajar-bochor-age/pd/74926
+                    - generic [ref=e3496]:
+                      - generic [ref=e3499]: "7"
+                      - img "আজি হতে হাজার বছর আগে" [ref=e3500]
+                    - generic [ref=e3501]:
+                      - heading "আজি হতে হাজার বছর আগে" [level=4] [ref=e3502]
+                      - generic [ref=e3503]: আরিফ আজাদ
+                      - generic [ref=e3505]:
+                        - generic [ref=e3506]: ২৭৭৳
+                        - deletion [ref=e3507]: ৩৮০৳
+                        - generic [ref=e3508]: (২৭% ছাড়ে)
+                - listitem [ref=e3509]:
+                  - link "8 ধরণির পথে পথে ধরণির পথে পথে জিয়াউল হক ২১৬৳ ২৪০৳(১০% ছাড়ে)" [ref=e3510] [cursor=pointer]:
+                    - /url: /dhoronir-pothe-pothe/pd/5156
+                    - generic [ref=e3511]:
+                      - generic [ref=e3514]: "8"
+                      - img "ধরণির পথে পথে" [ref=e3515]
+                    - generic [ref=e3516]:
+                      - heading "ধরণির পথে পথে" [level=4] [ref=e3517]
+                      - generic [ref=e3518]: জিয়াউল হক
+                      - generic [ref=e3520]:
+                        - generic [ref=e3521]: ২১৬৳
+                        - deletion [ref=e3522]: ২৪০৳
+                        - generic [ref=e3523]: (১০% ছাড়ে)
+                - listitem [ref=e3524]:
+                  - link "9 একটি হারানো বিজ্ঞপ্তি (পেপারব্যাক) একটি হারানো বিজ্ঞপ্তি (পেপারব্যাক) মাহিন মাহমুদ ২২০৳ ৪৪০৳(৫০% ছাড়ে)" [ref=e3525] [cursor=pointer]:
+                    - /url: /ekti-harano-biggopti-paperback/pd/69939
+                    - generic [ref=e3526]:
+                      - generic [ref=e3529]: "9"
+                      - img "একটি হারানো বিজ্ঞপ্তি (পেপারব্যাক)" [ref=e3530]
+                    - generic [ref=e3531]:
+                      - heading "একটি হারানো বিজ্ঞপ্তি (পেপারব্যাক)" [level=4] [ref=e3532]
+                      - generic [ref=e3533]: মাহিন মাহমুদ
+                      - generic [ref=e3535]:
+                        - generic [ref=e3536]: ২২০৳
+                        - deletion [ref=e3537]: ৪৪০৳
+                        - generic [ref=e3538]: (৫০% ছাড়ে)
+                - listitem [ref=e3539]:
+                  - link "10 বদরের বীর বদরের বীর সালাহউদ্দীন জাহাঙ্গীর ১২৭৳ ১৭০৳(২৫% ছাড়ে)" [ref=e3540] [cursor=pointer]:
+                    - /url: /bodorer-bir/pd/3227
+                    - generic [ref=e3541]:
+                      - generic [ref=e3544]: "10"
+                      - img "বদরের বীর" [ref=e3545]
+                    - generic [ref=e3546]:
+                      - heading "বদরের বীর" [level=4] [ref=e3547]
+                      - generic [ref=e3548]: সালাহউদ্দীন জাহাঙ্গীর
+                      - generic [ref=e3550]:
+                        - generic [ref=e3551]: ১২৭৳
+                        - deletion [ref=e3552]: ১৭০৳
+                        - generic [ref=e3553]: (২৫% ছাড়ে)
+              - link "সব দেখুন" [ref=e3555] [cursor=pointer]:
+                - /url: /cat/books/subject/ইসলামি-সাহিত্য?currentYearBookFair=true
+                - generic [ref=e3556]: সব দেখুন
+                - img [ref=e3557]
+            - generic [ref=e3560]:
+              - generic [ref=e3562]:
+                - img "আত্মশুদ্ধি ও অনুপ্রেরণা icon" [ref=e3564]
+                - heading "আত্মশুদ্ধি ও অনুপ্রেরণা" [level=3] [ref=e3565]
+              - list [ref=e3567]:
+                - listitem [ref=e3568]:
+                  - link "1 সফলতার জন্য চাই উত্তম পরিকল্পনা সফলতার জন্য চাই উত্তম পরিকল্পনা মুহাম্মাদ সালেহ আল মুনাজ্জিদ ৮০৳ ১০৭৳(২৫% ছাড়ে)" [ref=e3569] [cursor=pointer]:
+                    - /url: /sofoloter-jonno-chai-uttom-porikolpona/pd/4129
+                    - generic [ref=e3570]:
+                      - generic [ref=e3573]: "1"
+                      - img "সফলতার জন্য চাই উত্তম পরিকল্পনা" [ref=e3574]
+                    - generic [ref=e3575]:
+                      - heading "সফলতার জন্য চাই উত্তম পরিকল্পনা" [level=4] [ref=e3576]
+                      - generic [ref=e3577]: মুহাম্মাদ সালেহ আল মুনাজ্জিদ
+                      - generic [ref=e3579]:
+                        - generic [ref=e3580]: ৮০৳
+                        - deletion [ref=e3581]: ১০৭৳
+                        - generic [ref=e3582]: (২৫% ছাড়ে)
+                - listitem [ref=e3583]:
+                  - link "2 রাইটিং থেরাপি রাইটিং থেরাপি শারিন সফি অদ্রিতা ৩০৮৳ ৪৪০৳(৩০% ছাড়ে)" [ref=e3584] [cursor=pointer]:
+                    - /url: /writing-therapy/pd/70179
+                    - generic [ref=e3585]:
+                      - generic [ref=e3588]: "2"
+                      - img "রাইটিং থেরাপি" [ref=e3589]
+                    - generic [ref=e3590]:
+                      - heading "রাইটিং থেরাপি" [level=4] [ref=e3591]
+                      - generic [ref=e3592]: শারিন সফি অদ্রিতা
+                      - generic [ref=e3594]:
+                        - generic [ref=e3595]: ৩০৮৳
+                        - deletion [ref=e3596]: ৪৪০৳
+                        - generic [ref=e3597]: (৩০% ছাড়ে)
+                - listitem [ref=e3598]:
+                  - link "3 এই অবেলায় এই অবেলায় ডা. শামসুল আরেফীন ২৩১৳ ৩০০৳(২৩% ছাড়ে)" [ref=e3599] [cursor=pointer]:
+                    - /url: /ei-obelay/pd/68005
+                    - generic [ref=e3600]:
+                      - generic [ref=e3603]: "3"
+                      - img "এই অবেলায়" [ref=e3604]
+                    - generic [ref=e3605]:
+                      - heading "এই অবেলায়" [level=4] [ref=e3606]
+                      - generic [ref=e3607]: ডা. শামসুল আরেফীন
+                      - generic [ref=e3609]:
+                        - generic [ref=e3610]: ২৩১৳
+                        - deletion [ref=e3611]: ৩০০৳
+                        - generic [ref=e3612]: (২৩% ছাড়ে)
+                - listitem [ref=e3613]:
+                  - link "4 শোনো হে যুবক শোনো হে যুবক ড. রাগিব সারজানী ১০০৳ ২০০৳(৫০% ছাড়ে)" [ref=e3614] [cursor=pointer]:
+                    - /url: /shono-hey-jubok/pd/2974
+                    - generic [ref=e3615]:
+                      - generic [ref=e3618]: "4"
+                      - img "শোনো হে যুবক" [ref=e3619]
+                    - generic [ref=e3620]:
+                      - heading "শোনো হে যুবক" [level=4] [ref=e3621]
+                      - generic [ref=e3622]: ড. রাগিব সারজানী
+                      - generic [ref=e3624]:
+                        - generic [ref=e3625]: ১০০৳
+                        - deletion [ref=e3626]: ২০০৳
+                        - generic [ref=e3627]: (৫০% ছাড়ে)
+                - listitem [ref=e3628]:
+                  - link "5 আল-ফাওয়াইদ আল-ফাওয়াইদ আল্লামা ইবনুল কায়্যিম জাওযিয়্যাহ রহ ৪৬২৳ ৬০০৳(২৩% ছাড়ে)" [ref=e3629] [cursor=pointer]:
+                    - /url: /al-fawaid/pd/64712
+                    - generic [ref=e3630]:
+                      - generic [ref=e3633]: "5"
+                      - img "আল-ফাওয়াইদ" [ref=e3634]
+                    - generic [ref=e3635]:
+                      - heading "আল-ফাওয়াইদ" [level=4] [ref=e3636]
+                      - generic [ref=e3637]: আল্লামা ইবনুল কায়্যিম জাওযিয়্যাহ রহ
+                      - generic [ref=e3639]:
+                        - generic [ref=e3640]: ৪৬২৳
+                        - deletion [ref=e3641]: ৬০০৳
+                        - generic [ref=e3642]: (২৩% ছাড়ে)
+                - listitem [ref=e3643]:
+                  - link "6 দ্বীনের পথে যাত্রা দ্বীনের পথে যাত্রা মাওলানা তানজীল আরেফীন আদনান ১৪০৳ ২০০৳(৩০% ছাড়ে)" [ref=e3644] [cursor=pointer]:
+                    - /url: /diner-pothe-jatra/pd/65122
+                    - generic [ref=e3645]:
+                      - generic [ref=e3648]: "6"
+                      - img "দ্বীনের পথে যাত্রা" [ref=e3649]
+                    - generic [ref=e3650]:
+                      - heading "দ্বীনের পথে যাত্রা" [level=4] [ref=e3651]
+                      - generic [ref=e3652]: মাওলানা তানজীল আরেফীন আদনান
+                      - generic [ref=e3654]:
+                        - generic [ref=e3655]: ১৪০৳
+                        - deletion [ref=e3656]: ২০০৳
+                        - generic [ref=e3657]: (৩০% ছাড়ে)
+                - listitem [ref=e3658]:
+                  - 'link "7 ডোপামিন : ইসলামের আলোকে ডিজিটাল প্রতারণাময় যুগে মানব-হৃদয়ের চিকিৎসা ডোপামিন : ইসলামের আলোকে ডিজিটাল প্রতারণাময় যুগে মানব-হৃদয়ের চিকিৎসা নুরান হাসান ২৬২৳ ৩৫০৳(২৫% ছাড়ে)" [ref=e3659] [cursor=pointer]':
+                    - /url: /dopamin-islamer-aloke-digital-protaronamoy-juge-manob-hridoy/pd/67651
+                    - generic [ref=e3660]:
+                      - generic [ref=e3663]: "7"
+                      - 'img "ডোপামিন : ইসলামের আলোকে ডিজিটাল প্রতারণাময় যুগে মানব-হৃদয়ের চিকিৎসা" [ref=e3664]'
+                    - generic [ref=e3665]:
+                      - 'heading "ডোপামিন : ইসলামের আলোকে ডিজিটাল প্রতারণাময় যুগে মানব-হৃদয়ের চিকিৎসা" [level=4] [ref=e3666]'
+                      - generic [ref=e3667]: নুরান হাসান
+                      - generic [ref=e3669]:
+                        - generic [ref=e3670]: ২৬২৳
+                        - deletion [ref=e3671]: ৩৫০৳
+                        - generic [ref=e3672]: (২৫% ছাড়ে)
+                - listitem [ref=e3673]:
+                  - link "8 আল্লাহর পথে যাত্রা আল্লাহর পথে যাত্রা আব্দুল্লাহ বিন আব্দুর রাযযাক ৩০৪৳ ৩২০৳(৫% ছাড়ে)" [ref=e3674] [cursor=pointer]:
+                    - /url: /allahar-pothe-jatra-journey-to-allah/pd/71382
+                    - generic [ref=e3675]:
+                      - generic [ref=e3678]: "8"
+                      - img "আল্লাহর পথে যাত্রা" [ref=e3679]
+                    - generic [ref=e3680]:
+                      - heading "আল্লাহর পথে যাত্রা" [level=4] [ref=e3681]
+                      - generic [ref=e3682]: আব্দুল্লাহ বিন আব্দুর রাযযাক
+                      - generic [ref=e3684]:
+                        - generic [ref=e3685]: ৩০৪৳
+                        - deletion [ref=e3686]: ৩২০৳
+                        - generic [ref=e3687]: (৫% ছাড়ে)
+                - listitem [ref=e3688]:
+                  - link "9 বারাকাহ ইফেক্টস বারাকাহ ইফেক্টস ফরহাদ খান নাঈম ২৯০৳" [ref=e3689] [cursor=pointer]:
+                    - /url: /barakah-effects/pd/69766
+                    - generic [ref=e3690]:
+                      - generic [ref=e3693]: "9"
+                      - img "বারাকাহ ইফেক্টস" [ref=e3694]
+                    - generic [ref=e3695]:
+                      - heading "বারাকাহ ইফেক্টস" [level=4] [ref=e3696]
+                      - generic [ref=e3697]: ফরহাদ খান নাঈম
+                      - generic [ref=e3700]: ২৯০৳
+                - listitem [ref=e3701]:
+                  - 'link "10 ব্যালেন্স ইউর লাইফ : সফল জীবনের সূত্র ও প্রেসক্রিপশন ব্যালেন্স ইউর লাইফ : সফল জীবনের সূত্র ও প্রেসক্রিপশন ড. আব্দুল কারীম বাক্কার ১১২৳ ১৫০৳(২৫% ছাড়ে)" [ref=e3702] [cursor=pointer]':
+                    - /url: /balance-your-life-shofol-jiboner-shutro-o-prescription/pd/67653
+                    - generic [ref=e3703]:
+                      - generic [ref=e3706]: "10"
+                      - 'img "ব্যালেন্স ইউর লাইফ : সফল জীবনের সূত্র ও প্রেসক্রিপশন" [ref=e3707]'
+                    - generic [ref=e3708]:
+                      - 'heading "ব্যালেন্স ইউর লাইফ : সফল জীবনের সূত্র ও প্রেসক্রিপশন" [level=4] [ref=e3709]'
+                      - generic [ref=e3710]: ড. আব্দুল কারীম বাক্কার
+                      - generic [ref=e3712]:
+                        - generic [ref=e3713]: ১১২৳
+                        - deletion [ref=e3714]: ১৫০৳
+                        - generic [ref=e3715]: (২৫% ছাড়ে)
+              - link "সব দেখুন" [ref=e3717] [cursor=pointer]:
+                - /url: /cat/books/subject/ibadat-attoshuddhi-o-onuprerona?currentYearBookFair=true
+                - generic [ref=e3718]: সব দেখুন
+                - img [ref=e3719]
+          - img [ref=e3722] [cursor=pointer]
+          - img [ref=e3725] [cursor=pointer]
+      - generic [ref=e3728]:
+        - generic [ref=e3729]:
+          - heading "জনপ্রিয় প্রকাশক" [level=2] [ref=e3731]
+          - link "সবগুলো দেখুন" [ref=e3732] [cursor=pointer]:
+            - /url: /cat/books/publisher
+            - generic [ref=e3733]: সবগুলো দেখুন
+        - generic [ref=e3735]:
+          - generic [ref=e3737]:
+            - link "মাকতাবাতুল আযহার মাকতাবাতুল আযহার" [ref=e3739] [cursor=pointer]:
+              - /url: /cat/books/publisher/maktabatul-azhar
+              - generic [ref=e3740]:
+                - img "মাকতাবাতুল আযহার" [ref=e3742]
+                - heading "মাকতাবাতুল আযহার" [level=3] [ref=e3743]
+            - link "সিয়ান পাবলিকেশন সিয়ান পাবলিকেশন" [ref=e3745] [cursor=pointer]:
+              - /url: /cat/books/publisher/sean-publication
+              - generic [ref=e3746]:
+                - img "সিয়ান পাবলিকেশন" [ref=e3748]
+                - heading "সিয়ান পাবলিকেশন" [level=3] [ref=e3749]
+            - link "গার্ডিয়ান পাবলিকেশন্স গার্ডিয়ান পাবলিকেশন্স" [ref=e3751] [cursor=pointer]:
+              - /url: /cat/books/publisher/গার্ডিয়ান-পাবলিকেশন্স
+              - generic [ref=e3752]:
+                - img "গার্ডিয়ান পাবলিকেশন্স" [ref=e3754]
+                - heading "গার্ডিয়ান পাবলিকেশন্স" [level=3] [ref=e3755]
+            - link "ওয়াফি পাবলিকেশন ওয়াফি পাবলিকেশন" [ref=e3757] [cursor=pointer]:
+              - /url: /cat/books/publisher/wafi-publication
+              - generic [ref=e3758]:
+                - img "ওয়াফি পাবলিকেশন" [ref=e3760]
+                - heading "ওয়াফি পাবলিকেশন" [level=3] [ref=e3761]
+            - link "সমকালীন প্রকাশন সমকালীন প্রকাশন" [ref=e3763] [cursor=pointer]:
+              - /url: /cat/books/publisher/somokalin-prokashon
+              - generic [ref=e3764]:
+                - img "সমকালীন প্রকাশন" [ref=e3766]
+                - heading "সমকালীন প্রকাশন" [level=3] [ref=e3767]
+            - link "রুহামা পাবলিকেশন রুহামা পাবলিকেশন" [ref=e3769] [cursor=pointer]:
+              - /url: /cat/books/publisher/রুহামা-পাবলিকেশন
+              - generic [ref=e3770]:
+                - img "রুহামা পাবলিকেশন" [ref=e3772]
+                - heading "রুহামা পাবলিকেশন" [level=3] [ref=e3773]
+            - link "পথিক প্রকাশন পথিক প্রকাশন" [ref=e3775] [cursor=pointer]:
+              - /url: /cat/books/publisher/pothik-prokashon
+              - generic [ref=e3776]:
+                - img "পথিক প্রকাশন" [ref=e3778]
+                - heading "পথিক প্রকাশন" [level=3] [ref=e3779]
+            - link "মুহাম্মদ পাবলিকেশন মুহাম্মদ পাবলিকেশন" [ref=e3781] [cursor=pointer]:
+              - /url: /cat/books/publisher/muhammod-publication
+              - generic [ref=e3782]:
+                - img "মুহাম্মদ পাবলিকেশন" [ref=e3784]
+                - heading "মুহাম্মদ পাবলিকেশন" [level=3] [ref=e3785]
+            - link "আস সুন্নাহ ফাউন্ডেশন পাবলিকেশন্স আস সুন্নাহ ফাউন্ডেশন পাবলিকেশন্স" [ref=e3787] [cursor=pointer]:
+              - /url: /cat/books/publisher/আস-সুন্নাহ-ফাউন্ডেশন-পাব
+              - generic [ref=e3788]:
+                - img "আস সুন্নাহ ফাউন্ডেশন পাবলিকেশন্স" [ref=e3790]
+                - heading "আস সুন্নাহ ফাউন্ডেশন পাবলিকেশন্স" [level=3] [ref=e3791]
+            - link "সন্দীপন প্রকাশন সন্দীপন প্রকাশন" [ref=e3793] [cursor=pointer]:
+              - /url: /cat/books/publisher/সন্দীপন-প্রকাশন
+              - generic [ref=e3794]:
+                - img "সন্দীপন প্রকাশন" [ref=e3796]
+                - heading "সন্দীপন প্রকাশন" [level=3] [ref=e3797]
+            - link "সত্যায়ন প্রকাশন সত্যায়ন প্রকাশন" [ref=e3799] [cursor=pointer]:
+              - /url: /cat/books/publisher/sottayon-prokashon
+              - generic [ref=e3800]:
+                - img "সত্যায়ন প্রকাশন" [ref=e3802]
+                - heading "সত্যায়ন প্রকাশন" [level=3] [ref=e3803]
+            - link "কেন্দ্রবিন্দু কেন্দ্রবিন্দু" [ref=e3805] [cursor=pointer]:
+              - /url: /cat/books/publisher/kendrobindu
+              - generic [ref=e3806]:
+                - img "কেন্দ্রবিন্দু" [ref=e3808]
+                - heading "কেন্দ্রবিন্দু" [level=3] [ref=e3809]
+            - link "সুকুন পাবলিশিং সুকুন পাবলিশিং" [ref=e3811] [cursor=pointer]:
+              - /url: /cat/books/publisher/sukun-publishing
+              - generic [ref=e3812]:
+                - img "সুকুন পাবলিশিং" [ref=e3814]
+                - heading "সুকুন পাবলিশিং" [level=3] [ref=e3815]
+          - generic:
+            - img [ref=e3817] [cursor=pointer]
+            - img [ref=e3820] [cursor=pointer]
+      - generic [ref=e3823]:
+        - generic [ref=e3833]:
+          - img "Loading..." [ref=e3835]
+          - img "Loading..." [ref=e3837]
+          - img "Loading..." [ref=e3839]
+          - img "Loading..." [ref=e3841]
+          - img "Loading..." [ref=e3843]
+          - img "Loading..." [ref=e3845]
+          - img "Loading..." [ref=e3847]
+          - img "Loading..." [ref=e3849]
+          - img "Loading..." [ref=e3851]
+          - img "Loading..." [ref=e3853]
+        - generic [ref=e3865]:
+          - img "Loading..." [ref=e3867]
+          - img "Loading..." [ref=e3869]
+          - img "Loading..." [ref=e3871]
+          - img "Loading..." [ref=e3873]
+          - img "Loading..." [ref=e3875]
+          - img "Loading..." [ref=e3877]
+          - img "Loading..." [ref=e3879]
+          - img "Loading..." [ref=e3881]
+        - generic [ref=e3893]:
+          - img "Loading..." [ref=e3895]
+          - img "Loading..." [ref=e3897]
+          - img "Loading..." [ref=e3899]
+          - img "Loading..." [ref=e3901]
+          - img "Loading..." [ref=e3903]
+          - img "Loading..." [ref=e3905]
+      - generic [ref=e3909]:
+        - generic [ref=e3911]:
+          - heading "Make your online shop easier with our mobile app" [level=2] [ref=e3912]
+          - paragraph [ref=e3913]: Wafilife makes Islamic shopping easy—order authentic books, gifts, and lifestyle products delivered straight to your doorstep.
+          - link "Play Store" [ref=e3915] [cursor=pointer]:
+            - /url: https://play.google.com/store/apps/details?id=com.wafilife.app&hl=en
+            - img "Play Store" [ref=e3916]
+        - img "App Thumbnail" [ref=e3918]
+    - contentinfo
+  - region "Notifications Alt+T"
